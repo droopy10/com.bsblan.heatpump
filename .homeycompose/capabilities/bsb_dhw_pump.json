@@ -1,0 +1,14 @@
+{
+  "type": "boolean",
+  "title": {
+    "fr": "Pompe eau chaude (8820)",
+    "en": "DHW pump (8820)",
+    "de": "Warmwasserpumpe (8820)",
+    "nl": "Warmwaterpomp (8820)"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "insights": true,
+  "icon": "/assets/icons/pump.svg"
+}

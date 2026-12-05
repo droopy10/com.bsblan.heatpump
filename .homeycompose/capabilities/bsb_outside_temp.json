@@ -1,0 +1,16 @@
+{
+  "type": "number",
+  "title": {
+    "fr": "Température extérieure (8700)",
+    "en": "Outside temperature (8700)",
+    "de": "Außentemperatur (8700)",
+    "nl": "Buitentemperatuur (8700)"
+  },
+  "getable": true,
+  "setable": false,
+  "decimals": 1,
+  "units": "°C",
+  "insights": true,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/outdoor.svg"
+}

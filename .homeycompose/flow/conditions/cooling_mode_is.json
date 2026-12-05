@@ -1,0 +1,70 @@
+{
+  "id": "cooling_mode_is",
+  "title": {
+    "en": "Cooling mode is",
+    "fr": "Le mode refroidissement est",
+    "de": "Kühlbetriebsart ist",
+    "nl": "Koelmodus is"
+  },
+  "titleFormatted": {
+    "en": "Cooling mode !{{is|is not}} [[mode]]",
+    "fr": "Le mode refroidissement !{{est|n'est pas}} [[mode]]",
+    "de": "Kühlbetriebsart !{{ist|ist nicht}} [[mode]]",
+    "nl": "Koelmodus !{{is|is niet}} [[mode]]"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=bsblan&capabilities=bsb_cooling_mode"
+    },
+    {
+      "type": "dropdown",
+      "name": "mode",
+      "title": {
+        "fr": "Mode",
+        "en": "Mode",
+        "de": "Betriebsart",
+        "nl": "Modus"
+      },
+      "values": [
+        {
+          "id": "0",
+          "label": {
+            "fr": "Protection",
+            "en": "Protection",
+            "de": "Schutzbetrieb",
+            "nl": "Beveiliging"
+          }
+        },
+        {
+          "id": "1",
+          "label": {
+            "fr": "Automatique",
+            "en": "Automatic",
+            "de": "Automatik",
+            "nl": "Automatisch"
+          }
+        },
+        {
+          "id": "2",
+          "label": {
+            "fr": "Réduit",
+            "en": "Reduced",
+            "de": "Reduziert",
+            "nl": "Gereduceerd"
+          }
+        },
+        {
+          "id": "3",
+          "label": {
+            "fr": "Confort",
+            "en": "Comfort",
+            "de": "Komfort",
+            "nl": "Comfort"
+          }
+        }
+      ]
+    }
+  ]
+}

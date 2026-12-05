@@ -1,0 +1,52 @@
+{
+  "id": "set_dhw_force",
+  "title": {
+    "fr": "Forçage eau chaude",
+    "en": "DHW forced charge",
+    "de": "Warmwasser-Push",
+    "nl": "Warmwater-boost"
+  },
+  "titleFormatted": {
+    "fr": "[[state]] le forçage eau chaude",
+    "en": "[[state]] DHW forced charge",
+    "de": "Warmwasser-Push [[state]]",
+    "nl": "Warmwater-boost [[state]]"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=bsblan&capabilities=bsb_dhw_force"
+    },
+    {
+      "type": "dropdown",
+      "name": "state",
+      "title": {
+        "fr": "Action",
+        "en": "Action",
+        "de": "Aktion",
+        "nl": "Actie"
+      },
+      "values": [
+        {
+          "id": "on",
+          "label": {
+            "fr": "Activer",
+            "en": "Enable",
+            "de": "Einschalten",
+            "nl": "Inschakelen"
+          }
+        },
+        {
+          "id": "off",
+          "label": {
+            "fr": "Désactiver",
+            "en": "Disable",
+            "de": "Ausschalten",
+            "nl": "Uitschakelen"
+          }
+        }
+      ]
+    }
+  ]
+}

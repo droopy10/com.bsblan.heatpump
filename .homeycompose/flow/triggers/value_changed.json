@@ -1,0 +1,51 @@
+{
+  "id": "value_changed",
+  "title": {
+    "fr": "Une mesure change",
+    "en": "A measurement changed",
+    "de": "Ein Messwert hat sich geändert",
+    "nl": "Een meetwaarde is gewijzigd"
+  },
+  "titleFormatted": {
+    "fr": "[[measure]] change",
+    "en": "[[measure]] changes",
+    "de": "[[measure]] ändert sich",
+    "nl": "[[measure]] verandert"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=bsblan"
+    },
+    {
+      "type": "autocomplete",
+      "name": "measure",
+      "title": {
+        "fr": "Mesure",
+        "en": "Measurement",
+        "de": "Messwert",
+        "nl": "Meetwaarde"
+      },
+      "placeholder": {
+        "fr": "Mesure",
+        "en": "Measurement",
+        "de": "Messwert",
+        "nl": "Meetwaarde"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "name": "value",
+      "type": "number",
+      "title": {
+        "fr": "Valeur",
+        "en": "Value",
+        "de": "Wert",
+        "nl": "Waarde"
+      },
+      "example": 20
+    }
+  ]
+}

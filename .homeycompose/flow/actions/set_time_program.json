@@ -1,0 +1,203 @@
+{
+  "id": "set_time_program",
+  "title": {
+    "fr": "Régler le programme horaire",
+    "en": "Set the time program",
+    "de": "Zeitprogramm einstellen",
+    "nl": "Tijdprogramma instellen"
+  },
+  "titleFormatted": {
+    "fr": "Programme [[program]], [[days]] : [[slots]]",
+    "en": "[[program]] program, [[days]]: [[slots]]",
+    "de": "Programm [[program]], [[days]]: [[slots]]",
+    "nl": "Programma [[program]], [[days]]: [[slots]]"
+  },
+  "hint": {
+    "fr": "Écrit dans le régulateur les plages de confort (1 à 3, séparées par un espace, par exemple 05:00-06:00 15:30-16:50) pour les jours choisis. Les autres jours ne changent pas. Pour le refroidissement, l'app suit la ligne 907 du régulateur.",
+    "en": "Writes the comfort periods (1 to 3, separated by a space, for example 05:00-06:00 15:30-16:50) to the controller for the chosen days. Other days are unchanged. For cooling, the app follows controller line 907.",
+    "de": "Schreibt die Komfortphasen (1 bis 3, durch Leerzeichen getrennt, z. B. 05:00-06:00 15:30-16:50) für die gewählten Tage in den Regler. Die anderen Tage bleiben unverändert. Für die Kühlung folgt die App der Reglerzeile 907.",
+    "nl": "Schrijft de comfortperiodes (1 tot 3, gescheiden door een spatie, bijvoorbeeld 05:00-06:00 15:30-16:50) voor de gekozen dagen naar de regelaar. De andere dagen blijven ongewijzigd. Voor koeling volgt de app regel 907 van de regelaar."
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=bsblan"
+    },
+    {
+      "type": "dropdown",
+      "name": "program",
+      "title": {
+        "fr": "Programme",
+        "en": "Program",
+        "de": "Programm",
+        "nl": "Programma"
+      },
+      "values": [
+        {
+          "id": "heating",
+          "label": {
+            "fr": "chauffage (circuit 1)",
+            "en": "heating (circuit 1)",
+            "de": "Heizung (Kreis 1)",
+            "nl": "verwarming (circuit 1)"
+          }
+        },
+        {
+          "id": "heating2",
+          "label": {
+            "fr": "chauffage circuit 2",
+            "en": "heating circuit 2",
+            "de": "Heizkreis 2",
+            "nl": "verwarmingscircuit 2"
+          }
+        },
+        {
+          "id": "heating3",
+          "label": {
+            "fr": "chauffage circuit 3",
+            "en": "heating circuit 3",
+            "de": "Heizkreis 3",
+            "nl": "verwarmingscircuit 3"
+          }
+        },
+        {
+          "id": "dhw",
+          "label": {
+            "fr": "eau chaude",
+            "en": "hot water",
+            "de": "Warmwasser",
+            "nl": "warm water"
+          }
+        },
+        {
+          "id": "cooling",
+          "label": {
+            "fr": "refroidissement",
+            "en": "cooling",
+            "de": "Kühlung",
+            "nl": "koeling"
+          }
+        }
+      ]
+    },
+    {
+      "type": "dropdown",
+      "name": "days",
+      "title": {
+        "fr": "Jours",
+        "en": "Days",
+        "de": "Tage",
+        "nl": "Dagen"
+      },
+      "values": [
+        {
+          "id": "all",
+          "label": {
+            "fr": "tous les jours",
+            "en": "every day",
+            "de": "jeden Tag",
+            "nl": "elke dag"
+          }
+        },
+        {
+          "id": "mon_fri",
+          "label": {
+            "fr": "du lundi au vendredi",
+            "en": "Monday to Friday",
+            "de": "Montag bis Freitag",
+            "nl": "maandag tot vrijdag"
+          }
+        },
+        {
+          "id": "sat_sun",
+          "label": {
+            "fr": "samedi et dimanche",
+            "en": "Saturday and Sunday",
+            "de": "Samstag und Sonntag",
+            "nl": "zaterdag en zondag"
+          }
+        },
+        {
+          "id": "mon",
+          "label": {
+            "fr": "lundi",
+            "en": "Monday",
+            "de": "Montag",
+            "nl": "maandag"
+          }
+        },
+        {
+          "id": "tue",
+          "label": {
+            "fr": "mardi",
+            "en": "Tuesday",
+            "de": "Dienstag",
+            "nl": "dinsdag"
+          }
+        },
+        {
+          "id": "wed",
+          "label": {
+            "fr": "mercredi",
+            "en": "Wednesday",
+            "de": "Mittwoch",
+            "nl": "woensdag"
+          }
+        },
+        {
+          "id": "thu",
+          "label": {
+            "fr": "jeudi",
+            "en": "Thursday",
+            "de": "Donnerstag",
+            "nl": "donderdag"
+          }
+        },
+        {
+          "id": "fri",
+          "label": {
+            "fr": "vendredi",
+            "en": "Friday",
+            "de": "Freitag",
+            "nl": "vrijdag"
+          }
+        },
+        {
+          "id": "sat",
+          "label": {
+            "fr": "samedi",
+            "en": "Saturday",
+            "de": "Samstag",
+            "nl": "zaterdag"
+          }
+        },
+        {
+          "id": "sun",
+          "label": {
+            "fr": "dimanche",
+            "en": "Sunday",
+            "de": "Sonntag",
+            "nl": "zondag"
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "name": "slots",
+      "title": {
+        "fr": "Plages",
+        "en": "Periods",
+        "de": "Phasen",
+        "nl": "Periodes"
+      },
+      "placeholder": {
+        "fr": "05:00-06:00 15:30-16:50",
+        "en": "05:00-06:00 15:30-16:50",
+        "de": "05:00-06:00 15:30-16:50",
+        "nl": "05:00-06:00 15:30-16:50"
+      }
+    }
+  ]
+}

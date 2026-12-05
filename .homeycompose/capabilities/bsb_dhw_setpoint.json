@@ -1,0 +1,19 @@
+{
+  "type": "number",
+  "title": {
+    "en": "DHW setpoint (1610)",
+    "fr": "Consigne eau chaude (1610)",
+    "de": "Warmwassersollwert (1610)",
+    "nl": "Warmwatersetpoint (1610)"
+  },
+  "units": "°C",
+  "insights": true,
+  "decimals": 1,
+  "min": 20,
+  "max": 80,
+  "step": 0.5,
+  "getable": true,
+  "setable": true,
+  "uiComponent": "slider",
+  "icon": "/assets/icons/setpoint.svg"
+}

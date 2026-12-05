@@ -1,0 +1,16 @@
+{
+  "type": "number",
+  "title": {
+    "fr": "Consigne réduite chauffage (712)",
+    "en": "Heating reduced setpoint (712)",
+    "de": "Heizung reduzierter Sollwert (712)",
+    "nl": "Gereduceerd setpoint verwarming (712)"
+  },
+  "decimals": 1,
+  "units": "°C",
+  "insights": true,
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/setpoint.svg"
+}

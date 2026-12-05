@@ -1,0 +1,13 @@
+{
+  "type": "string",
+  "title": {
+    "fr": "Chauffage : début 1re phase (501)",
+    "en": "Heating: 1st phase on (501)",
+    "de": "Heizung: Beginn 1. Phase (501)",
+    "nl": "Verwarming: begin 1e periode (501)"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/clock.svg"
+}

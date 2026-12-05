@@ -1,0 +1,13 @@
+{
+  "type": "string",
+  "title": {
+    "fr": "État circuit chauffage 1 (8000)",
+    "en": "Heating circuit 1 state (8000)",
+    "de": "Status Heizkreis 1 (8000)",
+    "nl": "Status verwarmingscircuit 1 (8000)"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/flame.svg"
+}

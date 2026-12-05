@@ -1,0 +1,16 @@
+{
+  "type": "number",
+  "title": {
+    "fr": "Départ PAC (8412)",
+    "en": "HP flow temperature (8412)",
+    "de": "WP-Vorlauftemperatur (8412)",
+    "nl": "Aanvoertemperatuur WP (8412)"
+  },
+  "getable": true,
+  "setable": false,
+  "decimals": 1,
+  "units": "°C",
+  "insights": true,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/thermometer.svg"
+}

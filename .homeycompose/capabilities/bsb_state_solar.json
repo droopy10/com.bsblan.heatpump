@@ -1,0 +1,13 @@
+{
+  "type": "string",
+  "title": {
+    "fr": "État solaire (8007)",
+    "en": "Solar state (8007)",
+    "de": "Solarstatus (8007)",
+    "nl": "Status zonne-energie (8007)"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/state.svg"
+}

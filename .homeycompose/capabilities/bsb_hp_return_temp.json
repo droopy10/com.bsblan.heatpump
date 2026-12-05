@@ -1,0 +1,16 @@
+{
+  "type": "number",
+  "title": {
+    "fr": "Retour PAC (8410)",
+    "en": "HP return temperature (8410)",
+    "de": "WP-Rücklauftemperatur (8410)",
+    "nl": "Retourtemperatuur WP (8410)"
+  },
+  "getable": true,
+  "setable": false,
+  "decimals": 1,
+  "units": "°C",
+  "insights": true,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/thermometer.svg"
+}

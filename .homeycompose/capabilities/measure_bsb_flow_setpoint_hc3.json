@@ -1,0 +1,16 @@
+{
+  "type": "number",
+  "title": {
+    "fr": "Consigne départ circuit 3 (8804)",
+    "en": "Heating circuit 3 flow setpoint (8804)",
+    "de": "Vorlaufsollwert Heizkreis 3 (8804)",
+    "nl": "Aanvoersetpoint verwarmingscircuit 3 (8804)"
+  },
+  "getable": true,
+  "setable": false,
+  "decimals": 1,
+  "units": "°C",
+  "insights": true,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/setpoint.svg"
+}

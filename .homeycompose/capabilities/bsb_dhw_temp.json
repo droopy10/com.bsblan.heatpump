@@ -1,0 +1,16 @@
+{
+  "type": "number",
+  "title": {
+    "fr": "Température eau chaude (8830)",
+    "en": "DHW temperature (8830)",
+    "de": "Warmwassertemperatur (8830)",
+    "nl": "Warmwatertemperatuur (8830)"
+  },
+  "getable": true,
+  "setable": false,
+  "decimals": 1,
+  "units": "°C",
+  "insights": true,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/thermometer.svg"
+}

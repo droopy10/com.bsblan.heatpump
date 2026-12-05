@@ -1,0 +1,13 @@
+{
+  "type": "string",
+  "title": {
+    "fr": "Eau chaude : programme du jour (561–567)",
+    "en": "Hot water: today's program (561–567)",
+    "de": "Warmwasser: heutiges Programm (561–567)",
+    "nl": "Warm water: programma van vandaag (561–567)"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/clock.svg"
+}

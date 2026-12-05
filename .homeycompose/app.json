@@ -1,0 +1,83 @@
+{
+  "id": "com.bsblan.heatpump",
+  "version": "0.6.0",
+  "compatibility": ">=12.0.0",
+  "sdk": 3,
+  "platforms": [
+    "local"
+  ],
+  "name": {
+    "en": "BSB-LAN",
+    "fr": "BSB-LAN",
+    "de": "BSB-LAN",
+    "nl": "BSB-LAN"
+  },
+  "description": {
+    "en": "Local control of your heat pump or boiler through a BSB-LAN adapter",
+    "fr": "Pilotage local de votre pompe à chaleur ou chaudière via un adaptateur BSB-LAN",
+    "de": "Lokale Steuerung Ihrer Wärmepumpe oder Ihres Heizkessels über einen BSB-LAN-Adapter",
+    "nl": "Lokale bediening van uw warmtepomp of cv-ketel via een BSB-LAN-adapter"
+  },
+  "category": [
+    "climate"
+  ],
+  "tags": {
+    "en": [
+      "bsb-lan",
+      "bsb",
+      "lpb",
+      "siemens",
+      "heat pump",
+      "boiler",
+      "heating",
+      "hot water",
+      "cooling"
+    ],
+    "fr": [
+      "bsb-lan",
+      "siemens",
+      "pompe à chaleur",
+      "chaudière",
+      "chauffage",
+      "eau chaude",
+      "refroidissement"
+    ],
+    "de": [
+      "bsb-lan",
+      "bsb",
+      "lpb",
+      "siemens",
+      "wärmepumpe",
+      "heizkessel",
+      "heizung",
+      "warmwasser",
+      "kühlung"
+    ],
+    "nl": [
+      "bsb-lan",
+      "bsb",
+      "lpb",
+      "siemens",
+      "warmtepomp",
+      "cv-ketel",
+      "verwarming",
+      "warm water",
+      "koeling"
+    ]
+  },
+  "brandColor": "#16384A",
+  "images": {
+    "small": "/assets/images/small.png",
+    "large": "/assets/images/large.png",
+    "xlarge": "/assets/images/xlarge.png"
+  },
+  "permissions": [],
+  "author": {
+    "name": "Bachler"
+  },
+  "source": "https://github.com/droopy10/com.bsblan.heatpump",
+  "support": "https://github.com/droopy10/com.bsblan.heatpump/issues",
+  "bugs": {
+    "url": "https://github.com/droopy10/com.bsblan.heatpump/issues"
+  }
+}

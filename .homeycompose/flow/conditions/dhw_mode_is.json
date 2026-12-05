@@ -1,0 +1,61 @@
+{
+  "id": "dhw_mode_is",
+  "title": {
+    "en": "DHW mode is",
+    "fr": "Le mode eau chaude est",
+    "de": "Warmwasser-Betriebsart ist",
+    "nl": "Warmwatermodus is"
+  },
+  "titleFormatted": {
+    "en": "DHW mode !{{is|is not}} [[mode]]",
+    "fr": "Le mode eau chaude !{{est|n'est pas}} [[mode]]",
+    "de": "Warmwasser-Betriebsart !{{ist|ist nicht}} [[mode]]",
+    "nl": "Warmwatermodus !{{is|is niet}} [[mode]]"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=bsblan&capabilities=bsb_dhw_mode"
+    },
+    {
+      "type": "dropdown",
+      "name": "mode",
+      "title": {
+        "fr": "Mode",
+        "en": "Mode",
+        "de": "Betriebsart",
+        "nl": "Modus"
+      },
+      "values": [
+        {
+          "id": "0",
+          "label": {
+            "fr": "Arrêt",
+            "en": "Off",
+            "de": "Aus",
+            "nl": "Uit"
+          }
+        },
+        {
+          "id": "1",
+          "label": {
+            "fr": "Marche",
+            "en": "On",
+            "de": "Ein",
+            "nl": "Aan"
+          }
+        },
+        {
+          "id": "2",
+          "label": {
+            "fr": "Éco",
+            "en": "Eco",
+            "de": "Eco",
+            "nl": "Eco"
+          }
+        }
+      ]
+    }
+  ]
+}

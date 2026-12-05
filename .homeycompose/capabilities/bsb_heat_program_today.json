@@ -1,0 +1,13 @@
+{
+  "type": "string",
+  "title": {
+    "fr": "Chauffage : programme du jour (501–507)",
+    "en": "Heating: today's program (501–507)",
+    "de": "Heizung: heutiges Programm (501–507)",
+    "nl": "Verwarming: programma van vandaag (501–507)"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/clock.svg"
+}

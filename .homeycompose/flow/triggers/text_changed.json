@@ -1,0 +1,51 @@
+{
+  "id": "text_changed",
+  "title": {
+    "fr": "Un état texte change",
+    "en": "A text state changed",
+    "de": "Ein Textstatus hat sich geändert",
+    "nl": "Een tekststatus is gewijzigd"
+  },
+  "titleFormatted": {
+    "fr": "[[text]] change",
+    "en": "[[text]] changes",
+    "de": "[[text]] ändert sich",
+    "nl": "[[text]] verandert"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=bsblan"
+    },
+    {
+      "type": "autocomplete",
+      "name": "text",
+      "title": {
+        "fr": "État",
+        "en": "State",
+        "de": "Status",
+        "nl": "Status"
+      },
+      "placeholder": {
+        "fr": "État",
+        "en": "State",
+        "de": "Status",
+        "nl": "Status"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "name": "text",
+      "type": "string",
+      "title": {
+        "fr": "Texte",
+        "en": "Text",
+        "de": "Text",
+        "nl": "Tekst"
+      },
+      "example": "Chauffage"
+    }
+  ]
+}

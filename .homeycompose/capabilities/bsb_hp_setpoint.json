@@ -1,0 +1,16 @@
+{
+  "type": "number",
+  "title": {
+    "fr": "Consigne PAC (8411)",
+    "en": "HP setpoint (8411)",
+    "de": "WP-Sollwert (8411)",
+    "nl": "Setpoint WP (8411)"
+  },
+  "getable": true,
+  "setable": false,
+  "decimals": 1,
+  "units": "°C",
+  "insights": true,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/setpoint.svg"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "refresh",
+  "title": {
+    "fr": "Actualiser les valeurs",
+    "en": "Refresh values",
+    "de": "Werte aktualisieren",
+    "nl": "Waarden vernieuwen"
+  },
+  "titleFormatted": {
+    "fr": "Actualiser les valeurs maintenant",
+    "en": "Refresh values now",
+    "de": "Werte jetzt aktualisieren",
+    "nl": "Waarden nu vernieuwen"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=bsblan"
+    }
+  ]
+}

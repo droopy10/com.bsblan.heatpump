@@ -1,0 +1,16 @@
+{
+  "type": "number",
+  "title": {
+    "fr": "Température ambiante, régulateur (8740)",
+    "en": "Room temperature, controller (8740)",
+    "de": "Raumtemperatur, Regler (8740)",
+    "nl": "Kamertemperatuur, regelaar (8740)"
+  },
+  "getable": true,
+  "setable": false,
+  "decimals": 1,
+  "units": "°C",
+  "insights": true,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/thermometer.svg"
+}

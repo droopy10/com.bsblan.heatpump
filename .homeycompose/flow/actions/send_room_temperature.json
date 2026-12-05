@@ -1,0 +1,47 @@
+{
+  "id": "send_room_temperature",
+  "title": {
+    "en": "Send room temperature to the controller",
+    "fr": "Envoyer la température ambiante au régulateur",
+    "de": "Raumtemperatur an den Regler senden",
+    "nl": "Kamertemperatuur naar de regelaar sturen"
+  },
+  "titleFormatted": {
+    "en": "Send room temperature [[temperature]] to the controller",
+    "fr": "Envoyer la température ambiante [[temperature]] au régulateur",
+    "de": "Raumtemperatur [[temperature]] an den Regler senden",
+    "nl": "Kamertemperatuur [[temperature]] naar de regelaar sturen"
+  },
+  "hint": {
+    "en": "Sends the room temperature to the controller (INF message): choose the Control device for heating circuit 1 (parameter 10000), or a heating circuit 2 or 3 device (10001, 10002).",
+    "fr": "Envoie la température ambiante au régulateur (message INF) : choisissez l'appareil Régulation pour le circuit de chauffage 1 (paramètre 10000), ou un appareil circuit 2 ou 3 (10001, 10002).",
+    "de": "Sendet die Raumtemperatur an den Regler (INF-Telegramm): Gerät Regelung für Heizkreis 1 (Parameter 10000) oder ein Gerät Heizkreis 2 bzw. 3 (10001, 10002) wählen.",
+    "nl": "Stuurt de kamertemperatuur naar de regelaar (INF-bericht): kies het apparaat Regeling voor verwarmingscircuit 1 (parameter 10000), of een apparaat verwarmingscircuit 2 of 3 (10001, 10002)."
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=bsblan"
+    },
+    {
+      "type": "number",
+      "name": "temperature",
+      "title": {
+        "en": "Temperature",
+        "fr": "Température",
+        "de": "Temperatur",
+        "nl": "Temperatuur"
+      },
+      "placeholder": {
+        "en": "21.5",
+        "fr": "21.5",
+        "de": "21.5",
+        "nl": "21.5"
+      },
+      "min": 0,
+      "max": 50,
+      "step": 0.1
+    }
+  ]
+}

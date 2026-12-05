@@ -1,0 +1,13 @@
+{
+  "type": "string",
+  "title": {
+    "fr": "État eau chaude (8003)",
+    "en": "DHW state (8003)",
+    "de": "Trinkwasserstatus (8003)",
+    "nl": "Warmwaterstatus (8003)"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/tap.svg"
+}

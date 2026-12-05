@@ -1,0 +1,16 @@
+{
+  "type": "number",
+  "title": {
+    "fr": "Départ circuit chauffage 3 (8803)",
+    "en": "Heating circuit 3 flow temp (8803)",
+    "de": "Vorlauftemperatur Heizkreis 3 (8803)",
+    "nl": "Aanvoertemperatuur verwarmingscircuit 3 (8803)"
+  },
+  "getable": true,
+  "setable": false,
+  "decimals": 1,
+  "units": "°C",
+  "insights": true,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/thermometer.svg"
+}

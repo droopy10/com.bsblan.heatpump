@@ -1,0 +1,51 @@
+{
+  "type": "enum",
+  "title": {
+    "en": "Heating mode (700)",
+    "fr": "Mode chauffage (700)",
+    "de": "Heizbetriebsart (700)",
+    "nl": "Verwarmingsmodus (700)"
+  },
+  "getable": true,
+  "setable": true,
+  "uiComponent": "picker",
+  "values": [
+    {
+      "id": "0",
+      "title": {
+        "en": "Protection",
+        "fr": "Protection",
+        "de": "Schutzbetrieb",
+        "nl": "Beveiliging"
+      }
+    },
+    {
+      "id": "1",
+      "title": {
+        "en": "Automatic",
+        "fr": "Automatique",
+        "de": "Automatik",
+        "nl": "Automatisch"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "en": "Reduced",
+        "fr": "Réduit",
+        "de": "Reduziert",
+        "nl": "Gereduceerd"
+      }
+    },
+    {
+      "id": "3",
+      "title": {
+        "en": "Comfort",
+        "fr": "Confort",
+        "de": "Komfort",
+        "nl": "Comfort"
+      }
+    }
+  ],
+  "icon": "/assets/icons/mode.svg"
+}

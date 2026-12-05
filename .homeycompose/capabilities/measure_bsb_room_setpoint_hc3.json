@@ -1,0 +1,16 @@
+{
+  "type": "number",
+  "title": {
+    "fr": "Consigne ambiante circuit 3, régulateur (8801)",
+    "en": "Room setpoint circuit 3, controller (8801)",
+    "de": "Raumsollwert Kreis 3, Regler (8801)",
+    "nl": "Kamersetpoint circuit 3, regelaar (8801)"
+  },
+  "getable": true,
+  "setable": false,
+  "decimals": 1,
+  "units": "°C",
+  "insights": true,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/setpoint.svg"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "number",
+  "title": {
+    "fr": "Chaleur fournie totale, chauffage + eau chaude (3110)",
+    "en": "Total heat delivered, heating + DHW (3110)",
+    "de": "Gelieferte Wärme gesamt, Heizung + Warmwasser (3110)",
+    "nl": "Totaal geleverde warmte, verwarming + warm water (3110)"
+  },
+  "getable": true,
+  "setable": false,
+  "decimals": 0,
+  "units": "kWh",
+  "insights": true,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/energy.svg"
+}

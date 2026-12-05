@@ -1,0 +1,16 @@
+{
+  "type": "number",
+  "title": {
+    "fr": "Consigne confort min refroidissement (905)",
+    "en": "Cooling comfort setpoint min (905)",
+    "de": "Kühlung Komfortsollwert min. (905)",
+    "nl": "Comfortsetpoint koeling min. (905)"
+  },
+  "getable": true,
+  "setable": false,
+  "decimals": 1,
+  "units": "°C",
+  "uiComponent": "sensor",
+  "insights": true,
+  "icon": "/assets/icons/setpoint.svg"
+}

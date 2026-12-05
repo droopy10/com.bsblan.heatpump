@@ -1,0 +1,16 @@
+{
+  "type": "number",
+  "title": {
+    "fr": "Chaleur produite (3110)",
+    "en": "Heat delivered (3110)",
+    "de": "Gelieferte Wärme (3110)",
+    "nl": "Geleverde warmte (3110)"
+  },
+  "getable": true,
+  "setable": false,
+  "decimals": 0,
+  "units": "kWh",
+  "insights": true,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/energy.svg"
+}

@@ -1,0 +1,13 @@
+{
+  "type": "boolean",
+  "title": {
+    "en": "DHW forced charge (10019)",
+    "fr": "Forçage eau chaude (10019)",
+    "de": "Warmwasser-Push (10019)",
+    "nl": "Warmwater-boost (10019)"
+  },
+  "getable": true,
+  "setable": true,
+  "uiComponent": "toggle",
+  "icon": "/assets/icons/boost.svg"
+}

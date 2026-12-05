@@ -1,0 +1,19 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Cooling setpoint (902)",
+    "fr": "Consigne refroidissement (902)",
+    "de": "Kühlsollwert (902)",
+    "nl": "Koelsetpoint (902)"
+  },
+  "units": "°C",
+  "insights": true,
+  "decimals": 1,
+  "min": 5,
+  "max": 35,
+  "step": 0.5,
+  "getable": true,
+  "setable": true,
+  "uiComponent": "slider",
+  "icon": "/assets/icons/setpoint.svg"
+}

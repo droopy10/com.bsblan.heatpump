@@ -1,0 +1,54 @@
+{
+  "id": "text_contains",
+  "title": {
+    "en": "A text state contains",
+    "fr": "Un état texte contient",
+    "de": "Ein Textstatus enthält",
+    "nl": "Een tekststatus bevat"
+  },
+  "titleFormatted": {
+    "en": "[[text]] !{{contains|does not contain}} [[contains]]",
+    "fr": "[[text]] !{{contient|ne contient pas}} [[contains]]",
+    "de": "[[text]] !{{enthält|enthält nicht}} [[contains]]",
+    "nl": "[[text]] !{{bevat|bevat niet}} [[contains]]"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=bsblan"
+    },
+    {
+      "type": "autocomplete",
+      "name": "text",
+      "title": {
+        "fr": "État",
+        "en": "State",
+        "de": "Status",
+        "nl": "Status"
+      },
+      "placeholder": {
+        "fr": "État",
+        "en": "State",
+        "de": "Status",
+        "nl": "Status"
+      }
+    },
+    {
+      "type": "text",
+      "name": "contains",
+      "title": {
+        "fr": "Texte",
+        "en": "Text",
+        "de": "Text",
+        "nl": "Tekst"
+      },
+      "placeholder": {
+        "fr": "Chauffage",
+        "en": "Heating",
+        "de": "Heizung",
+        "nl": "Verwarming"
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "flag_is",
+  "title": {
+    "fr": "Un élément est actif",
+    "en": "An item is active",
+    "de": "Ein Element ist aktiv",
+    "nl": "Een element is actief"
+  },
+  "titleFormatted": {
+    "fr": "[[flag]] est !{{actif|inactif}}",
+    "en": "[[flag]] is !{{active|inactive}}",
+    "de": "[[flag]] ist !{{aktiv|inaktiv}}",
+    "nl": "[[flag]] is !{{actief|inactief}}"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=bsblan"
+    },
+    {
+      "type": "autocomplete",
+      "name": "flag",
+      "title": {
+        "fr": "Élément",
+        "en": "Item",
+        "de": "Element",
+        "nl": "Element"
+      },
+      "placeholder": {
+        "fr": "Élément",
+        "en": "Item",
+        "de": "Element",
+        "nl": "Element"
+      }
+    }
+  ]
+}

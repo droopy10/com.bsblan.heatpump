@@ -1,0 +1,43 @@
+{
+  "0.1.18": {
+    "en": "First Test Version"
+  },
+  "0.1.19": {
+    "en": "Status devices now show modes, setpoints, smart grid state and total heat delivered. New installs get 4 devices (BSB-LAN + 3 status devices).",
+    "fr": "Les appareils Statut affichent les modes, consignes, l'état Smart Grid et la chaleur fournie totale. Les nouvelles installations ont 4 appareils (BSB-LAN + 3 appareils Statut)."
+  },
+  "0.2.0": {
+    "en": "English and French throughout. Hot water boost setpoint is now a device setting (default 58 °C). BSB-LAN HTTP authentication supported (user:password@address). Status devices show today's time program periods 1 and 2. The Control device no longer has the read-only values page.",
+    "fr": "Traduction anglaise et française complète. Consigne de forçage eau chaude réglable dans les réglages de l'appareil (58 °C par défaut). Authentification HTTP de BSB-LAN (utilisateur:motdepasse@adresse). Les appareils Statut affichent les phases 1 et 2 du programme horaire du jour. L'appareil Régulation n'a plus la page des valeurs en lecture seule."
+  },
+  "0.2.1": {
+    "en": "Icons for every value: temperatures, setpoints, modes, states, pumps, time programs and energy.",
+    "fr": "Icônes pour chaque valeur : températures, consignes, modes, états, pompes, programmes horaires et énergie."
+  },
+  "0.3.0": {
+    "en": "New installs only get the devices and values your controller actually provides. Connection settings (address, passkey, HTTP user) can be changed in the device settings. New flow card to analyse the controller again. Choice of the time program shown for cooling.",
+    "fr": "Les nouvelles installations n'ont que les appareils et valeurs réellement fournis par le régulateur. Connexion (adresse, passkey, utilisateur HTTP) modifiable dans les réglages des appareils. Nouvelle carte de flow pour analyser à nouveau le régulateur. Choix du programme horaire affiché pour le refroidissement."
+  },
+  "0.3.1": {
+    "en": "Cooling time program follows controller line 907 automatically (heating program, cooling program, 24h/24 or program 5). Mode choices are read from the controller; unknown modes are refused with a clear message. Passkey shown in plain text in the settings.",
+    "fr": "Le programme horaire du refroidissement suit automatiquement la ligne 907 du régulateur (programme chauffage, refroidissement, 24h/24 ou programme 5). Les choix des modes sont lus dans le régulateur ; un mode inconnu est refusé avec un message clair. Passkey affichée en clair dans les réglages."
+  },
+  "0.4.0": {
+    "en": "New flow card to set the heating, hot water or cooling time program (1 to 3 periods, chosen days). New condition card: the program is in a comfort period. The cooling time program always follows controller line 907 (setting removed).",
+    "fr": "Nouvelle carte de flow pour régler le programme horaire chauffage, eau chaude ou refroidissement (1 à 3 plages, jours au choix). Nouvelle carte condition : le programme est dans une phase de confort. Le programme du refroidissement suit toujours la ligne 907 du régulateur (réglage supprimé)."
+  },
+  "0.4.1": {
+    "en": "Status devices show today's full time program (all 3 periods) in one tile, instead of periods 1 and 2. Heating circuits 2 and 3 are detected: one device per circuit, with its mode, setpoints, state, temperatures and today's program. Time-program cards also cover circuits 2 and 3.",
+    "fr": "Les appareils Statut affichent tout le programme horaire du jour (les 3 plages) dans une seule tuile, à la place des phases 1 et 2. Les circuits de chauffage 2 et 3 sont détectés : un appareil par circuit, avec son mode, ses consignes, son état, ses températures et son programme du jour. Les cartes de programme horaire couvrent aussi les circuits 2 et 3."
+  },
+  "0.5.0": {
+    "en": "Today's time program is shown as three short tiles (period 1, 2 and 3) instead of one long line. New \"Extra parameters\" setting on every device: enter BSB parameter numbers and each one becomes a read-only tile with the name and unit given by BSB-LAN.",
+    "fr": "Le programme horaire du jour s'affiche en trois tuiles courtes (plage 1, 2 et 3) au lieu d'une longue ligne. Nouveau réglage « Paramètres supplémentaires » dans chaque appareil : saisissez des numéros de paramètres BSB, chacun devient une tuile en lecture seule avec le nom et l'unité donnés par BSB-LAN."
+  },
+  "0.6.0": {
+    "en": "Ready for other installations: German and Dutch, neutral names (BSB-LAN), thermostat class unless a heat pump is detected, hot water boost setpoint raise off for new devices, room temperature for heating circuits 2 and 3, shared reading between the devices of a BSB-LAN, and links to the source code and support.",
+    "fr": "Prête pour d'autres installations : allemand et néerlandais, noms neutres (BSB-LAN), classe thermostat sauf si une pompe à chaleur est détectée, montée de consigne au forçage eau chaude désactivée pour les nouveaux appareils, température ambiante pour les circuits 2 et 3, lecture partagée entre les appareils d'un BSB-LAN, et liens vers le code source et le support.",
+    "de": "Bereit für andere Anlagen: Deutsch und Niederländisch, neutrale Namen (BSB-LAN), Thermostat-Klasse außer bei erkannter Wärmepumpe, Sollwertanhebung beim Warmwasser-Push für neue Geräte aus, Raumtemperatur für Heizkreis 2 und 3, gemeinsames Auslesen für die Geräte eines BSB-LAN sowie Links zu Quellcode und Support.",
+    "nl": "Klaar voor andere installaties: Duits en Nederlands, neutrale namen (BSB-LAN), thermostaatklasse tenzij een warmtepomp wordt herkend, verhoging van het setpoint bij warmwater-boost uit voor nieuwe apparaten, kamertemperatuur voor verwarmingscircuit 2 en 3, gedeeld uitlezen tussen de apparaten van een BSB-LAN, en links naar broncode en support."
+  }
+}

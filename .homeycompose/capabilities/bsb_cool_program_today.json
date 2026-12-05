@@ -1,0 +1,13 @@
+{
+  "type": "string",
+  "title": {
+    "fr": "Refroidissement : programme du jour",
+    "en": "Cooling: today's program",
+    "de": "Kühlung: heutiges Programm",
+    "nl": "Koeling: programma van vandaag"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/clock.svg"
+}

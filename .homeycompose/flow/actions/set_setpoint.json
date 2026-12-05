@@ -1,0 +1,55 @@
+{
+  "id": "set_setpoint",
+  "title": {
+    "fr": "Régler une consigne",
+    "en": "Set a setpoint",
+    "de": "Sollwert einstellen",
+    "nl": "Een setpoint instellen"
+  },
+  "titleFormatted": {
+    "fr": "Régler [[setpoint]] sur [[value]] °C",
+    "en": "Set [[setpoint]] to [[value]] °C",
+    "de": "[[setpoint]] auf [[value]] °C setzen",
+    "nl": "[[setpoint]] op [[value]] °C zetten"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=bsblan&capabilities=bsb_heating_mode"
+    },
+    {
+      "type": "autocomplete",
+      "name": "setpoint",
+      "title": {
+        "fr": "Consigne",
+        "en": "Setpoint",
+        "de": "Sollwert",
+        "nl": "Setpoint"
+      },
+      "placeholder": {
+        "fr": "Consigne",
+        "en": "Setpoint",
+        "de": "Sollwert",
+        "nl": "Setpoint"
+      }
+    },
+    {
+      "type": "number",
+      "name": "value",
+      "title": {
+        "fr": "Température (°C)",
+        "en": "Temperature (°C)",
+        "de": "Temperatur (°C)",
+        "nl": "Temperatuur (°C)"
+      },
+      "placeholder": {
+        "fr": "21",
+        "en": "21",
+        "de": "21",
+        "nl": "21"
+      },
+      "step": 0.1
+    }
+  ]
+}

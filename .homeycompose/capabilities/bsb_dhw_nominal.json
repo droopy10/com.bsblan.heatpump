@@ -1,0 +1,16 @@
+{
+  "type": "number",
+  "title": {
+    "fr": "Consigne nominale eau chaude (1610)",
+    "en": "DHW nominal setpoint (1610)",
+    "de": "Warmwasser-Nennsollwert (1610)",
+    "nl": "Nominaal warmwatersetpoint (1610)"
+  },
+  "decimals": 1,
+  "units": "°C",
+  "insights": true,
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/setpoint.svg"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "number",
+  "title": {
+    "fr": "Énergie consommée (3113)",
+    "en": "Energy brought in (3113)",
+    "de": "Zugeführte Energie (3113)",
+    "nl": "Toegevoerde energie (3113)"
+  },
+  "getable": true,
+  "setable": false,
+  "decimals": 0,
+  "units": "kWh",
+  "insights": true,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/bolt.svg"
+}

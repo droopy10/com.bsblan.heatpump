@@ -1,0 +1,13 @@
+{
+  "type": "string",
+  "title": {
+    "fr": "État pompe à chaleur (8006)",
+    "en": "Heat pump state (8006)",
+    "de": "Wärmepumpenstatus (8006)",
+    "nl": "Status warmtepomp (8006)"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/heatpump.svg"
+}

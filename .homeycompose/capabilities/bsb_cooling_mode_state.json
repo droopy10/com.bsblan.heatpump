@@ -1,0 +1,13 @@
+{
+  "type": "string",
+  "title": {
+    "fr": "Mode refroidissement (901)",
+    "en": "Cooling mode (901)",
+    "de": "Kühlbetriebsart (901)",
+    "nl": "Koelmodus (901)"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/mode.svg"
+}

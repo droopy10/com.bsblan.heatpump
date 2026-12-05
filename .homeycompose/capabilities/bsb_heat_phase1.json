@@ -1,0 +1,13 @@
+{
+  "type": "string",
+  "title": {
+    "fr": "Plage 1 du jour",
+    "en": "Period 1 today",
+    "de": "Phase 1 heute",
+    "nl": "Periode 1 vandaag"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/clock.svg"
+}

@@ -1,0 +1,14 @@
+{
+  "type": "boolean",
+  "title": {
+    "fr": "Pompe refroidissement 1 (8751)",
+    "en": "Cooling circuit pump 1 (8751)",
+    "de": "Kühlkreispumpe 1 (8751)",
+    "nl": "Koelcircuitpomp 1 (8751)"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "insights": true,
+  "icon": "/assets/icons/pump.svg"
+}

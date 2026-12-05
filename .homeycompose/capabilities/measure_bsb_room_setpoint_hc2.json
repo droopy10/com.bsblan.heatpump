@@ -1,0 +1,16 @@
+{
+  "type": "number",
+  "title": {
+    "fr": "Consigne ambiante circuit 2, régulateur (8771)",
+    "en": "Room setpoint circuit 2, controller (8771)",
+    "de": "Raumsollwert Kreis 2, Regler (8771)",
+    "nl": "Kamersetpoint circuit 2, regelaar (8771)"
+  },
+  "getable": true,
+  "setable": false,
+  "decimals": 1,
+  "units": "°C",
+  "insights": true,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/setpoint.svg"
+}

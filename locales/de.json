@@ -1,0 +1,38 @@
+{
+  "device_prefix": "BSB-LAN",
+  "kinds": {
+    "control": "Regelung",
+    "dhw": "Status Warmwasser",
+    "heating": "Status Heizung",
+    "cooling": "Status Kühlung",
+    "heating2": "Heizkreis 2",
+    "heating3": "Heizkreis 3"
+  },
+  "errors": {
+    "address_missing": "Geben Sie die Adresse des BSB-LAN-Adapters ein",
+    "unexpected_response": "Unerwartete Antwort: Dies scheint kein BSB-LAN-Adapter zu sein",
+    "unauthorized": "Zugriff verweigert (HTTP 401): Benutzer und Passwort prüfen (benutzer:passwort@adresse)",
+    "unreachable": "BSB-LAN nicht erreichbar: __msg__",
+    "no_such_setting": "Dieses Gerät hat diese Einstellung nicht",
+    "write_refused": "Schreiben abgelehnt (Parameter __param__, Status __status__)",
+    "control_only": "Wählen Sie das Gerät Regelung oder ein Gerät Heizkreis 2 bzw. 3",
+    "invalid_temperature": "Ungültige Temperatur: __value__",
+    "send_refused": "Senden abgelehnt (Parameter __param__, Status __status__)",
+    "connection_failed": "Verbindung fehlgeschlagen: __msg__",
+    "mode_unknown": "Diese Betriebsart (__value__) wird vom Regler nicht akzeptiert (akzeptiert: __codes__)",
+    "slots_count": "Geben Sie 1 bis 3 Phasen durch Leerzeichen getrennt ein, z. B. 05:00-06:00 15:30-16:50",
+    "slot_format": "Unlesbare Phase: __slot__ (erwartet hh:mm-hh:mm)",
+    "slot_order": "Phase __slot__: Der Beginn muss vor dem Ende liegen",
+    "slot_overlap": "Phasen dürfen sich nicht überschneiden",
+    "cooling_24h": "Die Kühlung ist 24h/24 freigegeben (Reglerzeile 907): Es gibt kein Zeitprogramm einzustellen",
+    "cooling_uses_heating": "Die Kühlung folgt dem Heizungs-Zeitprogramm (Reglerzeile 907): Stellen Sie stattdessen das Heizprogramm ein",
+    "program_check": "Der Regler hat die Phasen für Parameter __params__ nicht übernommen",
+    "custom_format": "Ungültige Parameternummern: __list__ (nur Ziffern, durch Kommas getrennt)",
+    "custom_count": "Höchstens __max__ zusätzliche Parameter pro Gerät",
+    "custom_unknown": "Dem Regler unbekannte Parameter: __list__"
+  },
+  "notifications": {
+    "rescan": "BSB-LAN-Analyse: __added__ Wert(e) hinzugefügt, __lost__ antworten nicht mehr (beibehalten)__list__",
+    "new_kinds": "Verfügbare, noch nicht hinzugefügte Geräte auf diesem BSB-LAN: __list__ (Gerät hinzufügen › BSB-LAN)"
+  }
+}

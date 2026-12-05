@@ -1,0 +1,16 @@
+{
+  "type": "number",
+  "title": {
+    "fr": "Consigne ambiante, régulateur (8741)",
+    "en": "Room setpoint, controller (8741)",
+    "de": "Raumsollwert, Regler (8741)",
+    "nl": "Kamersetpoint, regelaar (8741)"
+  },
+  "getable": true,
+  "setable": false,
+  "decimals": 1,
+  "units": "°C",
+  "insights": true,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/setpoint.svg"
+}

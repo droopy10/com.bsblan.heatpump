@@ -1,0 +1,14 @@
+{
+  "type": "boolean",
+  "title": {
+    "en": "DHW push active (8003)",
+    "fr": "Forçage ECS en cours (8003)",
+    "de": "Warmwasser-Push aktiv (8003)",
+    "nl": "Warmwater-boost actief (8003)"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "insights": true,
+  "icon": "/assets/icons/boost.svg"
+}

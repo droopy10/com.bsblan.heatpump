@@ -1,0 +1,13 @@
+{
+  "type": "string",
+  "title": {
+    "fr": "Eau chaude : début 1re phase (561)",
+    "en": "DHW: 1st phase on (561)",
+    "de": "Warmwasser: Beginn 1. Phase (561)",
+    "nl": "Warm water: begin 1e periode (561)"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/clock.svg"
+}

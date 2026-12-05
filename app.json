@@ -1,0 +1,3199 @@
+{
+  "_comment": "This file is generated. Please edit .homeycompose/app.json instead.",
+  "id": "com.bsblan.heatpump",
+  "version": "0.6.0",
+  "compatibility": ">=12.0.0",
+  "sdk": 3,
+  "platforms": [
+    "local"
+  ],
+  "name": {
+    "en": "BSB-LAN",
+    "fr": "BSB-LAN",
+    "de": "BSB-LAN",
+    "nl": "BSB-LAN"
+  },
+  "description": {
+    "en": "Local control of your heat pump or boiler through a BSB-LAN adapter",
+    "fr": "Pilotage local de votre pompe à chaleur ou chaudière via un adaptateur BSB-LAN",
+    "de": "Lokale Steuerung Ihrer Wärmepumpe oder Ihres Heizkessels über einen BSB-LAN-Adapter",
+    "nl": "Lokale bediening van uw warmtepomp of cv-ketel via een BSB-LAN-adapter"
+  },
+  "category": [
+    "climate"
+  ],
+  "tags": {
+    "en": [
+      "bsb-lan",
+      "bsb",
+      "lpb",
+      "siemens",
+      "heat pump",
+      "boiler",
+      "heating",
+      "hot water",
+      "cooling"
+    ],
+    "fr": [
+      "bsb-lan",
+      "siemens",
+      "pompe à chaleur",
+      "chaudière",
+      "chauffage",
+      "eau chaude",
+      "refroidissement"
+    ],
+    "de": [
+      "bsb-lan",
+      "bsb",
+      "lpb",
+      "siemens",
+      "wärmepumpe",
+      "heizkessel",
+      "heizung",
+      "warmwasser",
+      "kühlung"
+    ],
+    "nl": [
+      "bsb-lan",
+      "bsb",
+      "lpb",
+      "siemens",
+      "warmtepomp",
+      "cv-ketel",
+      "verwarming",
+      "warm water",
+      "koeling"
+    ]
+  },
+  "brandColor": "#16384A",
+  "images": {
+    "small": "/assets/images/small.png",
+    "large": "/assets/images/large.png",
+    "xlarge": "/assets/images/xlarge.png"
+  },
+  "permissions": [],
+  "author": {
+    "name": "Bachler"
+  },
+  "source": "https://github.com/droopy10/com.bsblan.heatpump",
+  "support": "https://github.com/droopy10/com.bsblan.heatpump/issues",
+  "bugs": {
+    "url": "https://github.com/droopy10/com.bsblan.heatpump/issues"
+  },
+  "flow": {
+    "triggers": [
+      {
+        "id": "flag_changed",
+        "title": {
+          "fr": "Une pompe ou un forçage change d'état",
+          "en": "A pump or forced charge changed state",
+          "de": "Eine Pumpe oder der Push hat den Zustand geändert",
+          "nl": "Een pomp of boost is van status veranderd"
+        },
+        "titleFormatted": {
+          "fr": "[[flag]] devient [[state]]",
+          "en": "[[flag]] becomes [[state]]",
+          "de": "[[flag]] wird [[state]]",
+          "nl": "[[flag]] wordt [[state]]"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=bsblan"
+          },
+          {
+            "type": "autocomplete",
+            "name": "flag",
+            "title": {
+              "fr": "Élément",
+              "en": "Item",
+              "de": "Element",
+              "nl": "Element"
+            },
+            "placeholder": {
+              "fr": "Élément",
+              "en": "Item",
+              "de": "Element",
+              "nl": "Element"
+            }
+          },
+          {
+            "type": "dropdown",
+            "name": "state",
+            "title": {
+              "fr": "État",
+              "en": "State",
+              "de": "Status",
+              "nl": "Status"
+            },
+            "values": [
+              {
+                "id": "on",
+                "label": {
+                  "fr": "actif / allumé",
+                  "en": "on",
+                  "de": "ein",
+                  "nl": "aan"
+                }
+              },
+              {
+                "id": "off",
+                "label": {
+                  "fr": "inactif / éteint",
+                  "en": "off",
+                  "de": "aus",
+                  "nl": "uit"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mode_changed",
+        "title": {
+          "fr": "Un mode change",
+          "en": "A mode changed",
+          "de": "Eine Betriebsart hat sich geändert",
+          "nl": "Een modus is gewijzigd"
+        },
+        "titleFormatted": {
+          "fr": "[[mode]] change",
+          "en": "[[mode]] changes",
+          "de": "[[mode]] ändert sich",
+          "nl": "[[mode]] verandert"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=bsblan"
+          },
+          {
+            "type": "autocomplete",
+            "name": "mode",
+            "title": {
+              "fr": "Mode",
+              "en": "Mode",
+              "de": "Betriebsart",
+              "nl": "Modus"
+            },
+            "placeholder": {
+              "fr": "Mode",
+              "en": "Mode",
+              "de": "Betriebsart",
+              "nl": "Modus"
+            }
+          }
+        ],
+        "tokens": [
+          {
+            "name": "value",
+            "type": "string",
+            "title": {
+              "fr": "Valeur (0, 1, 2, 3)",
+              "en": "Value (0, 1, 2, 3)",
+              "de": "Wert (0, 1, 2, 3)",
+              "nl": "Waarde (0, 1, 2, 3)"
+            },
+            "example": "1"
+          }
+        ]
+      },
+      {
+        "id": "text_changed",
+        "title": {
+          "fr": "Un état texte change",
+          "en": "A text state changed",
+          "de": "Ein Textstatus hat sich geändert",
+          "nl": "Een tekststatus is gewijzigd"
+        },
+        "titleFormatted": {
+          "fr": "[[text]] change",
+          "en": "[[text]] changes",
+          "de": "[[text]] ändert sich",
+          "nl": "[[text]] verandert"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=bsblan"
+          },
+          {
+            "type": "autocomplete",
+            "name": "text",
+            "title": {
+              "fr": "État",
+              "en": "State",
+              "de": "Status",
+              "nl": "Status"
+            },
+            "placeholder": {
+              "fr": "État",
+              "en": "State",
+              "de": "Status",
+              "nl": "Status"
+            }
+          }
+        ],
+        "tokens": [
+          {
+            "name": "text",
+            "type": "string",
+            "title": {
+              "fr": "Texte",
+              "en": "Text",
+              "de": "Text",
+              "nl": "Tekst"
+            },
+            "example": "Chauffage"
+          }
+        ]
+      },
+      {
+        "id": "value_above",
+        "title": {
+          "fr": "Une mesure dépasse un seuil",
+          "en": "A measurement rises above a threshold",
+          "de": "Ein Messwert steigt über einen Schwellwert",
+          "nl": "Een meetwaarde stijgt boven een drempel"
+        },
+        "titleFormatted": {
+          "fr": "[[measure]] devient supérieur à [[threshold]]",
+          "en": "[[measure]] rises above [[threshold]]",
+          "de": "[[measure]] steigt über [[threshold]]",
+          "nl": "[[measure]] stijgt boven [[threshold]]"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=bsblan"
+          },
+          {
+            "type": "autocomplete",
+            "name": "measure",
+            "title": {
+              "fr": "Mesure",
+              "en": "Measurement",
+              "de": "Messwert",
+              "nl": "Meetwaarde"
+            },
+            "placeholder": {
+              "fr": "Mesure",
+              "en": "Measurement",
+              "de": "Messwert",
+              "nl": "Meetwaarde"
+            }
+          },
+          {
+            "type": "number",
+            "name": "threshold",
+            "title": {
+              "fr": "Seuil",
+              "en": "Threshold",
+              "de": "Schwellwert",
+              "nl": "Drempel"
+            },
+            "placeholder": {
+              "fr": "20",
+              "en": "20",
+              "de": "20",
+              "nl": "20"
+            },
+            "step": 0.1
+          }
+        ],
+        "tokens": [
+          {
+            "name": "value",
+            "type": "number",
+            "title": {
+              "fr": "Valeur",
+              "en": "Value",
+              "de": "Wert",
+              "nl": "Waarde"
+            },
+            "example": 20
+          }
+        ]
+      },
+      {
+        "id": "value_below",
+        "title": {
+          "fr": "Une mesure passe sous un seuil",
+          "en": "A measurement drops below a threshold",
+          "de": "Ein Messwert fällt unter einen Schwellwert",
+          "nl": "Een meetwaarde daalt onder een drempel"
+        },
+        "titleFormatted": {
+          "fr": "[[measure]] devient inférieur à [[threshold]]",
+          "en": "[[measure]] drops below [[threshold]]",
+          "de": "[[measure]] fällt unter [[threshold]]",
+          "nl": "[[measure]] daalt onder [[threshold]]"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=bsblan"
+          },
+          {
+            "type": "autocomplete",
+            "name": "measure",
+            "title": {
+              "fr": "Mesure",
+              "en": "Measurement",
+              "de": "Messwert",
+              "nl": "Meetwaarde"
+            },
+            "placeholder": {
+              "fr": "Mesure",
+              "en": "Measurement",
+              "de": "Messwert",
+              "nl": "Meetwaarde"
+            }
+          },
+          {
+            "type": "number",
+            "name": "threshold",
+            "title": {
+              "fr": "Seuil",
+              "en": "Threshold",
+              "de": "Schwellwert",
+              "nl": "Drempel"
+            },
+            "placeholder": {
+              "fr": "20",
+              "en": "20",
+              "de": "20",
+              "nl": "20"
+            },
+            "step": 0.1
+          }
+        ],
+        "tokens": [
+          {
+            "name": "value",
+            "type": "number",
+            "title": {
+              "fr": "Valeur",
+              "en": "Value",
+              "de": "Wert",
+              "nl": "Waarde"
+            },
+            "example": 20
+          }
+        ]
+      },
+      {
+        "id": "value_changed",
+        "title": {
+          "fr": "Une mesure change",
+          "en": "A measurement changed",
+          "de": "Ein Messwert hat sich geändert",
+          "nl": "Een meetwaarde is gewijzigd"
+        },
+        "titleFormatted": {
+          "fr": "[[measure]] change",
+          "en": "[[measure]] changes",
+          "de": "[[measure]] ändert sich",
+          "nl": "[[measure]] verandert"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=bsblan"
+          },
+          {
+            "type": "autocomplete",
+            "name": "measure",
+            "title": {
+              "fr": "Mesure",
+              "en": "Measurement",
+              "de": "Messwert",
+              "nl": "Meetwaarde"
+            },
+            "placeholder": {
+              "fr": "Mesure",
+              "en": "Measurement",
+              "de": "Messwert",
+              "nl": "Meetwaarde"
+            }
+          }
+        ],
+        "tokens": [
+          {
+            "name": "value",
+            "type": "number",
+            "title": {
+              "fr": "Valeur",
+              "en": "Value",
+              "de": "Wert",
+              "nl": "Waarde"
+            },
+            "example": 20
+          }
+        ]
+      }
+    ],
+    "conditions": [
+      {
+        "id": "cooling_mode_is",
+        "title": {
+          "en": "Cooling mode is",
+          "fr": "Le mode refroidissement est",
+          "de": "Kühlbetriebsart ist",
+          "nl": "Koelmodus is"
+        },
+        "titleFormatted": {
+          "en": "Cooling mode !{{is|is not}} [[mode]]",
+          "fr": "Le mode refroidissement !{{est|n'est pas}} [[mode]]",
+          "de": "Kühlbetriebsart !{{ist|ist nicht}} [[mode]]",
+          "nl": "Koelmodus !{{is|is niet}} [[mode]]"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=bsblan&capabilities=bsb_cooling_mode"
+          },
+          {
+            "type": "dropdown",
+            "name": "mode",
+            "title": {
+              "fr": "Mode",
+              "en": "Mode",
+              "de": "Betriebsart",
+              "nl": "Modus"
+            },
+            "values": [
+              {
+                "id": "0",
+                "label": {
+                  "fr": "Protection",
+                  "en": "Protection",
+                  "de": "Schutzbetrieb",
+                  "nl": "Beveiliging"
+                }
+              },
+              {
+                "id": "1",
+                "label": {
+                  "fr": "Automatique",
+                  "en": "Automatic",
+                  "de": "Automatik",
+                  "nl": "Automatisch"
+                }
+              },
+              {
+                "id": "2",
+                "label": {
+                  "fr": "Réduit",
+                  "en": "Reduced",
+                  "de": "Reduziert",
+                  "nl": "Gereduceerd"
+                }
+              },
+              {
+                "id": "3",
+                "label": {
+                  "fr": "Confort",
+                  "en": "Comfort",
+                  "de": "Komfort",
+                  "nl": "Comfort"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dhw_mode_is",
+        "title": {
+          "en": "DHW mode is",
+          "fr": "Le mode eau chaude est",
+          "de": "Warmwasser-Betriebsart ist",
+          "nl": "Warmwatermodus is"
+        },
+        "titleFormatted": {
+          "en": "DHW mode !{{is|is not}} [[mode]]",
+          "fr": "Le mode eau chaude !{{est|n'est pas}} [[mode]]",
+          "de": "Warmwasser-Betriebsart !{{ist|ist nicht}} [[mode]]",
+          "nl": "Warmwatermodus !{{is|is niet}} [[mode]]"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=bsblan&capabilities=bsb_dhw_mode"
+          },
+          {
+            "type": "dropdown",
+            "name": "mode",
+            "title": {
+              "fr": "Mode",
+              "en": "Mode",
+              "de": "Betriebsart",
+              "nl": "Modus"
+            },
+            "values": [
+              {
+                "id": "0",
+                "label": {
+                  "fr": "Arrêt",
+                  "en": "Off",
+                  "de": "Aus",
+                  "nl": "Uit"
+                }
+              },
+              {
+                "id": "1",
+                "label": {
+                  "fr": "Marche",
+                  "en": "On",
+                  "de": "Ein",
+                  "nl": "Aan"
+                }
+              },
+              {
+                "id": "2",
+                "label": {
+                  "fr": "Éco",
+                  "en": "Eco",
+                  "de": "Eco",
+                  "nl": "Eco"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "flag_is",
+        "title": {
+          "fr": "Un élément est actif",
+          "en": "An item is active",
+          "de": "Ein Element ist aktiv",
+          "nl": "Een element is actief"
+        },
+        "titleFormatted": {
+          "fr": "[[flag]] est !{{actif|inactif}}",
+          "en": "[[flag]] is !{{active|inactive}}",
+          "de": "[[flag]] ist !{{aktiv|inaktiv}}",
+          "nl": "[[flag]] is !{{actief|inactief}}"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=bsblan"
+          },
+          {
+            "type": "autocomplete",
+            "name": "flag",
+            "title": {
+              "fr": "Élément",
+              "en": "Item",
+              "de": "Element",
+              "nl": "Element"
+            },
+            "placeholder": {
+              "fr": "Élément",
+              "en": "Item",
+              "de": "Element",
+              "nl": "Element"
+            }
+          }
+        ]
+      },
+      {
+        "id": "heating_mode_is",
+        "title": {
+          "en": "Heating mode is",
+          "fr": "Le mode chauffage est",
+          "de": "Heizbetriebsart ist",
+          "nl": "Verwarmingsmodus is"
+        },
+        "titleFormatted": {
+          "en": "Heating mode !{{is|is not}} [[mode]]",
+          "fr": "Le mode chauffage !{{est|n'est pas}} [[mode]]",
+          "de": "Heizbetriebsart !{{ist|ist nicht}} [[mode]]",
+          "nl": "Verwarmingsmodus !{{is|is niet}} [[mode]]"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=bsblan&capabilities=bsb_heating_mode"
+          },
+          {
+            "type": "dropdown",
+            "name": "mode",
+            "title": {
+              "fr": "Mode",
+              "en": "Mode",
+              "de": "Betriebsart",
+              "nl": "Modus"
+            },
+            "values": [
+              {
+                "id": "0",
+                "label": {
+                  "fr": "Protection",
+                  "en": "Protection",
+                  "de": "Schutzbetrieb",
+                  "nl": "Beveiliging"
+                }
+              },
+              {
+                "id": "1",
+                "label": {
+                  "fr": "Automatique",
+                  "en": "Automatic",
+                  "de": "Automatik",
+                  "nl": "Automatisch"
+                }
+              },
+              {
+                "id": "2",
+                "label": {
+                  "fr": "Réduit",
+                  "en": "Reduced",
+                  "de": "Reduziert",
+                  "nl": "Gereduceerd"
+                }
+              },
+              {
+                "id": "3",
+                "label": {
+                  "fr": "Confort",
+                  "en": "Comfort",
+                  "de": "Komfort",
+                  "nl": "Comfort"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "in_comfort_phase",
+        "title": {
+          "fr": "Le programme est dans une phase de confort",
+          "en": "The program is in a comfort period",
+          "de": "Das Zeitprogramm ist in einer Komfortphase",
+          "nl": "Het tijdprogramma is in een comfortperiode"
+        },
+        "titleFormatted": {
+          "fr": "Le programme [[program]] !{{est|n'est pas}} dans une phase de confort",
+          "en": "The [[program]] program !{{is|is not}} in a comfort period",
+          "de": "Das Programm [[program]] !{{ist|ist nicht}} in einer Komfortphase",
+          "nl": "Het programma [[program]] !{{is|is niet}} in een comfortperiode"
+        },
+        "hint": {
+          "fr": "Lit le programme horaire du jour dans le régulateur et le compare à l'heure actuelle. Refroidissement libéré 24h/24 (ligne 907) : toujours vrai.",
+          "en": "Reads today's time program from the controller and compares it with the current time. Cooling released 24h/24 (line 907): always true.",
+          "de": "Liest das heutige Zeitprogramm aus dem Regler und vergleicht es mit der aktuellen Uhrzeit. Kühlung 24h/24 freigegeben (Zeile 907): immer wahr.",
+          "nl": "Leest het tijdprogramma van vandaag uit de regelaar en vergelijkt het met de huidige tijd. Koeling 24u/24 vrijgegeven (regel 907): altijd waar."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=bsblan"
+          },
+          {
+            "type": "dropdown",
+            "name": "program",
+            "title": {
+              "fr": "Programme",
+              "en": "Program",
+              "de": "Programm",
+              "nl": "Programma"
+            },
+            "values": [
+              {
+                "id": "heating",
+                "label": {
+                  "fr": "chauffage (circuit 1)",
+                  "en": "heating (circuit 1)",
+                  "de": "Heizung (Kreis 1)",
+                  "nl": "verwarming (circuit 1)"
+                }
+              },
+              {
+                "id": "heating2",
+                "label": {
+                  "fr": "chauffage circuit 2",
+                  "en": "heating circuit 2",
+                  "de": "Heizkreis 2",
+                  "nl": "verwarmingscircuit 2"
+                }
+              },
+              {
+                "id": "heating3",
+                "label": {
+                  "fr": "chauffage circuit 3",
+                  "en": "heating circuit 3",
+                  "de": "Heizkreis 3",
+                  "nl": "verwarmingscircuit 3"
+                }
+              },
+              {
+                "id": "dhw",
+                "label": {
+                  "fr": "eau chaude",
+                  "en": "hot water",
+                  "de": "Warmwasser",
+                  "nl": "warm water"
+                }
+              },
+              {
+                "id": "cooling",
+                "label": {
+                  "fr": "refroidissement",
+                  "en": "cooling",
+                  "de": "Kühlung",
+                  "nl": "koeling"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "text_contains",
+        "title": {
+          "en": "A text state contains",
+          "fr": "Un état texte contient",
+          "de": "Ein Textstatus enthält",
+          "nl": "Een tekststatus bevat"
+        },
+        "titleFormatted": {
+          "en": "[[text]] !{{contains|does not contain}} [[contains]]",
+          "fr": "[[text]] !{{contient|ne contient pas}} [[contains]]",
+          "de": "[[text]] !{{enthält|enthält nicht}} [[contains]]",
+          "nl": "[[text]] !{{bevat|bevat niet}} [[contains]]"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=bsblan"
+          },
+          {
+            "type": "autocomplete",
+            "name": "text",
+            "title": {
+              "fr": "État",
+              "en": "State",
+              "de": "Status",
+              "nl": "Status"
+            },
+            "placeholder": {
+              "fr": "État",
+              "en": "State",
+              "de": "Status",
+              "nl": "Status"
+            }
+          },
+          {
+            "type": "text",
+            "name": "contains",
+            "title": {
+              "fr": "Texte",
+              "en": "Text",
+              "de": "Text",
+              "nl": "Tekst"
+            },
+            "placeholder": {
+              "fr": "Chauffage",
+              "en": "Heating",
+              "de": "Heizung",
+              "nl": "Verwarming"
+            }
+          }
+        ]
+      },
+      {
+        "id": "value_compare",
+        "title": {
+          "fr": "Comparer une mesure à un seuil",
+          "en": "Compare a measurement to a threshold",
+          "de": "Messwert mit Schwellwert vergleichen",
+          "nl": "Meetwaarde vergelijken met een drempel"
+        },
+        "titleFormatted": {
+          "fr": "[[measure]] est !{{supérieur|inférieur}} à [[threshold]]",
+          "en": "[[measure]] is !{{above|below}} [[threshold]]",
+          "de": "[[measure]] ist !{{über|unter}} [[threshold]]",
+          "nl": "[[measure]] is !{{boven|onder}} [[threshold]]"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=bsblan"
+          },
+          {
+            "type": "autocomplete",
+            "name": "measure",
+            "title": {
+              "fr": "Mesure",
+              "en": "Measurement",
+              "de": "Messwert",
+              "nl": "Meetwaarde"
+            },
+            "placeholder": {
+              "fr": "Mesure",
+              "en": "Measurement",
+              "de": "Messwert",
+              "nl": "Meetwaarde"
+            }
+          },
+          {
+            "type": "number",
+            "name": "threshold",
+            "title": {
+              "fr": "Seuil",
+              "en": "Threshold",
+              "de": "Schwellwert",
+              "nl": "Drempel"
+            },
+            "placeholder": {
+              "fr": "20",
+              "en": "20",
+              "de": "20",
+              "nl": "20"
+            },
+            "step": 0.1
+          }
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "refresh",
+        "title": {
+          "fr": "Actualiser les valeurs",
+          "en": "Refresh values",
+          "de": "Werte aktualisieren",
+          "nl": "Waarden vernieuwen"
+        },
+        "titleFormatted": {
+          "fr": "Actualiser les valeurs maintenant",
+          "en": "Refresh values now",
+          "de": "Werte jetzt aktualisieren",
+          "nl": "Waarden nu vernieuwen"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=bsblan"
+          }
+        ]
+      },
+      {
+        "id": "rescan",
+        "title": {
+          "en": "Analyse the controller again",
+          "fr": "Analyser à nouveau le régulateur",
+          "de": "Regler erneut analysieren",
+          "nl": "Regelaar opnieuw analyseren"
+        },
+        "titleFormatted": {
+          "en": "Analyse the controller again",
+          "fr": "Analyser à nouveau le régulateur",
+          "de": "Regler erneut analysieren",
+          "nl": "Regelaar opnieuw analyseren"
+        },
+        "hint": {
+          "en": "Adds to the devices of this BSB-LAN the values that now respond. Nothing is removed: values that no longer respond are only reported in a notification.",
+          "fr": "Ajoute aux appareils de ce BSB-LAN les valeurs qui répondent désormais. Rien n'est retiré : les valeurs qui ne répondent plus sont seulement signalées dans une notification.",
+          "de": "Fügt den Geräten dieses BSB-LAN die Werte hinzu, die jetzt antworten. Es wird nichts entfernt: Werte, die nicht mehr antworten, werden nur in einer Benachrichtigung gemeldet.",
+          "nl": "Voegt aan de apparaten van deze BSB-LAN de waarden toe die nu antwoorden. Er wordt niets verwijderd: waarden die niet meer antwoorden worden alleen in een melding vermeld."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=bsblan"
+          }
+        ]
+      },
+      {
+        "id": "send_room_temperature",
+        "title": {
+          "en": "Send room temperature to the controller",
+          "fr": "Envoyer la température ambiante au régulateur",
+          "de": "Raumtemperatur an den Regler senden",
+          "nl": "Kamertemperatuur naar de regelaar sturen"
+        },
+        "titleFormatted": {
+          "en": "Send room temperature [[temperature]] to the controller",
+          "fr": "Envoyer la température ambiante [[temperature]] au régulateur",
+          "de": "Raumtemperatur [[temperature]] an den Regler senden",
+          "nl": "Kamertemperatuur [[temperature]] naar de regelaar sturen"
+        },
+        "hint": {
+          "en": "Sends the room temperature to the controller (INF message): choose the Control device for heating circuit 1 (parameter 10000), or a heating circuit 2 or 3 device (10001, 10002).",
+          "fr": "Envoie la température ambiante au régulateur (message INF) : choisissez l'appareil Régulation pour le circuit de chauffage 1 (paramètre 10000), ou un appareil circuit 2 ou 3 (10001, 10002).",
+          "de": "Sendet die Raumtemperatur an den Regler (INF-Telegramm): Gerät Regelung für Heizkreis 1 (Parameter 10000) oder ein Gerät Heizkreis 2 bzw. 3 (10001, 10002) wählen.",
+          "nl": "Stuurt de kamertemperatuur naar de regelaar (INF-bericht): kies het apparaat Regeling voor verwarmingscircuit 1 (parameter 10000), of een apparaat verwarmingscircuit 2 of 3 (10001, 10002)."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=bsblan"
+          },
+          {
+            "type": "number",
+            "name": "temperature",
+            "title": {
+              "en": "Temperature",
+              "fr": "Température",
+              "de": "Temperatur",
+              "nl": "Temperatuur"
+            },
+            "placeholder": {
+              "en": "21.5",
+              "fr": "21.5",
+              "de": "21.5",
+              "nl": "21.5"
+            },
+            "min": 0,
+            "max": 50,
+            "step": 0.1
+          }
+        ]
+      },
+      {
+        "id": "set_cooling_mode",
+        "title": {
+          "fr": "Régler le mode refroidissement",
+          "en": "Set cooling mode",
+          "de": "Kühlbetriebsart einstellen",
+          "nl": "Koelmodus instellen"
+        },
+        "titleFormatted": {
+          "fr": "Mode refroidissement : [[mode]]",
+          "en": "Cooling mode: [[mode]]",
+          "de": "Kühlbetriebsart: [[mode]]",
+          "nl": "Koelmodus: [[mode]]"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=bsblan&capabilities=bsb_cooling_mode"
+          },
+          {
+            "type": "dropdown",
+            "name": "mode",
+            "title": {
+              "fr": "Mode",
+              "en": "Mode",
+              "de": "Betriebsart",
+              "nl": "Modus"
+            },
+            "values": [
+              {
+                "id": "0",
+                "label": {
+                  "fr": "Protection",
+                  "en": "Protection",
+                  "de": "Schutzbetrieb",
+                  "nl": "Beveiliging"
+                }
+              },
+              {
+                "id": "1",
+                "label": {
+                  "fr": "Automatique",
+                  "en": "Automatic",
+                  "de": "Automatik",
+                  "nl": "Automatisch"
+                }
+              },
+              {
+                "id": "2",
+                "label": {
+                  "fr": "Réduit",
+                  "en": "Reduced",
+                  "de": "Reduziert",
+                  "nl": "Gereduceerd"
+                }
+              },
+              {
+                "id": "3",
+                "label": {
+                  "fr": "Confort",
+                  "en": "Comfort",
+                  "de": "Komfort",
+                  "nl": "Comfort"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "set_dhw_force",
+        "title": {
+          "fr": "Forçage eau chaude",
+          "en": "DHW forced charge",
+          "de": "Warmwasser-Push",
+          "nl": "Warmwater-boost"
+        },
+        "titleFormatted": {
+          "fr": "[[state]] le forçage eau chaude",
+          "en": "[[state]] DHW forced charge",
+          "de": "Warmwasser-Push [[state]]",
+          "nl": "Warmwater-boost [[state]]"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=bsblan&capabilities=bsb_dhw_force"
+          },
+          {
+            "type": "dropdown",
+            "name": "state",
+            "title": {
+              "fr": "Action",
+              "en": "Action",
+              "de": "Aktion",
+              "nl": "Actie"
+            },
+            "values": [
+              {
+                "id": "on",
+                "label": {
+                  "fr": "Activer",
+                  "en": "Enable",
+                  "de": "Einschalten",
+                  "nl": "Inschakelen"
+                }
+              },
+              {
+                "id": "off",
+                "label": {
+                  "fr": "Désactiver",
+                  "en": "Disable",
+                  "de": "Ausschalten",
+                  "nl": "Uitschakelen"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "set_dhw_mode",
+        "title": {
+          "fr": "Régler le mode eau chaude",
+          "en": "Set DHW mode",
+          "de": "Warmwasser-Betriebsart einstellen",
+          "nl": "Warmwatermodus instellen"
+        },
+        "titleFormatted": {
+          "fr": "Mode eau chaude : [[mode]]",
+          "en": "DHW mode: [[mode]]",
+          "de": "Warmwasser-Betriebsart: [[mode]]",
+          "nl": "Warmwatermodus: [[mode]]"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=bsblan&capabilities=bsb_dhw_mode"
+          },
+          {
+            "type": "dropdown",
+            "name": "mode",
+            "title": {
+              "fr": "Mode",
+              "en": "Mode",
+              "de": "Betriebsart",
+              "nl": "Modus"
+            },
+            "values": [
+              {
+                "id": "0",
+                "label": {
+                  "fr": "Arrêt",
+                  "en": "Off",
+                  "de": "Aus",
+                  "nl": "Uit"
+                }
+              },
+              {
+                "id": "1",
+                "label": {
+                  "fr": "Marche",
+                  "en": "On",
+                  "de": "Ein",
+                  "nl": "Aan"
+                }
+              },
+              {
+                "id": "2",
+                "label": {
+                  "fr": "Éco",
+                  "en": "Eco",
+                  "de": "Eco",
+                  "nl": "Eco"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "set_heating_mode",
+        "title": {
+          "fr": "Régler le mode chauffage",
+          "en": "Set heating mode",
+          "de": "Heizbetriebsart einstellen",
+          "nl": "Verwarmingsmodus instellen"
+        },
+        "titleFormatted": {
+          "fr": "Mode chauffage : [[mode]]",
+          "en": "Heating mode: [[mode]]",
+          "de": "Heizbetriebsart: [[mode]]",
+          "nl": "Verwarmingsmodus: [[mode]]"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=bsblan&capabilities=bsb_heating_mode"
+          },
+          {
+            "type": "dropdown",
+            "name": "mode",
+            "title": {
+              "fr": "Mode",
+              "en": "Mode",
+              "de": "Betriebsart",
+              "nl": "Modus"
+            },
+            "values": [
+              {
+                "id": "0",
+                "label": {
+                  "fr": "Protection",
+                  "en": "Protection",
+                  "de": "Schutzbetrieb",
+                  "nl": "Beveiliging"
+                }
+              },
+              {
+                "id": "1",
+                "label": {
+                  "fr": "Automatique",
+                  "en": "Automatic",
+                  "de": "Automatik",
+                  "nl": "Automatisch"
+                }
+              },
+              {
+                "id": "2",
+                "label": {
+                  "fr": "Réduit",
+                  "en": "Reduced",
+                  "de": "Reduziert",
+                  "nl": "Gereduceerd"
+                }
+              },
+              {
+                "id": "3",
+                "label": {
+                  "fr": "Confort",
+                  "en": "Comfort",
+                  "de": "Komfort",
+                  "nl": "Comfort"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "set_setpoint",
+        "title": {
+          "fr": "Régler une consigne",
+          "en": "Set a setpoint",
+          "de": "Sollwert einstellen",
+          "nl": "Een setpoint instellen"
+        },
+        "titleFormatted": {
+          "fr": "Régler [[setpoint]] sur [[value]] °C",
+          "en": "Set [[setpoint]] to [[value]] °C",
+          "de": "[[setpoint]] auf [[value]] °C setzen",
+          "nl": "[[setpoint]] op [[value]] °C zetten"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=bsblan&capabilities=bsb_heating_mode"
+          },
+          {
+            "type": "autocomplete",
+            "name": "setpoint",
+            "title": {
+              "fr": "Consigne",
+              "en": "Setpoint",
+              "de": "Sollwert",
+              "nl": "Setpoint"
+            },
+            "placeholder": {
+              "fr": "Consigne",
+              "en": "Setpoint",
+              "de": "Sollwert",
+              "nl": "Setpoint"
+            }
+          },
+          {
+            "type": "number",
+            "name": "value",
+            "title": {
+              "fr": "Température (°C)",
+              "en": "Temperature (°C)",
+              "de": "Temperatur (°C)",
+              "nl": "Temperatuur (°C)"
+            },
+            "placeholder": {
+              "fr": "21",
+              "en": "21",
+              "de": "21",
+              "nl": "21"
+            },
+            "step": 0.1
+          }
+        ]
+      },
+      {
+        "id": "set_time_program",
+        "title": {
+          "fr": "Régler le programme horaire",
+          "en": "Set the time program",
+          "de": "Zeitprogramm einstellen",
+          "nl": "Tijdprogramma instellen"
+        },
+        "titleFormatted": {
+          "fr": "Programme [[program]], [[days]] : [[slots]]",
+          "en": "[[program]] program, [[days]]: [[slots]]",
+          "de": "Programm [[program]], [[days]]: [[slots]]",
+          "nl": "Programma [[program]], [[days]]: [[slots]]"
+        },
+        "hint": {
+          "fr": "Écrit dans le régulateur les plages de confort (1 à 3, séparées par un espace, par exemple 05:00-06:00 15:30-16:50) pour les jours choisis. Les autres jours ne changent pas. Pour le refroidissement, l'app suit la ligne 907 du régulateur.",
+          "en": "Writes the comfort periods (1 to 3, separated by a space, for example 05:00-06:00 15:30-16:50) to the controller for the chosen days. Other days are unchanged. For cooling, the app follows controller line 907.",
+          "de": "Schreibt die Komfortphasen (1 bis 3, durch Leerzeichen getrennt, z. B. 05:00-06:00 15:30-16:50) für die gewählten Tage in den Regler. Die anderen Tage bleiben unverändert. Für die Kühlung folgt die App der Reglerzeile 907.",
+          "nl": "Schrijft de comfortperiodes (1 tot 3, gescheiden door een spatie, bijvoorbeeld 05:00-06:00 15:30-16:50) voor de gekozen dagen naar de regelaar. De andere dagen blijven ongewijzigd. Voor koeling volgt de app regel 907 van de regelaar."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=bsblan"
+          },
+          {
+            "type": "dropdown",
+            "name": "program",
+            "title": {
+              "fr": "Programme",
+              "en": "Program",
+              "de": "Programm",
+              "nl": "Programma"
+            },
+            "values": [
+              {
+                "id": "heating",
+                "label": {
+                  "fr": "chauffage (circuit 1)",
+                  "en": "heating (circuit 1)",
+                  "de": "Heizung (Kreis 1)",
+                  "nl": "verwarming (circuit 1)"
+                }
+              },
+              {
+                "id": "heating2",
+                "label": {
+                  "fr": "chauffage circuit 2",
+                  "en": "heating circuit 2",
+                  "de": "Heizkreis 2",
+                  "nl": "verwarmingscircuit 2"
+                }
+              },
+              {
+                "id": "heating3",
+                "label": {
+                  "fr": "chauffage circuit 3",
+                  "en": "heating circuit 3",
+                  "de": "Heizkreis 3",
+                  "nl": "verwarmingscircuit 3"
+                }
+              },
+              {
+                "id": "dhw",
+                "label": {
+                  "fr": "eau chaude",
+                  "en": "hot water",
+                  "de": "Warmwasser",
+                  "nl": "warm water"
+                }
+              },
+              {
+                "id": "cooling",
+                "label": {
+                  "fr": "refroidissement",
+                  "en": "cooling",
+                  "de": "Kühlung",
+                  "nl": "koeling"
+                }
+              }
+            ]
+          },
+          {
+            "type": "dropdown",
+            "name": "days",
+            "title": {
+              "fr": "Jours",
+              "en": "Days",
+              "de": "Tage",
+              "nl": "Dagen"
+            },
+            "values": [
+              {
+                "id": "all",
+                "label": {
+                  "fr": "tous les jours",
+                  "en": "every day",
+                  "de": "jeden Tag",
+                  "nl": "elke dag"
+                }
+              },
+              {
+                "id": "mon_fri",
+                "label": {
+                  "fr": "du lundi au vendredi",
+                  "en": "Monday to Friday",
+                  "de": "Montag bis Freitag",
+                  "nl": "maandag tot vrijdag"
+                }
+              },
+              {
+                "id": "sat_sun",
+                "label": {
+                  "fr": "samedi et dimanche",
+                  "en": "Saturday and Sunday",
+                  "de": "Samstag und Sonntag",
+                  "nl": "zaterdag en zondag"
+                }
+              },
+              {
+                "id": "mon",
+                "label": {
+                  "fr": "lundi",
+                  "en": "Monday",
+                  "de": "Montag",
+                  "nl": "maandag"
+                }
+              },
+              {
+                "id": "tue",
+                "label": {
+                  "fr": "mardi",
+                  "en": "Tuesday",
+                  "de": "Dienstag",
+                  "nl": "dinsdag"
+                }
+              },
+              {
+                "id": "wed",
+                "label": {
+                  "fr": "mercredi",
+                  "en": "Wednesday",
+                  "de": "Mittwoch",
+                  "nl": "woensdag"
+                }
+              },
+              {
+                "id": "thu",
+                "label": {
+                  "fr": "jeudi",
+                  "en": "Thursday",
+                  "de": "Donnerstag",
+                  "nl": "donderdag"
+                }
+              },
+              {
+                "id": "fri",
+                "label": {
+                  "fr": "vendredi",
+                  "en": "Friday",
+                  "de": "Freitag",
+                  "nl": "vrijdag"
+                }
+              },
+              {
+                "id": "sat",
+                "label": {
+                  "fr": "samedi",
+                  "en": "Saturday",
+                  "de": "Samstag",
+                  "nl": "zaterdag"
+                }
+              },
+              {
+                "id": "sun",
+                "label": {
+                  "fr": "dimanche",
+                  "en": "Sunday",
+                  "de": "Sonntag",
+                  "nl": "zondag"
+                }
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "name": "slots",
+            "title": {
+              "fr": "Plages",
+              "en": "Periods",
+              "de": "Phasen",
+              "nl": "Periodes"
+            },
+            "placeholder": {
+              "fr": "05:00-06:00 15:30-16:50",
+              "en": "05:00-06:00 15:30-16:50",
+              "de": "05:00-06:00 15:30-16:50",
+              "nl": "05:00-06:00 15:30-16:50"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "drivers": [
+    {
+      "name": {
+        "en": "BSB-LAN controller",
+        "fr": "Régulateur BSB-LAN",
+        "de": "BSB-LAN-Regler",
+        "nl": "BSB-LAN-regelaar"
+      },
+      "class": "thermostat",
+      "capabilities": [
+        "target_temperature",
+        "measure_temperature",
+        "bsb_heating_mode",
+        "bsb_reduced_setpoint",
+        "bsb_dhw_mode",
+        "bsb_dhw_setpoint",
+        "bsb_dhw_reduced",
+        "bsb_dhw_force",
+        "bsb_cooling_mode",
+        "bsb_cooling_setpoint",
+        "target_temperature.cooling",
+        "bsb_cool_reduced",
+        "bsb_cool_protection"
+      ],
+      "capabilitiesOptions": {
+        "target_temperature": {
+          "min": 10,
+          "max": 35,
+          "step": 0.5,
+          "title": {
+            "en": "Heating comfort setpoint (710)",
+            "fr": "Consigne confort (710)",
+            "de": "Heizung Komfortsollwert (710)",
+            "nl": "Comfortsetpoint verwarming (710)"
+          }
+        },
+        "measure_temperature": {
+          "title": {
+            "en": "Room temperature sent (10000)",
+            "fr": "Température ambiante envoyée (10000)",
+            "de": "Gesendete Raumtemperatur (10000)",
+            "nl": "Verzonden kamertemperatuur (10000)"
+          }
+        },
+        "target_temperature.cooling": {
+          "min": 15,
+          "max": 35,
+          "step": 0.5,
+          "title": {
+            "en": "Cooling thermostat (902)",
+            "fr": "Thermostat refroidissement (902)",
+            "de": "Kühlthermostat (902)",
+            "nl": "Koelthermostaat (902)"
+          }
+        }
+      },
+      "platforms": [
+        "local"
+      ],
+      "connectivity": [
+        "lan"
+      ],
+      "images": {
+        "small": "/drivers/bsblan/assets/images/small.png",
+        "large": "/drivers/bsblan/assets/images/large.png",
+        "xlarge": "/drivers/bsblan/assets/images/xlarge.png"
+      },
+      "pair": [
+        {
+          "id": "login",
+          "template": "login_credentials",
+          "options": {
+            "usernameLabel": {
+              "en": "BSB-LAN address",
+              "fr": "Adresse BSB-LAN",
+              "de": "BSB-LAN-Adresse",
+              "nl": "BSB-LAN-adres"
+            },
+            "usernamePlaceholder": {
+              "en": "192.168.1.50 or user:password@192.168.1.50",
+              "fr": "192.168.1.50 ou utilisateur:motdepasse@192.168.1.50",
+              "de": "192.168.1.50 oder benutzer:passwort@192.168.1.50",
+              "nl": "192.168.1.50 of gebruiker:wachtwoord@192.168.1.50"
+            },
+            "passwordLabel": {
+              "en": "Passkey (- if none)",
+              "fr": "Passkey (- si aucun)",
+              "de": "Passkey (- wenn keiner)",
+              "nl": "Passkey (- indien geen)"
+            },
+            "passwordPlaceholder": {
+              "en": "-",
+              "fr": "-",
+              "de": "-",
+              "nl": "-"
+            }
+          },
+          "navigation": {
+            "next": "list_devices"
+          }
+        },
+        {
+          "id": "list_devices",
+          "template": "list_devices",
+          "navigation": {
+            "next": "add_devices"
+          }
+        },
+        {
+          "id": "add_devices",
+          "template": "add_devices"
+        }
+      ],
+      "settings": [
+        {
+          "id": "interval",
+          "type": "number",
+          "label": {
+            "en": "Polling interval (s)",
+            "fr": "Intervalle d'interrogation (s)",
+            "de": "Abfrageintervall (s)",
+            "nl": "Pollinginterval (s)"
+          },
+          "value": 60,
+          "min": 15,
+          "max": 3600
+        },
+        {
+          "type": "group",
+          "label": {
+            "en": "Extra parameters",
+            "fr": "Paramètres supplémentaires",
+            "de": "Zusätzliche Parameter",
+            "nl": "Extra parameters"
+          },
+          "children": [
+            {
+              "id": "custom_params",
+              "type": "text",
+              "label": {
+                "en": "BSB parameter numbers",
+                "fr": "Numéros de paramètres BSB",
+                "de": "BSB-Parameternummern",
+                "nl": "BSB-parameternummers"
+              },
+              "value": "",
+              "hint": {
+                "en": "Comma-separated BSB parameter numbers, for example 8326, 8456. Each one becomes a read-only tile on this device, with the name and unit given by BSB-LAN (numbers also get an Insights chart). Numbers unknown to the controller are refused. Clear a number to remove its tile.",
+                "fr": "Numéros de paramètres BSB séparés par des virgules, par exemple 8326, 8456. Chacun devient une tuile en lecture seule dans cet appareil, avec le nom et l'unité donnés par BSB-LAN (les nombres ont aussi un graphique Insights). Un numéro inconnu du régulateur est refusé. Effacez un numéro pour retirer sa tuile.",
+                "de": "Durch Kommas getrennte BSB-Parameternummern, z. B. 8326, 8456. Jede wird zu einer schreibgeschützten Kachel dieses Geräts, mit dem Namen und der Einheit von BSB-LAN (Zahlen erhalten auch ein Insights-Diagramm). Dem Regler unbekannte Nummern werden abgelehnt. Eine Nummer löschen entfernt ihre Kachel.",
+                "nl": "BSB-parameternummers gescheiden door komma's, bijvoorbeeld 8326, 8456. Elk nummer wordt een alleen-lezen tegel op dit apparaat, met de naam en eenheid van BSB-LAN (getallen krijgen ook een Insights-grafiek). Nummers die de regelaar niet kent, worden geweigerd. Wis een nummer om de tegel te verwijderen."
+              }
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "label": {
+            "en": "BSB-LAN connection",
+            "fr": "Connexion BSB-LAN",
+            "de": "BSB-LAN-Verbindung",
+            "nl": "BSB-LAN-verbinding"
+          },
+          "children": [
+            {
+              "id": "bsb_address",
+              "type": "text",
+              "value": "",
+              "label": {
+                "en": "Address",
+                "fr": "Adresse",
+                "de": "Adresse",
+                "nl": "Adres"
+              },
+              "hint": {
+                "en": "IP address or host name, with :port if needed. The connection is tested before saving, then copied to all devices of this BSB-LAN.",
+                "fr": "Adresse IP ou nom, avec :port si besoin. La connexion est testée avant l'enregistrement, puis recopiée dans tous les appareils de ce BSB-LAN.",
+                "de": "IP-Adresse oder Hostname, bei Bedarf mit :Port. Die Verbindung wird vor dem Speichern getestet und dann auf alle Geräte dieses BSB-LAN übertragen.",
+                "nl": "IP-adres of hostnaam, zo nodig met :poort. De verbinding wordt vóór het opslaan getest en daarna overgenomen in alle apparaten van deze BSB-LAN."
+              }
+            },
+            {
+              "id": "bsb_passkey",
+              "type": "text",
+              "value": "",
+              "label": {
+                "en": "Passkey (empty if none)",
+                "fr": "Passkey (vide s'il n'y en a pas)",
+                "de": "Passkey (leer, wenn keiner)",
+                "nl": "Passkey (leeg indien geen)"
+              }
+            },
+            {
+              "id": "bsb_user",
+              "type": "text",
+              "value": "",
+              "label": {
+                "en": "User (HTTP authentication, empty if none)",
+                "fr": "Utilisateur (authentification HTTP, vide s'il n'y en a pas)",
+                "de": "Benutzer (HTTP-Authentifizierung, leer wenn keiner)",
+                "nl": "Gebruiker (HTTP-authenticatie, leeg indien geen)"
+              }
+            },
+            {
+              "id": "bsb_pass",
+              "type": "password",
+              "value": "",
+              "label": {
+                "en": "Password (HTTP authentication)",
+                "fr": "Mot de passe (authentification HTTP)",
+                "de": "Passwort (HTTP-Authentifizierung)",
+                "nl": "Wachtwoord (HTTP-authenticatie)"
+              }
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "label": {
+            "en": "Hot water boost (Control device only)",
+            "fr": "Forçage eau chaude (appareil Régulation uniquement)",
+            "de": "Warmwasser-Push (nur Gerät Regelung)",
+            "nl": "Warmwater-boost (alleen apparaat Regeling)"
+          },
+          "children": [
+            {
+              "id": "dhw_push_raise",
+              "type": "checkbox",
+              "value": true,
+              "label": {
+                "en": "Raise the hot water setpoint during a boost",
+                "fr": "Monter la consigne eau chaude pendant un forçage",
+                "de": "Warmwassersollwert während eines Push anheben",
+                "nl": "Warmwatersetpoint verhogen tijdens een boost"
+              },
+              "hint": {
+                "en": "The setpoint (1610) is raised when a boost starts and set back to its previous value when the boost ends.",
+                "fr": "La consigne (1610) est montée au début du forçage, puis remise à sa valeur d'avant à la fin du forçage.",
+                "de": "Der Sollwert (1610) wird beim Start eines Push angehoben und am Ende wieder auf den vorherigen Wert gesetzt.",
+                "nl": "Het setpoint (1610) wordt bij het begin van een boost verhoogd en aan het einde teruggezet op de vorige waarde."
+              }
+            },
+            {
+              "id": "dhw_push_setpoint",
+              "type": "number",
+              "value": 58,
+              "min": 40,
+              "max": 80,
+              "step": 0.5,
+              "units": {
+                "en": "°C",
+                "fr": "°C",
+                "de": "°C",
+                "nl": "°C"
+              },
+              "label": {
+                "en": "Hot water setpoint during a boost",
+                "fr": "Consigne eau chaude pendant un forçage",
+                "de": "Warmwassersollwert während eines Push",
+                "nl": "Warmwatersetpoint tijdens een boost"
+              },
+              "hint": {
+                "en": "Check that your controller accepts this value for parameter 1610.",
+                "fr": "Vérifiez que votre régulateur accepte cette valeur pour le paramètre 1610.",
+                "de": "Prüfen Sie, ob Ihr Regler diesen Wert für Parameter 1610 akzeptiert.",
+                "nl": "Controleer of uw regelaar deze waarde voor parameter 1610 accepteert."
+              }
+            }
+          ]
+        }
+      ],
+      "id": "bsblan"
+    }
+  ],
+  "capabilities": {
+    "bsb_cool_comfort_min": {
+      "type": "number",
+      "title": {
+        "fr": "Consigne confort min refroidissement (905)",
+        "en": "Cooling comfort setpoint min (905)",
+        "de": "Kühlung Komfortsollwert min. (905)",
+        "nl": "Comfortsetpoint koeling min. (905)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 1,
+      "units": "°C",
+      "uiComponent": "sensor",
+      "insights": true,
+      "icon": "/assets/icons/setpoint.svg"
+    },
+    "bsb_cool_nominal": {
+      "type": "number",
+      "title": {
+        "fr": "Consigne refroidissement (902)",
+        "en": "Cooling setpoint (902)",
+        "de": "Kühlsollwert (902)",
+        "nl": "Koelsetpoint (902)"
+      },
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/setpoint.svg"
+    },
+    "bsb_cool_phase1": {
+      "type": "string",
+      "title": {
+        "fr": "Plage 1 du jour",
+        "en": "Period 1 today",
+        "de": "Phase 1 heute",
+        "nl": "Periode 1 vandaag"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/clock.svg"
+    },
+    "bsb_cool_phase2": {
+      "type": "string",
+      "title": {
+        "fr": "Plage 2 du jour",
+        "en": "Period 2 today",
+        "de": "Phase 2 heute",
+        "nl": "Periode 2 vandaag"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/clock.svg"
+    },
+    "bsb_cool_phase3": {
+      "type": "string",
+      "title": {
+        "fr": "Plage 3 du jour",
+        "en": "Period 3 today",
+        "de": "Phase 3 heute",
+        "nl": "Periode 3 vandaag"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/clock.svg"
+    },
+    "bsb_cool_program_today": {
+      "type": "string",
+      "title": {
+        "fr": "Refroidissement : programme du jour",
+        "en": "Cooling: today's program",
+        "de": "Kühlung: heutiges Programm",
+        "nl": "Koeling: programma van vandaag"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/clock.svg"
+    },
+    "bsb_cool_protection": {
+      "type": "number",
+      "title": {
+        "fr": "Consigne protection refroidissement (904)",
+        "en": "Cooling protection setpoint (904)",
+        "de": "Kühlung Schutzsollwert (904)",
+        "nl": "Beveiligingssetpoint koeling (904)"
+      },
+      "getable": true,
+      "setable": true,
+      "decimals": 1,
+      "units": "°C",
+      "min": 5,
+      "max": 40,
+      "step": 0.5,
+      "uiComponent": "slider",
+      "icon": "/assets/icons/setpoint.svg"
+    },
+    "bsb_cool_pump": {
+      "type": "boolean",
+      "title": {
+        "fr": "Pompe refroidissement 1 (8751)",
+        "en": "Cooling circuit pump 1 (8751)",
+        "de": "Kühlkreispumpe 1 (8751)",
+        "nl": "Koelcircuitpomp 1 (8751)"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "insights": true,
+      "icon": "/assets/icons/pump.svg"
+    },
+    "bsb_cool_reduced": {
+      "type": "number",
+      "title": {
+        "fr": "Consigne réduite refroidissement (903)",
+        "en": "Cooling reduced setpoint (903)",
+        "de": "Kühlung reduzierter Sollwert (903)",
+        "nl": "Gereduceerd setpoint koeling (903)"
+      },
+      "getable": true,
+      "setable": true,
+      "decimals": 1,
+      "units": "°C",
+      "min": 5,
+      "max": 40,
+      "step": 0.5,
+      "uiComponent": "slider",
+      "icon": "/assets/icons/setpoint.svg"
+    },
+    "bsb_cooling_mode": {
+      "type": "enum",
+      "title": {
+        "en": "Cooling mode (901)",
+        "fr": "Mode refroidissement (901)",
+        "de": "Kühlbetriebsart (901)",
+        "nl": "Koelmodus (901)"
+      },
+      "getable": true,
+      "setable": true,
+      "uiComponent": "picker",
+      "values": [
+        {
+          "id": "0",
+          "title": {
+            "en": "Protection",
+            "fr": "Protection",
+            "de": "Schutzbetrieb",
+            "nl": "Beveiliging"
+          }
+        },
+        {
+          "id": "1",
+          "title": {
+            "en": "Automatic",
+            "fr": "Automatique",
+            "de": "Automatik",
+            "nl": "Automatisch"
+          }
+        },
+        {
+          "id": "2",
+          "title": {
+            "en": "Reduced",
+            "fr": "Réduit",
+            "de": "Reduziert",
+            "nl": "Gereduceerd"
+          }
+        },
+        {
+          "id": "3",
+          "title": {
+            "en": "Comfort",
+            "fr": "Confort",
+            "de": "Komfort",
+            "nl": "Comfort"
+          }
+        }
+      ],
+      "icon": "/assets/icons/mode.svg"
+    },
+    "bsb_cooling_mode_state": {
+      "type": "string",
+      "title": {
+        "fr": "Mode refroidissement (901)",
+        "en": "Cooling mode (901)",
+        "de": "Kühlbetriebsart (901)",
+        "nl": "Koelmodus (901)"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/mode.svg"
+    },
+    "bsb_cooling_setpoint": {
+      "type": "number",
+      "title": {
+        "en": "Cooling setpoint (902)",
+        "fr": "Consigne refroidissement (902)",
+        "de": "Kühlsollwert (902)",
+        "nl": "Koelsetpoint (902)"
+      },
+      "units": "°C",
+      "insights": true,
+      "decimals": 1,
+      "min": 5,
+      "max": 35,
+      "step": 0.5,
+      "getable": true,
+      "setable": true,
+      "uiComponent": "slider",
+      "icon": "/assets/icons/setpoint.svg"
+    },
+    "bsb_custom_text": {
+      "type": "string",
+      "title": {
+        "fr": "Paramètre personnalisé (texte)",
+        "en": "Custom parameter (text)",
+        "de": "Eigener Parameter (Text)",
+        "nl": "Eigen parameter (tekst)"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/state.svg"
+    },
+    "bsb_dhw_force": {
+      "type": "boolean",
+      "title": {
+        "en": "DHW forced charge (10019)",
+        "fr": "Forçage eau chaude (10019)",
+        "de": "Warmwasser-Push (10019)",
+        "nl": "Warmwater-boost (10019)"
+      },
+      "getable": true,
+      "setable": true,
+      "uiComponent": "toggle",
+      "icon": "/assets/icons/boost.svg"
+    },
+    "bsb_dhw_heater": {
+      "type": "boolean",
+      "title": {
+        "fr": "Appoint électrique eau chaude (8821)",
+        "en": "DHW electric heater (8821)",
+        "de": "Warmwasser-Elektroheizung (8821)",
+        "nl": "Elektrisch element warm water (8821)"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "insights": true,
+      "icon": "/assets/icons/bolt.svg"
+    },
+    "bsb_dhw_mode": {
+      "type": "enum",
+      "title": {
+        "en": "DHW mode (1600)",
+        "fr": "Mode eau chaude (1600)",
+        "de": "Warmwasser-Betriebsart (1600)",
+        "nl": "Warmwatermodus (1600)"
+      },
+      "getable": true,
+      "setable": true,
+      "uiComponent": "picker",
+      "values": [
+        {
+          "id": "0",
+          "title": {
+            "en": "Off",
+            "fr": "Arrêt",
+            "de": "Aus",
+            "nl": "Uit"
+          }
+        },
+        {
+          "id": "1",
+          "title": {
+            "en": "On",
+            "fr": "Marche",
+            "de": "Ein",
+            "nl": "Aan"
+          }
+        },
+        {
+          "id": "2",
+          "title": {
+            "en": "Eco",
+            "fr": "Éco",
+            "de": "Eco",
+            "nl": "Eco"
+          }
+        }
+      ],
+      "icon": "/assets/icons/mode.svg"
+    },
+    "bsb_dhw_mode_state": {
+      "type": "string",
+      "title": {
+        "fr": "Mode eau chaude (1600)",
+        "en": "DHW mode (1600)",
+        "de": "Warmwasser-Betriebsart (1600)",
+        "nl": "Warmwatermodus (1600)"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/mode.svg"
+    },
+    "bsb_dhw_nominal": {
+      "type": "number",
+      "title": {
+        "fr": "Consigne nominale eau chaude (1610)",
+        "en": "DHW nominal setpoint (1610)",
+        "de": "Warmwasser-Nennsollwert (1610)",
+        "nl": "Nominaal warmwatersetpoint (1610)"
+      },
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/setpoint.svg"
+    },
+    "bsb_dhw_phase1": {
+      "type": "string",
+      "title": {
+        "fr": "Plage 1 du jour",
+        "en": "Period 1 today",
+        "de": "Phase 1 heute",
+        "nl": "Periode 1 vandaag"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/clock.svg"
+    },
+    "bsb_dhw_phase2": {
+      "type": "string",
+      "title": {
+        "fr": "Plage 2 du jour",
+        "en": "Period 2 today",
+        "de": "Phase 2 heute",
+        "nl": "Periode 2 vandaag"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/clock.svg"
+    },
+    "bsb_dhw_phase3": {
+      "type": "string",
+      "title": {
+        "fr": "Plage 3 du jour",
+        "en": "Period 3 today",
+        "de": "Phase 3 heute",
+        "nl": "Periode 3 vandaag"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/clock.svg"
+    },
+    "bsb_dhw_prog_on": {
+      "type": "string",
+      "title": {
+        "fr": "Eau chaude : début 1re phase (561)",
+        "en": "DHW: 1st phase on (561)",
+        "de": "Warmwasser: Beginn 1. Phase (561)",
+        "nl": "Warm water: begin 1e periode (561)"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/clock.svg"
+    },
+    "bsb_dhw_program_today": {
+      "type": "string",
+      "title": {
+        "fr": "Eau chaude : programme du jour (561–567)",
+        "en": "Hot water: today's program (561–567)",
+        "de": "Warmwasser: heutiges Programm (561–567)",
+        "nl": "Warm water: programma van vandaag (561–567)"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/clock.svg"
+    },
+    "bsb_dhw_pump": {
+      "type": "boolean",
+      "title": {
+        "fr": "Pompe eau chaude (8820)",
+        "en": "DHW pump (8820)",
+        "de": "Warmwasserpumpe (8820)",
+        "nl": "Warmwaterpomp (8820)"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "insights": true,
+      "icon": "/assets/icons/pump.svg"
+    },
+    "bsb_dhw_push_active": {
+      "type": "boolean",
+      "title": {
+        "en": "DHW push active (8003)",
+        "fr": "Forçage ECS en cours (8003)",
+        "de": "Warmwasser-Push aktiv (8003)",
+        "nl": "Warmwater-boost actief (8003)"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "insights": true,
+      "icon": "/assets/icons/boost.svg"
+    },
+    "bsb_dhw_reduced": {
+      "type": "number",
+      "title": {
+        "fr": "Consigne réduite eau chaude (1612)",
+        "en": "DHW reduced setpoint (1612)",
+        "de": "Warmwasser reduzierter Sollwert (1612)",
+        "nl": "Gereduceerd warmwatersetpoint (1612)"
+      },
+      "getable": true,
+      "setable": true,
+      "decimals": 1,
+      "units": "°C",
+      "min": 8,
+      "max": 80,
+      "step": 0.5,
+      "uiComponent": "slider",
+      "icon": "/assets/icons/setpoint.svg"
+    },
+    "bsb_dhw_setpoint": {
+      "type": "number",
+      "title": {
+        "en": "DHW setpoint (1610)",
+        "fr": "Consigne eau chaude (1610)",
+        "de": "Warmwassersollwert (1610)",
+        "nl": "Warmwatersetpoint (1610)"
+      },
+      "units": "°C",
+      "insights": true,
+      "decimals": 1,
+      "min": 20,
+      "max": 80,
+      "step": 0.5,
+      "getable": true,
+      "setable": true,
+      "uiComponent": "slider",
+      "icon": "/assets/icons/setpoint.svg"
+    },
+    "bsb_dhw_temp": {
+      "type": "number",
+      "title": {
+        "fr": "Température eau chaude (8830)",
+        "en": "DHW temperature (8830)",
+        "de": "Warmwassertemperatur (8830)",
+        "nl": "Warmwatertemperatuur (8830)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/thermometer.svg"
+    },
+    "bsb_energy_in": {
+      "type": "number",
+      "title": {
+        "fr": "Énergie consommée (3113)",
+        "en": "Energy brought in (3113)",
+        "de": "Zugeführte Energie (3113)",
+        "nl": "Toegevoerde energie (3113)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 0,
+      "units": "kWh",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/bolt.svg"
+    },
+    "bsb_flow_setpoint_hc1": {
+      "type": "number",
+      "title": {
+        "fr": "Consigne départ circuit 1 (8744)",
+        "en": "Heating circuit 1 flow setpoint (8744)",
+        "de": "Vorlaufsollwert Heizkreis 1 (8744)",
+        "nl": "Aanvoersetpoint verwarmingscircuit 1 (8744)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/setpoint.svg"
+    },
+    "bsb_flow_temp_hc1": {
+      "type": "number",
+      "title": {
+        "fr": "Départ circuit chauffage 1 (8743)",
+        "en": "Heating circuit 1 flow temp (8743)",
+        "de": "Vorlauftemperatur Heizkreis 1 (8743)",
+        "nl": "Aanvoertemperatuur verwarmingscircuit 1 (8743)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/thermometer.svg"
+    },
+    "bsb_hc2_phase1": {
+      "type": "string",
+      "title": {
+        "fr": "Plage 1 du jour",
+        "en": "Period 1 today",
+        "de": "Phase 1 heute",
+        "nl": "Periode 1 vandaag"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/clock.svg"
+    },
+    "bsb_hc2_phase2": {
+      "type": "string",
+      "title": {
+        "fr": "Plage 2 du jour",
+        "en": "Period 2 today",
+        "de": "Phase 2 heute",
+        "nl": "Periode 2 vandaag"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/clock.svg"
+    },
+    "bsb_hc2_phase3": {
+      "type": "string",
+      "title": {
+        "fr": "Plage 3 du jour",
+        "en": "Period 3 today",
+        "de": "Phase 3 heute",
+        "nl": "Periode 3 vandaag"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/clock.svg"
+    },
+    "bsb_hc2_program_today": {
+      "type": "string",
+      "title": {
+        "fr": "Circuit 2 : programme du jour (521–527)",
+        "en": "Circuit 2: today's program (521–527)",
+        "de": "Kreis 2: heutiges Programm (521–527)",
+        "nl": "Circuit 2: programma van vandaag (521–527)"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/clock.svg"
+    },
+    "bsb_hc3_phase1": {
+      "type": "string",
+      "title": {
+        "fr": "Plage 1 du jour",
+        "en": "Period 1 today",
+        "de": "Phase 1 heute",
+        "nl": "Periode 1 vandaag"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/clock.svg"
+    },
+    "bsb_hc3_phase2": {
+      "type": "string",
+      "title": {
+        "fr": "Plage 2 du jour",
+        "en": "Period 2 today",
+        "de": "Phase 2 heute",
+        "nl": "Periode 2 vandaag"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/clock.svg"
+    },
+    "bsb_hc3_phase3": {
+      "type": "string",
+      "title": {
+        "fr": "Plage 3 du jour",
+        "en": "Period 3 today",
+        "de": "Phase 3 heute",
+        "nl": "Periode 3 vandaag"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/clock.svg"
+    },
+    "bsb_hc3_program_today": {
+      "type": "string",
+      "title": {
+        "fr": "Circuit 3 : programme du jour (541–547)",
+        "en": "Circuit 3: today's program (541–547)",
+        "de": "Kreis 3: heutiges Programm (541–547)",
+        "nl": "Circuit 3: programma van vandaag (541–547)"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/clock.svg"
+    },
+    "bsb_heat_delivered": {
+      "type": "number",
+      "title": {
+        "fr": "Chaleur produite (3110)",
+        "en": "Heat delivered (3110)",
+        "de": "Gelieferte Wärme (3110)",
+        "nl": "Geleverde warmte (3110)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 0,
+      "units": "kWh",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/energy.svg"
+    },
+    "bsb_heat_phase1": {
+      "type": "string",
+      "title": {
+        "fr": "Plage 1 du jour",
+        "en": "Period 1 today",
+        "de": "Phase 1 heute",
+        "nl": "Periode 1 vandaag"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/clock.svg"
+    },
+    "bsb_heat_phase2": {
+      "type": "string",
+      "title": {
+        "fr": "Plage 2 du jour",
+        "en": "Period 2 today",
+        "de": "Phase 2 heute",
+        "nl": "Periode 2 vandaag"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/clock.svg"
+    },
+    "bsb_heat_phase3": {
+      "type": "string",
+      "title": {
+        "fr": "Plage 3 du jour",
+        "en": "Period 3 today",
+        "de": "Phase 3 heute",
+        "nl": "Periode 3 vandaag"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/clock.svg"
+    },
+    "bsb_heat_prog_on": {
+      "type": "string",
+      "title": {
+        "fr": "Chauffage : début 1re phase (501)",
+        "en": "Heating: 1st phase on (501)",
+        "de": "Heizung: Beginn 1. Phase (501)",
+        "nl": "Verwarming: begin 1e periode (501)"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/clock.svg"
+    },
+    "bsb_heat_program_today": {
+      "type": "string",
+      "title": {
+        "fr": "Chauffage : programme du jour (501–507)",
+        "en": "Heating: today's program (501–507)",
+        "de": "Heizung: heutiges Programm (501–507)",
+        "nl": "Verwarming: programma van vandaag (501–507)"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/clock.svg"
+    },
+    "bsb_heating_mode": {
+      "type": "enum",
+      "title": {
+        "en": "Heating mode (700)",
+        "fr": "Mode chauffage (700)",
+        "de": "Heizbetriebsart (700)",
+        "nl": "Verwarmingsmodus (700)"
+      },
+      "getable": true,
+      "setable": true,
+      "uiComponent": "picker",
+      "values": [
+        {
+          "id": "0",
+          "title": {
+            "en": "Protection",
+            "fr": "Protection",
+            "de": "Schutzbetrieb",
+            "nl": "Beveiliging"
+          }
+        },
+        {
+          "id": "1",
+          "title": {
+            "en": "Automatic",
+            "fr": "Automatique",
+            "de": "Automatik",
+            "nl": "Automatisch"
+          }
+        },
+        {
+          "id": "2",
+          "title": {
+            "en": "Reduced",
+            "fr": "Réduit",
+            "de": "Reduziert",
+            "nl": "Gereduceerd"
+          }
+        },
+        {
+          "id": "3",
+          "title": {
+            "en": "Comfort",
+            "fr": "Confort",
+            "de": "Komfort",
+            "nl": "Comfort"
+          }
+        }
+      ],
+      "icon": "/assets/icons/mode.svg"
+    },
+    "bsb_heating_mode_state": {
+      "type": "string",
+      "title": {
+        "fr": "Mode chauffage (700)",
+        "en": "Heating mode (700)",
+        "de": "Heizbetriebsart (700)",
+        "nl": "Verwarmingsmodus (700)"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/mode.svg"
+    },
+    "bsb_hp_flow_temp": {
+      "type": "number",
+      "title": {
+        "fr": "Départ PAC (8412)",
+        "en": "HP flow temperature (8412)",
+        "de": "WP-Vorlauftemperatur (8412)",
+        "nl": "Aanvoertemperatuur WP (8412)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/thermometer.svg"
+    },
+    "bsb_hp_return_temp": {
+      "type": "number",
+      "title": {
+        "fr": "Retour PAC (8410)",
+        "en": "HP return temperature (8410)",
+        "de": "WP-Rücklauftemperatur (8410)",
+        "nl": "Retourtemperatuur WP (8410)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/thermometer.svg"
+    },
+    "bsb_hp_setpoint": {
+      "type": "number",
+      "title": {
+        "fr": "Consigne PAC (8411)",
+        "en": "HP setpoint (8411)",
+        "de": "WP-Sollwert (8411)",
+        "nl": "Setpoint WP (8411)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/setpoint.svg"
+    },
+    "bsb_outside_temp": {
+      "type": "number",
+      "title": {
+        "fr": "Température extérieure (8700)",
+        "en": "Outside temperature (8700)",
+        "de": "Außentemperatur (8700)",
+        "nl": "Buitentemperatuur (8700)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/outdoor.svg"
+    },
+    "bsb_outside_temp_att": {
+      "type": "number",
+      "title": {
+        "fr": "Température extérieure amortie (8703)",
+        "en": "Outside temp attenuated (8703)",
+        "de": "Außentemperatur gedämpft (8703)",
+        "nl": "Gedempte buitentemperatuur (8703)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/outdoor.svg"
+    },
+    "bsb_reduced_setpoint": {
+      "type": "number",
+      "title": {
+        "fr": "Consigne réduite chauffage (712)",
+        "en": "Heating reduced setpoint (712)",
+        "de": "Heizung reduzierter Sollwert (712)",
+        "nl": "Gereduceerd setpoint verwarming (712)"
+      },
+      "getable": true,
+      "setable": true,
+      "decimals": 1,
+      "units": "°C",
+      "min": 5,
+      "max": 35,
+      "step": 0.5,
+      "uiComponent": "slider",
+      "icon": "/assets/icons/setpoint.svg"
+    },
+    "bsb_room_setpoint": {
+      "type": "number",
+      "title": {
+        "fr": "Consigne ambiante, régulateur (8741)",
+        "en": "Room setpoint, controller (8741)",
+        "de": "Raumsollwert, Regler (8741)",
+        "nl": "Kamersetpoint, regelaar (8741)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/setpoint.svg"
+    },
+    "bsb_room_temp": {
+      "type": "number",
+      "title": {
+        "fr": "Température ambiante, régulateur (8740)",
+        "en": "Room temperature, controller (8740)",
+        "de": "Raumtemperatur, Regler (8740)",
+        "nl": "Kamertemperatuur, regelaar (8740)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/thermometer.svg"
+    },
+    "bsb_state_cool": {
+      "type": "string",
+      "title": {
+        "fr": "État circuit refroidissement 1 (8004)",
+        "en": "Cooling circuit 1 state (8004)",
+        "de": "Status Kühlkreis 1 (8004)",
+        "nl": "Status koelcircuit 1 (8004)"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/snowflake.svg"
+    },
+    "bsb_state_dhw": {
+      "type": "string",
+      "title": {
+        "fr": "État eau chaude (8003)",
+        "en": "DHW state (8003)",
+        "de": "Trinkwasserstatus (8003)",
+        "nl": "Warmwaterstatus (8003)"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/tap.svg"
+    },
+    "bsb_state_hc1": {
+      "type": "string",
+      "title": {
+        "fr": "État circuit chauffage 1 (8000)",
+        "en": "Heating circuit 1 state (8000)",
+        "de": "Status Heizkreis 1 (8000)",
+        "nl": "Status verwarmingscircuit 1 (8000)"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/flame.svg"
+    },
+    "bsb_state_hc2": {
+      "type": "string",
+      "title": {
+        "fr": "État circuit chauffage 2 (8001)",
+        "en": "Heating circuit 2 state (8001)",
+        "de": "Status Heizkreis 2 (8001)",
+        "nl": "Status verwarmingscircuit 2 (8001)"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/flame.svg"
+    },
+    "bsb_state_hc3": {
+      "type": "string",
+      "title": {
+        "fr": "État circuit chauffage 3 (8002)",
+        "en": "Heating circuit 3 state (8002)",
+        "de": "Status Heizkreis 3 (8002)",
+        "nl": "Status verwarmingscircuit 3 (8002)"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/flame.svg"
+    },
+    "bsb_state_hp": {
+      "type": "string",
+      "title": {
+        "fr": "État pompe à chaleur (8006)",
+        "en": "Heat pump state (8006)",
+        "de": "Wärmepumpenstatus (8006)",
+        "nl": "Status warmtepomp (8006)"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/heatpump.svg"
+    },
+    "bsb_state_smartgrid": {
+      "type": "string",
+      "title": {
+        "fr": "État Smart Grid (8458)",
+        "en": "Smart grid state (8458)",
+        "de": "Smart-Grid-Status (8458)",
+        "nl": "Smart grid-status (8458)"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/grid.svg"
+    },
+    "bsb_state_solar": {
+      "type": "string",
+      "title": {
+        "fr": "État solaire (8007)",
+        "en": "Solar state (8007)",
+        "de": "Solarstatus (8007)",
+        "nl": "Status zonne-energie (8007)"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/state.svg"
+    },
+    "bsb_state_solid": {
+      "type": "string",
+      "title": {
+        "fr": "État chaudière combustible solide (8008)",
+        "en": "Solid fuel boiler state (8008)",
+        "de": "Status Feststoffkessel (8008)",
+        "nl": "Status vastebrandstofketel (8008)"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/state.svg"
+    },
+    "measure_bsb_comfort_setpoint": {
+      "type": "number",
+      "title": {
+        "fr": "Consigne confort chauffage (710)",
+        "en": "Heating comfort setpoint (710)",
+        "de": "Heizung Komfortsollwert (710)",
+        "nl": "Comfortsetpoint verwarming (710)"
+      },
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/setpoint.svg"
+    },
+    "measure_bsb_cool_comfort_min": {
+      "type": "number",
+      "title": {
+        "fr": "Consigne confort min refroidissement (905)",
+        "en": "Cooling comfort setpoint min (905)",
+        "de": "Kühlung Komfortsollwert min. (905)",
+        "nl": "Comfortsetpoint koeling min. (905)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 1,
+      "units": "°C",
+      "uiComponent": "sensor",
+      "insights": true,
+      "icon": "/assets/icons/setpoint.svg"
+    },
+    "measure_bsb_cool_nominal": {
+      "type": "number",
+      "title": {
+        "fr": "Consigne refroidissement (902)",
+        "en": "Cooling setpoint (902)",
+        "de": "Kühlsollwert (902)",
+        "nl": "Koelsetpoint (902)"
+      },
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/setpoint.svg"
+    },
+    "measure_bsb_cool_reduced": {
+      "type": "number",
+      "title": {
+        "fr": "Consigne réduite refroidissement (903)",
+        "en": "Cooling reduced setpoint (903)",
+        "de": "Kühlung reduzierter Sollwert (903)",
+        "nl": "Gereduceerd setpoint koeling (903)"
+      },
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/setpoint.svg"
+    },
+    "measure_bsb_custom": {
+      "type": "number",
+      "title": {
+        "fr": "Paramètre personnalisé",
+        "en": "Custom parameter",
+        "de": "Eigener Parameter",
+        "nl": "Eigen parameter"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 1,
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/state.svg"
+    },
+    "measure_bsb_dhw_nominal": {
+      "type": "number",
+      "title": {
+        "fr": "Consigne nominale eau chaude (1610)",
+        "en": "DHW nominal setpoint (1610)",
+        "de": "Warmwasser-Nennsollwert (1610)",
+        "nl": "Nominaal warmwatersetpoint (1610)"
+      },
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/setpoint.svg"
+    },
+    "measure_bsb_dhw_reduced": {
+      "type": "number",
+      "title": {
+        "fr": "Consigne réduite eau chaude (1612)",
+        "en": "DHW reduced setpoint (1612)",
+        "de": "Warmwasser reduzierter Sollwert (1612)",
+        "nl": "Gereduceerd warmwatersetpoint (1612)"
+      },
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/setpoint.svg"
+    },
+    "measure_bsb_dhw_temp": {
+      "type": "number",
+      "title": {
+        "fr": "Température eau chaude (8830)",
+        "en": "DHW temperature (8830)",
+        "de": "Warmwassertemperatur (8830)",
+        "nl": "Warmwatertemperatuur (8830)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/thermometer.svg"
+    },
+    "measure_bsb_flow_setpoint_hc1": {
+      "type": "number",
+      "title": {
+        "fr": "Consigne départ circuit 1 (8744)",
+        "en": "Heating circuit 1 flow setpoint (8744)",
+        "de": "Vorlaufsollwert Heizkreis 1 (8744)",
+        "nl": "Aanvoersetpoint verwarmingscircuit 1 (8744)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/setpoint.svg"
+    },
+    "measure_bsb_flow_setpoint_hc2": {
+      "type": "number",
+      "title": {
+        "fr": "Consigne départ circuit 2 (8774)",
+        "en": "Heating circuit 2 flow setpoint (8774)",
+        "de": "Vorlaufsollwert Heizkreis 2 (8774)",
+        "nl": "Aanvoersetpoint verwarmingscircuit 2 (8774)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/setpoint.svg"
+    },
+    "measure_bsb_flow_setpoint_hc3": {
+      "type": "number",
+      "title": {
+        "fr": "Consigne départ circuit 3 (8804)",
+        "en": "Heating circuit 3 flow setpoint (8804)",
+        "de": "Vorlaufsollwert Heizkreis 3 (8804)",
+        "nl": "Aanvoersetpoint verwarmingscircuit 3 (8804)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/setpoint.svg"
+    },
+    "measure_bsb_flow_temp_hc1": {
+      "type": "number",
+      "title": {
+        "fr": "Départ circuit chauffage 1 (8743)",
+        "en": "Heating circuit 1 flow temp (8743)",
+        "de": "Vorlauftemperatur Heizkreis 1 (8743)",
+        "nl": "Aanvoertemperatuur verwarmingscircuit 1 (8743)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/thermometer.svg"
+    },
+    "measure_bsb_flow_temp_hc2": {
+      "type": "number",
+      "title": {
+        "fr": "Départ circuit chauffage 2 (8773)",
+        "en": "Heating circuit 2 flow temp (8773)",
+        "de": "Vorlauftemperatur Heizkreis 2 (8773)",
+        "nl": "Aanvoertemperatuur verwarmingscircuit 2 (8773)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/thermometer.svg"
+    },
+    "measure_bsb_flow_temp_hc3": {
+      "type": "number",
+      "title": {
+        "fr": "Départ circuit chauffage 3 (8803)",
+        "en": "Heating circuit 3 flow temp (8803)",
+        "de": "Vorlauftemperatur Heizkreis 3 (8803)",
+        "nl": "Aanvoertemperatuur verwarmingscircuit 3 (8803)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/thermometer.svg"
+    },
+    "measure_bsb_hp_flow_temp": {
+      "type": "number",
+      "title": {
+        "fr": "Départ PAC (8412)",
+        "en": "HP flow temperature (8412)",
+        "de": "WP-Vorlauftemperatur (8412)",
+        "nl": "Aanvoertemperatuur WP (8412)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/thermometer.svg"
+    },
+    "measure_bsb_hp_return_temp": {
+      "type": "number",
+      "title": {
+        "fr": "Retour PAC (8410)",
+        "en": "HP return temperature (8410)",
+        "de": "WP-Rücklauftemperatur (8410)",
+        "nl": "Retourtemperatuur WP (8410)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/thermometer.svg"
+    },
+    "measure_bsb_hp_setpoint": {
+      "type": "number",
+      "title": {
+        "fr": "Consigne PAC (8411)",
+        "en": "HP setpoint (8411)",
+        "de": "WP-Sollwert (8411)",
+        "nl": "Setpoint WP (8411)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/setpoint.svg"
+    },
+    "measure_bsb_outside_temp": {
+      "type": "number",
+      "title": {
+        "fr": "Température extérieure (8700)",
+        "en": "Outside temperature (8700)",
+        "de": "Außentemperatur (8700)",
+        "nl": "Buitentemperatuur (8700)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/outdoor.svg"
+    },
+    "measure_bsb_outside_temp_att": {
+      "type": "number",
+      "title": {
+        "fr": "Température extérieure amortie (8703)",
+        "en": "Outside temp attenuated (8703)",
+        "de": "Außentemperatur gedämpft (8703)",
+        "nl": "Gedempte buitentemperatuur (8703)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/outdoor.svg"
+    },
+    "measure_bsb_reduced_setpoint": {
+      "type": "number",
+      "title": {
+        "fr": "Consigne réduite chauffage (712)",
+        "en": "Heating reduced setpoint (712)",
+        "de": "Heizung reduzierter Sollwert (712)",
+        "nl": "Gereduceerd setpoint verwarming (712)"
+      },
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/setpoint.svg"
+    },
+    "measure_bsb_room_setpoint": {
+      "type": "number",
+      "title": {
+        "fr": "Consigne ambiante, régulateur (8741)",
+        "en": "Room setpoint, controller (8741)",
+        "de": "Raumsollwert, Regler (8741)",
+        "nl": "Kamersetpoint, regelaar (8741)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/setpoint.svg"
+    },
+    "measure_bsb_room_setpoint_hc2": {
+      "type": "number",
+      "title": {
+        "fr": "Consigne ambiante circuit 2, régulateur (8771)",
+        "en": "Room setpoint circuit 2, controller (8771)",
+        "de": "Raumsollwert Kreis 2, Regler (8771)",
+        "nl": "Kamersetpoint circuit 2, regelaar (8771)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/setpoint.svg"
+    },
+    "measure_bsb_room_setpoint_hc3": {
+      "type": "number",
+      "title": {
+        "fr": "Consigne ambiante circuit 3, régulateur (8801)",
+        "en": "Room setpoint circuit 3, controller (8801)",
+        "de": "Raumsollwert Kreis 3, Regler (8801)",
+        "nl": "Kamersetpoint circuit 3, regelaar (8801)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/setpoint.svg"
+    },
+    "measure_bsb_room_temp": {
+      "type": "number",
+      "title": {
+        "fr": "Température ambiante, régulateur (8740)",
+        "en": "Room temperature, controller (8740)",
+        "de": "Raumtemperatur, Regler (8740)",
+        "nl": "Kamertemperatuur, regelaar (8740)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 1,
+      "units": "°C",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/thermometer.svg"
+    },
+    "meter_bsb_energy_in": {
+      "type": "number",
+      "title": {
+        "fr": "Énergie consommée (3113)",
+        "en": "Energy brought in (3113)",
+        "de": "Zugeführte Energie (3113)",
+        "nl": "Toegevoerde energie (3113)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 0,
+      "units": "kWh",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/bolt.svg"
+    },
+    "meter_bsb_heat_delivered": {
+      "type": "number",
+      "title": {
+        "fr": "Chaleur fournie totale, chauffage + eau chaude (3110)",
+        "en": "Total heat delivered, heating + DHW (3110)",
+        "de": "Gelieferte Wärme gesamt, Heizung + Warmwasser (3110)",
+        "nl": "Totaal geleverde warmte, verwarming + warm water (3110)"
+      },
+      "getable": true,
+      "setable": false,
+      "decimals": 0,
+      "units": "kWh",
+      "insights": true,
+      "uiComponent": "sensor",
+      "icon": "/assets/icons/energy.svg"
+    }
+  }
+}

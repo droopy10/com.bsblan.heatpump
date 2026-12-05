@@ -1,0 +1,16 @@
+{
+  "type": "number",
+  "title": {
+    "fr": "Consigne confort chauffage (710)",
+    "en": "Heating comfort setpoint (710)",
+    "de": "Heizung Komfortsollwert (710)",
+    "nl": "Comfortsetpoint verwarming (710)"
+  },
+  "decimals": 1,
+  "units": "°C",
+  "insights": true,
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/setpoint.svg"
+}

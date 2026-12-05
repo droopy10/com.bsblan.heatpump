@@ -1,0 +1,16 @@
+{
+  "type": "number",
+  "title": {
+    "fr": "Température extérieure amortie (8703)",
+    "en": "Outside temp attenuated (8703)",
+    "de": "Außentemperatur gedämpft (8703)",
+    "nl": "Gedempte buitentemperatuur (8703)"
+  },
+  "getable": true,
+  "setable": false,
+  "decimals": 1,
+  "units": "°C",
+  "insights": true,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/outdoor.svg"
+}

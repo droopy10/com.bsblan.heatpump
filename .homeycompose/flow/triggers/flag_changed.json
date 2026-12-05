@@ -1,0 +1,68 @@
+{
+  "id": "flag_changed",
+  "title": {
+    "fr": "Une pompe ou un forçage change d'état",
+    "en": "A pump or forced charge changed state",
+    "de": "Eine Pumpe oder der Push hat den Zustand geändert",
+    "nl": "Een pomp of boost is van status veranderd"
+  },
+  "titleFormatted": {
+    "fr": "[[flag]] devient [[state]]",
+    "en": "[[flag]] becomes [[state]]",
+    "de": "[[flag]] wird [[state]]",
+    "nl": "[[flag]] wordt [[state]]"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=bsblan"
+    },
+    {
+      "type": "autocomplete",
+      "name": "flag",
+      "title": {
+        "fr": "Élément",
+        "en": "Item",
+        "de": "Element",
+        "nl": "Element"
+      },
+      "placeholder": {
+        "fr": "Élément",
+        "en": "Item",
+        "de": "Element",
+        "nl": "Element"
+      }
+    },
+    {
+      "type": "dropdown",
+      "name": "state",
+      "title": {
+        "fr": "État",
+        "en": "State",
+        "de": "Status",
+        "nl": "Status"
+      },
+      "values": [
+        {
+          "id": "on",
+          "label": {
+            "fr": "actif / allumé",
+            "en": "on",
+            "de": "ein",
+            "nl": "aan"
+          }
+        },
+        {
+          "id": "off",
+          "label": {
+            "fr": "inactif / éteint",
+            "en": "off",
+            "de": "aus",
+            "nl": "uit"
+          }
+        }
+      ]
+    }
+  ]
+}

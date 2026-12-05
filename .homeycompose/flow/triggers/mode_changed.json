@@ -1,0 +1,51 @@
+{
+  "id": "mode_changed",
+  "title": {
+    "fr": "Un mode change",
+    "en": "A mode changed",
+    "de": "Eine Betriebsart hat sich geändert",
+    "nl": "Een modus is gewijzigd"
+  },
+  "titleFormatted": {
+    "fr": "[[mode]] change",
+    "en": "[[mode]] changes",
+    "de": "[[mode]] ändert sich",
+    "nl": "[[mode]] verandert"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=bsblan"
+    },
+    {
+      "type": "autocomplete",
+      "name": "mode",
+      "title": {
+        "fr": "Mode",
+        "en": "Mode",
+        "de": "Betriebsart",
+        "nl": "Modus"
+      },
+      "placeholder": {
+        "fr": "Mode",
+        "en": "Mode",
+        "de": "Betriebsart",
+        "nl": "Modus"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "name": "value",
+      "type": "string",
+      "title": {
+        "fr": "Valeur (0, 1, 2, 3)",
+        "en": "Value (0, 1, 2, 3)",
+        "de": "Wert (0, 1, 2, 3)",
+        "nl": "Waarde (0, 1, 2, 3)"
+      },
+      "example": "1"
+    }
+  ]
+}

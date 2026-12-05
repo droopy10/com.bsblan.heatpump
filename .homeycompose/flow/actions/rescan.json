@@ -1,0 +1,28 @@
+{
+  "id": "rescan",
+  "title": {
+    "en": "Analyse the controller again",
+    "fr": "Analyser à nouveau le régulateur",
+    "de": "Regler erneut analysieren",
+    "nl": "Regelaar opnieuw analyseren"
+  },
+  "titleFormatted": {
+    "en": "Analyse the controller again",
+    "fr": "Analyser à nouveau le régulateur",
+    "de": "Regler erneut analysieren",
+    "nl": "Regelaar opnieuw analyseren"
+  },
+  "hint": {
+    "en": "Adds to the devices of this BSB-LAN the values that now respond. Nothing is removed: values that no longer respond are only reported in a notification.",
+    "fr": "Ajoute aux appareils de ce BSB-LAN les valeurs qui répondent désormais. Rien n'est retiré : les valeurs qui ne répondent plus sont seulement signalées dans une notification.",
+    "de": "Fügt den Geräten dieses BSB-LAN die Werte hinzu, die jetzt antworten. Es wird nichts entfernt: Werte, die nicht mehr antworten, werden nur in einer Benachrichtigung gemeldet.",
+    "nl": "Voegt aan de apparaten van deze BSB-LAN de waarden toe die nu antwoorden. Er wordt niets verwijderd: waarden die niet meer antwoorden worden alleen in een melding vermeld."
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=bsblan"
+    }
+  ]
+}

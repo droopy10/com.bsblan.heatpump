@@ -1,0 +1,16 @@
+{
+  "type": "number",
+  "title": {
+    "fr": "Consigne réduite refroidissement (903)",
+    "en": "Cooling reduced setpoint (903)",
+    "de": "Kühlung reduzierter Sollwert (903)",
+    "nl": "Gereduceerd setpoint koeling (903)"
+  },
+  "decimals": 1,
+  "units": "°C",
+  "insights": true,
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/setpoint.svg"
+}

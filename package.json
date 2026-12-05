@@ -1,0 +1,7 @@
+{
+  "name": "com.bsblan.heatpump",
+  "version": "0.6.0",
+  "private": true,
+  "description": "Homey app for heating controllers (heat pumps, boilers) connected through BSB-LAN",
+  "license": "MIT"
+}

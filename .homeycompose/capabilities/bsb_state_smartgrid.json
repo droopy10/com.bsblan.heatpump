@@ -1,0 +1,13 @@
+{
+  "type": "string",
+  "title": {
+    "fr": "État Smart Grid (8458)",
+    "en": "Smart grid state (8458)",
+    "de": "Smart-Grid-Status (8458)",
+    "nl": "Smart grid-status (8458)"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/grid.svg"
+}

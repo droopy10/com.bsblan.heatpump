@@ -1,0 +1,14 @@
+{
+  "type": "boolean",
+  "title": {
+    "fr": "Appoint électrique eau chaude (8821)",
+    "en": "DHW electric heater (8821)",
+    "de": "Warmwasser-Elektroheizung (8821)",
+    "nl": "Elektrisch element warm water (8821)"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "insights": true,
+  "icon": "/assets/icons/bolt.svg"
+}

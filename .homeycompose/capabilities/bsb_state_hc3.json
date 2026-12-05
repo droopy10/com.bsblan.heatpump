@@ -1,0 +1,13 @@
+{
+  "type": "string",
+  "title": {
+    "fr": "État circuit chauffage 3 (8002)",
+    "en": "Heating circuit 3 state (8002)",
+    "de": "Status Heizkreis 3 (8002)",
+    "nl": "Status verwarmingscircuit 3 (8002)"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/flame.svg"
+}

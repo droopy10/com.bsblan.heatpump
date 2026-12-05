@@ -1,0 +1,271 @@
+{
+  "name": {
+    "en": "BSB-LAN controller",
+    "fr": "Régulateur BSB-LAN",
+    "de": "BSB-LAN-Regler",
+    "nl": "BSB-LAN-regelaar"
+  },
+  "class": "thermostat",
+  "capabilities": [
+    "target_temperature",
+    "measure_temperature",
+    "bsb_heating_mode",
+    "bsb_reduced_setpoint",
+    "bsb_dhw_mode",
+    "bsb_dhw_setpoint",
+    "bsb_dhw_reduced",
+    "bsb_dhw_force",
+    "bsb_cooling_mode",
+    "bsb_cooling_setpoint",
+    "target_temperature.cooling",
+    "bsb_cool_reduced",
+    "bsb_cool_protection"
+  ],
+  "capabilitiesOptions": {
+    "target_temperature": {
+      "min": 10,
+      "max": 35,
+      "step": 0.5,
+      "title": {
+        "en": "Heating comfort setpoint (710)",
+        "fr": "Consigne confort (710)",
+        "de": "Heizung Komfortsollwert (710)",
+        "nl": "Comfortsetpoint verwarming (710)"
+      }
+    },
+    "measure_temperature": {
+      "title": {
+        "en": "Room temperature sent (10000)",
+        "fr": "Température ambiante envoyée (10000)",
+        "de": "Gesendete Raumtemperatur (10000)",
+        "nl": "Verzonden kamertemperatuur (10000)"
+      }
+    },
+    "target_temperature.cooling": {
+      "min": 15,
+      "max": 35,
+      "step": 0.5,
+      "title": {
+        "en": "Cooling thermostat (902)",
+        "fr": "Thermostat refroidissement (902)",
+        "de": "Kühlthermostat (902)",
+        "nl": "Koelthermostaat (902)"
+      }
+    }
+  },
+  "platforms": [
+    "local"
+  ],
+  "connectivity": [
+    "lan"
+  ],
+  "images": {
+    "small": "{{driverAssetsPath}}/images/small.png",
+    "large": "{{driverAssetsPath}}/images/large.png",
+    "xlarge": "{{driverAssetsPath}}/images/xlarge.png"
+  },
+  "pair": [
+    {
+      "id": "login",
+      "template": "login_credentials",
+      "options": {
+        "usernameLabel": {
+          "en": "BSB-LAN address",
+          "fr": "Adresse BSB-LAN",
+          "de": "BSB-LAN-Adresse",
+          "nl": "BSB-LAN-adres"
+        },
+        "usernamePlaceholder": {
+          "en": "192.168.1.50 or user:password@192.168.1.50",
+          "fr": "192.168.1.50 ou utilisateur:motdepasse@192.168.1.50",
+          "de": "192.168.1.50 oder benutzer:passwort@192.168.1.50",
+          "nl": "192.168.1.50 of gebruiker:wachtwoord@192.168.1.50"
+        },
+        "passwordLabel": {
+          "en": "Passkey (- if none)",
+          "fr": "Passkey (- si aucun)",
+          "de": "Passkey (- wenn keiner)",
+          "nl": "Passkey (- indien geen)"
+        },
+        "passwordPlaceholder": {
+          "en": "-",
+          "fr": "-",
+          "de": "-",
+          "nl": "-"
+        }
+      },
+      "navigation": {
+        "next": "list_devices"
+      }
+    },
+    {
+      "id": "list_devices",
+      "template": "list_devices",
+      "navigation": {
+        "next": "add_devices"
+      }
+    },
+    {
+      "id": "add_devices",
+      "template": "add_devices"
+    }
+  ],
+  "settings": [
+    {
+      "id": "interval",
+      "type": "number",
+      "label": {
+        "en": "Polling interval (s)",
+        "fr": "Intervalle d'interrogation (s)",
+        "de": "Abfrageintervall (s)",
+        "nl": "Pollinginterval (s)"
+      },
+      "value": 60,
+      "min": 15,
+      "max": 3600
+    },
+    {
+      "type": "group",
+      "label": {
+        "en": "Extra parameters",
+        "fr": "Paramètres supplémentaires",
+        "de": "Zusätzliche Parameter",
+        "nl": "Extra parameters"
+      },
+      "children": [
+        {
+          "id": "custom_params",
+          "type": "text",
+          "label": {
+            "en": "BSB parameter numbers",
+            "fr": "Numéros de paramètres BSB",
+            "de": "BSB-Parameternummern",
+            "nl": "BSB-parameternummers"
+          },
+          "value": "",
+          "hint": {
+            "en": "Comma-separated BSB parameter numbers, for example 8326, 8456. Each one becomes a read-only tile on this device, with the name and unit given by BSB-LAN (numbers also get an Insights chart). Numbers unknown to the controller are refused. Clear a number to remove its tile.",
+            "fr": "Numéros de paramètres BSB séparés par des virgules, par exemple 8326, 8456. Chacun devient une tuile en lecture seule dans cet appareil, avec le nom et l'unité donnés par BSB-LAN (les nombres ont aussi un graphique Insights). Un numéro inconnu du régulateur est refusé. Effacez un numéro pour retirer sa tuile.",
+            "de": "Durch Kommas getrennte BSB-Parameternummern, z. B. 8326, 8456. Jede wird zu einer schreibgeschützten Kachel dieses Geräts, mit dem Namen und der Einheit von BSB-LAN (Zahlen erhalten auch ein Insights-Diagramm). Dem Regler unbekannte Nummern werden abgelehnt. Eine Nummer löschen entfernt ihre Kachel.",
+            "nl": "BSB-parameternummers gescheiden door komma's, bijvoorbeeld 8326, 8456. Elk nummer wordt een alleen-lezen tegel op dit apparaat, met de naam en eenheid van BSB-LAN (getallen krijgen ook een Insights-grafiek). Nummers die de regelaar niet kent, worden geweigerd. Wis een nummer om de tegel te verwijderen."
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "label": {
+        "en": "BSB-LAN connection",
+        "fr": "Connexion BSB-LAN",
+        "de": "BSB-LAN-Verbindung",
+        "nl": "BSB-LAN-verbinding"
+      },
+      "children": [
+        {
+          "id": "bsb_address",
+          "type": "text",
+          "value": "",
+          "label": {
+            "en": "Address",
+            "fr": "Adresse",
+            "de": "Adresse",
+            "nl": "Adres"
+          },
+          "hint": {
+            "en": "IP address or host name, with :port if needed. The connection is tested before saving, then copied to all devices of this BSB-LAN.",
+            "fr": "Adresse IP ou nom, avec :port si besoin. La connexion est testée avant l'enregistrement, puis recopiée dans tous les appareils de ce BSB-LAN.",
+            "de": "IP-Adresse oder Hostname, bei Bedarf mit :Port. Die Verbindung wird vor dem Speichern getestet und dann auf alle Geräte dieses BSB-LAN übertragen.",
+            "nl": "IP-adres of hostnaam, zo nodig met :poort. De verbinding wordt vóór het opslaan getest en daarna overgenomen in alle apparaten van deze BSB-LAN."
+          }
+        },
+        {
+          "id": "bsb_passkey",
+          "type": "text",
+          "value": "",
+          "label": {
+            "en": "Passkey (empty if none)",
+            "fr": "Passkey (vide s'il n'y en a pas)",
+            "de": "Passkey (leer, wenn keiner)",
+            "nl": "Passkey (leeg indien geen)"
+          }
+        },
+        {
+          "id": "bsb_user",
+          "type": "text",
+          "value": "",
+          "label": {
+            "en": "User (HTTP authentication, empty if none)",
+            "fr": "Utilisateur (authentification HTTP, vide s'il n'y en a pas)",
+            "de": "Benutzer (HTTP-Authentifizierung, leer wenn keiner)",
+            "nl": "Gebruiker (HTTP-authenticatie, leeg indien geen)"
+          }
+        },
+        {
+          "id": "bsb_pass",
+          "type": "password",
+          "value": "",
+          "label": {
+            "en": "Password (HTTP authentication)",
+            "fr": "Mot de passe (authentification HTTP)",
+            "de": "Passwort (HTTP-Authentifizierung)",
+            "nl": "Wachtwoord (HTTP-authenticatie)"
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "label": {
+        "en": "Hot water boost (Control device only)",
+        "fr": "Forçage eau chaude (appareil Régulation uniquement)",
+        "de": "Warmwasser-Push (nur Gerät Regelung)",
+        "nl": "Warmwater-boost (alleen apparaat Regeling)"
+      },
+      "children": [
+        {
+          "id": "dhw_push_raise",
+          "type": "checkbox",
+          "value": true,
+          "label": {
+            "en": "Raise the hot water setpoint during a boost",
+            "fr": "Monter la consigne eau chaude pendant un forçage",
+            "de": "Warmwassersollwert während eines Push anheben",
+            "nl": "Warmwatersetpoint verhogen tijdens een boost"
+          },
+          "hint": {
+            "en": "The setpoint (1610) is raised when a boost starts and set back to its previous value when the boost ends.",
+            "fr": "La consigne (1610) est montée au début du forçage, puis remise à sa valeur d'avant à la fin du forçage.",
+            "de": "Der Sollwert (1610) wird beim Start eines Push angehoben und am Ende wieder auf den vorherigen Wert gesetzt.",
+            "nl": "Het setpoint (1610) wordt bij het begin van een boost verhoogd en aan het einde teruggezet op de vorige waarde."
+          }
+        },
+        {
+          "id": "dhw_push_setpoint",
+          "type": "number",
+          "value": 58,
+          "min": 40,
+          "max": 80,
+          "step": 0.5,
+          "units": {
+            "en": "°C",
+            "fr": "°C",
+            "de": "°C",
+            "nl": "°C"
+          },
+          "label": {
+            "en": "Hot water setpoint during a boost",
+            "fr": "Consigne eau chaude pendant un forçage",
+            "de": "Warmwassersollwert während eines Push",
+            "nl": "Warmwatersetpoint tijdens een boost"
+          },
+          "hint": {
+            "en": "Check that your controller accepts this value for parameter 1610.",
+            "fr": "Vérifiez que votre régulateur accepte cette valeur pour le paramètre 1610.",
+            "de": "Prüfen Sie, ob Ihr Regler diesen Wert für Parameter 1610 akzeptiert.",
+            "nl": "Controleer of uw regelaar deze waarde voor parameter 1610 accepteert."
+          }
+        }
+      ]
+    }
+  ]
+}

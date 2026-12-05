@@ -1,0 +1,38 @@
+{
+  "device_prefix": "BSB-LAN",
+  "kinds": {
+    "control": "Regeling",
+    "dhw": "Status warm water",
+    "heating": "Status verwarming",
+    "cooling": "Status koeling",
+    "heating2": "Verwarmingscircuit 2",
+    "heating3": "Verwarmingscircuit 3"
+  },
+  "errors": {
+    "address_missing": "Voer het adres van de BSB-LAN-adapter in",
+    "unexpected_response": "Onverwacht antwoord: dit lijkt geen BSB-LAN-adapter te zijn",
+    "unauthorized": "Toegang geweigerd (HTTP 401): controleer gebruiker en wachtwoord (gebruiker:wachtwoord@adres)",
+    "unreachable": "BSB-LAN onbereikbaar: __msg__",
+    "no_such_setting": "Dit apparaat heeft deze instelling niet",
+    "write_refused": "Schrijven geweigerd (parameter __param__, status __status__)",
+    "control_only": "Kies het apparaat Regeling of een apparaat verwarmingscircuit 2 of 3",
+    "invalid_temperature": "Ongeldige temperatuur: __value__",
+    "send_refused": "Verzenden geweigerd (parameter __param__, status __status__)",
+    "connection_failed": "Verbinding mislukt: __msg__",
+    "mode_unknown": "Deze modus (__value__) wordt niet door de regelaar geaccepteerd (geaccepteerd: __codes__)",
+    "slots_count": "Voer 1 tot 3 periodes in, gescheiden door een spatie, bijvoorbeeld 05:00-06:00 15:30-16:50",
+    "slot_format": "Onleesbare periode: __slot__ (verwacht uu:mm-uu:mm)",
+    "slot_order": "Periode __slot__: het begin moet vóór het einde liggen",
+    "slot_overlap": "Periodes mogen elkaar niet overlappen",
+    "cooling_24h": "Koeling is 24u/24 vrijgegeven (regel 907 van de regelaar): er is geen tijdprogramma in te stellen",
+    "cooling_uses_heating": "Koeling volgt het tijdprogramma van de verwarming (regel 907 van de regelaar): stel in plaats daarvan het verwarmingsprogramma in",
+    "program_check": "De regelaar heeft de periodes voor parameter(s) __params__ niet overgenomen",
+    "custom_format": "Ongeldige parameternummers: __list__ (alleen cijfers, gescheiden door komma's)",
+    "custom_count": "Maximaal __max__ extra parameters per apparaat",
+    "custom_unknown": "Parameter(s) onbekend bij de regelaar: __list__"
+  },
+  "notifications": {
+    "rescan": "BSB-LAN-analyse: __added__ waarde(n) toegevoegd, __lost__ antwoorden niet meer (behouden)__list__",
+    "new_kinds": "Beschikbare, nog niet toegevoegde apparaten op deze BSB-LAN: __list__ (Apparaat toevoegen › BSB-LAN)"
+  }
+}

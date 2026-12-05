@@ -1,0 +1,13 @@
+{
+  "type": "string",
+  "title": {
+    "fr": "Mode eau chaude (1600)",
+    "en": "DHW mode (1600)",
+    "de": "Warmwasser-Betriebsart (1600)",
+    "nl": "Warmwatermodus (1600)"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/mode.svg"
+}

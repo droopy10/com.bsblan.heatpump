@@ -1,0 +1,16 @@
+{
+  "type": "number",
+  "title": {
+    "fr": "Consigne départ circuit 2 (8774)",
+    "en": "Heating circuit 2 flow setpoint (8774)",
+    "de": "Vorlaufsollwert Heizkreis 2 (8774)",
+    "nl": "Aanvoersetpoint verwarmingscircuit 2 (8774)"
+  },
+  "getable": true,
+  "setable": false,
+  "decimals": 1,
+  "units": "°C",
+  "insights": true,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/setpoint.svg"
+}

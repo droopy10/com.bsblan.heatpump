@@ -1,0 +1,85 @@
+{
+  "id": "in_comfort_phase",
+  "title": {
+    "fr": "Le programme est dans une phase de confort",
+    "en": "The program is in a comfort period",
+    "de": "Das Zeitprogramm ist in einer Komfortphase",
+    "nl": "Het tijdprogramma is in een comfortperiode"
+  },
+  "titleFormatted": {
+    "fr": "Le programme [[program]] !{{est|n'est pas}} dans une phase de confort",
+    "en": "The [[program]] program !{{is|is not}} in a comfort period",
+    "de": "Das Programm [[program]] !{{ist|ist nicht}} in einer Komfortphase",
+    "nl": "Het programma [[program]] !{{is|is niet}} in een comfortperiode"
+  },
+  "hint": {
+    "fr": "Lit le programme horaire du jour dans le régulateur et le compare à l'heure actuelle. Refroidissement libéré 24h/24 (ligne 907) : toujours vrai.",
+    "en": "Reads today's time program from the controller and compares it with the current time. Cooling released 24h/24 (line 907): always true.",
+    "de": "Liest das heutige Zeitprogramm aus dem Regler und vergleicht es mit der aktuellen Uhrzeit. Kühlung 24h/24 freigegeben (Zeile 907): immer wahr.",
+    "nl": "Leest het tijdprogramma van vandaag uit de regelaar en vergelijkt het met de huidige tijd. Koeling 24u/24 vrijgegeven (regel 907): altijd waar."
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=bsblan"
+    },
+    {
+      "type": "dropdown",
+      "name": "program",
+      "title": {
+        "fr": "Programme",
+        "en": "Program",
+        "de": "Programm",
+        "nl": "Programma"
+      },
+      "values": [
+        {
+          "id": "heating",
+          "label": {
+            "fr": "chauffage (circuit 1)",
+            "en": "heating (circuit 1)",
+            "de": "Heizung (Kreis 1)",
+            "nl": "verwarming (circuit 1)"
+          }
+        },
+        {
+          "id": "heating2",
+          "label": {
+            "fr": "chauffage circuit 2",
+            "en": "heating circuit 2",
+            "de": "Heizkreis 2",
+            "nl": "verwarmingscircuit 2"
+          }
+        },
+        {
+          "id": "heating3",
+          "label": {
+            "fr": "chauffage circuit 3",
+            "en": "heating circuit 3",
+            "de": "Heizkreis 3",
+            "nl": "verwarmingscircuit 3"
+          }
+        },
+        {
+          "id": "dhw",
+          "label": {
+            "fr": "eau chaude",
+            "en": "hot water",
+            "de": "Warmwasser",
+            "nl": "warm water"
+          }
+        },
+        {
+          "id": "cooling",
+          "label": {
+            "fr": "refroidissement",
+            "en": "cooling",
+            "de": "Kühlung",
+            "nl": "koeling"
+          }
+        }
+      ]
+    }
+  ]
+}

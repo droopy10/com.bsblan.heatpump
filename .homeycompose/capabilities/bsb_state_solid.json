@@ -1,0 +1,13 @@
+{
+  "type": "string",
+  "title": {
+    "fr": "État chaudière combustible solide (8008)",
+    "en": "Solid fuel boiler state (8008)",
+    "de": "Status Feststoffkessel (8008)",
+    "nl": "Status vastebrandstofketel (8008)"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/state.svg"
+}

@@ -1,0 +1,42 @@
+{
+  "type": "enum",
+  "title": {
+    "en": "DHW mode (1600)",
+    "fr": "Mode eau chaude (1600)",
+    "de": "Warmwasser-Betriebsart (1600)",
+    "nl": "Warmwatermodus (1600)"
+  },
+  "getable": true,
+  "setable": true,
+  "uiComponent": "picker",
+  "values": [
+    {
+      "id": "0",
+      "title": {
+        "en": "Off",
+        "fr": "Arrêt",
+        "de": "Aus",
+        "nl": "Uit"
+      }
+    },
+    {
+      "id": "1",
+      "title": {
+        "en": "On",
+        "fr": "Marche",
+        "de": "Ein",
+        "nl": "Aan"
+      }
+    },
+    {
+      "id": "2",
+      "title": {
+        "en": "Eco",
+        "fr": "Éco",
+        "de": "Eco",
+        "nl": "Eco"
+      }
+    }
+  ],
+  "icon": "/assets/icons/mode.svg"
+}

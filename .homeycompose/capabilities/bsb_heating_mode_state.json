@@ -1,0 +1,13 @@
+{
+  "type": "string",
+  "title": {
+    "fr": "Mode chauffage (700)",
+    "en": "Heating mode (700)",
+    "de": "Heizbetriebsart (700)",
+    "nl": "Verwarmingsmodus (700)"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/mode.svg"
+}

@@ -1,0 +1,15 @@
+{
+  "type": "number",
+  "title": {
+    "fr": "Paramètre personnalisé",
+    "en": "Custom parameter",
+    "de": "Eigener Parameter",
+    "nl": "Eigen parameter"
+  },
+  "getable": true,
+  "setable": false,
+  "decimals": 1,
+  "insights": true,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/state.svg"
+}

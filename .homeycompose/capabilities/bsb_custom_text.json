@@ -1,0 +1,13 @@
+{
+  "type": "string",
+  "title": {
+    "fr": "Paramètre personnalisé (texte)",
+    "en": "Custom parameter (text)",
+    "de": "Eigener Parameter (Text)",
+    "nl": "Eigen parameter (tekst)"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/state.svg"
+}

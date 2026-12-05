@@ -1,0 +1,13 @@
+{
+  "type": "string",
+  "title": {
+    "fr": "Circuit 2 : programme du jour (521–527)",
+    "en": "Circuit 2: today's program (521–527)",
+    "de": "Kreis 2: heutiges Programm (521–527)",
+    "nl": "Circuit 2: programma van vandaag (521–527)"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/clock.svg"
+}

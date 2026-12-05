@@ -1,0 +1,55 @@
+{
+  "id": "value_compare",
+  "title": {
+    "fr": "Comparer une mesure à un seuil",
+    "en": "Compare a measurement to a threshold",
+    "de": "Messwert mit Schwellwert vergleichen",
+    "nl": "Meetwaarde vergelijken met een drempel"
+  },
+  "titleFormatted": {
+    "fr": "[[measure]] est !{{supérieur|inférieur}} à [[threshold]]",
+    "en": "[[measure]] is !{{above|below}} [[threshold]]",
+    "de": "[[measure]] ist !{{über|unter}} [[threshold]]",
+    "nl": "[[measure]] is !{{boven|onder}} [[threshold]]"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=bsblan"
+    },
+    {
+      "type": "autocomplete",
+      "name": "measure",
+      "title": {
+        "fr": "Mesure",
+        "en": "Measurement",
+        "de": "Messwert",
+        "nl": "Meetwaarde"
+      },
+      "placeholder": {
+        "fr": "Mesure",
+        "en": "Measurement",
+        "de": "Messwert",
+        "nl": "Meetwaarde"
+      }
+    },
+    {
+      "type": "number",
+      "name": "threshold",
+      "title": {
+        "fr": "Seuil",
+        "en": "Threshold",
+        "de": "Schwellwert",
+        "nl": "Drempel"
+      },
+      "placeholder": {
+        "fr": "20",
+        "en": "20",
+        "de": "20",
+        "nl": "20"
+      },
+      "step": 0.1
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "set_heating_mode",
+  "title": {
+    "fr": "Régler le mode chauffage",
+    "en": "Set heating mode",
+    "de": "Heizbetriebsart einstellen",
+    "nl": "Verwarmingsmodus instellen"
+  },
+  "titleFormatted": {
+    "fr": "Mode chauffage : [[mode]]",
+    "en": "Heating mode: [[mode]]",
+    "de": "Heizbetriebsart: [[mode]]",
+    "nl": "Verwarmingsmodus: [[mode]]"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=bsblan&capabilities=bsb_heating_mode"
+    },
+    {
+      "type": "dropdown",
+      "name": "mode",
+      "title": {
+        "fr": "Mode",
+        "en": "Mode",
+        "de": "Betriebsart",
+        "nl": "Modus"
+      },
+      "values": [
+        {
+          "id": "0",
+          "label": {
+            "fr": "Protection",
+            "en": "Protection",
+            "de": "Schutzbetrieb",
+            "nl": "Beveiliging"
+          }
+        },
+        {
+          "id": "1",
+          "label": {
+            "fr": "Automatique",
+            "en": "Automatic",
+            "de": "Automatik",
+            "nl": "Automatisch"
+          }
+        },
+        {
+          "id": "2",
+          "label": {
+            "fr": "Réduit",
+            "en": "Reduced",
+            "de": "Reduziert",
+            "nl": "Gereduceerd"
+          }
+        },
+        {
+          "id": "3",
+          "label": {
+            "fr": "Confort",
+            "en": "Comfort",
+            "de": "Komfort",
+            "nl": "Comfort"
+          }
+        }
+      ]
+    }
+  ]
+}

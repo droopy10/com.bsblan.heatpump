@@ -1,0 +1,13 @@
+{
+  "type": "string",
+  "title": {
+    "fr": "État circuit refroidissement 1 (8004)",
+    "en": "Cooling circuit 1 state (8004)",
+    "de": "Status Kühlkreis 1 (8004)",
+    "nl": "Status koelcircuit 1 (8004)"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/snowflake.svg"
+}

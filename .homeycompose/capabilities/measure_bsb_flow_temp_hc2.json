@@ -1,0 +1,16 @@
+{
+  "type": "number",
+  "title": {
+    "fr": "Départ circuit chauffage 2 (8773)",
+    "en": "Heating circuit 2 flow temp (8773)",
+    "de": "Vorlauftemperatur Heizkreis 2 (8773)",
+    "nl": "Aanvoertemperatuur verwarmingscircuit 2 (8773)"
+  },
+  "getable": true,
+  "setable": false,
+  "decimals": 1,
+  "units": "°C",
+  "insights": true,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/thermometer.svg"
+}

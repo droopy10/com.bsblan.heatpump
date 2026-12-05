@@ -1,0 +1,38 @@
+{
+  "device_prefix": "BSB-LAN",
+  "kinds": {
+    "control": "Régulation",
+    "dhw": "Statut chauffe-eau",
+    "heating": "Statut chauffage",
+    "cooling": "Statut refroidissement",
+    "heating2": "Circuit de chauffage 2",
+    "heating3": "Circuit de chauffage 3"
+  },
+  "errors": {
+    "address_missing": "Saisissez l'adresse de l'adaptateur BSB-LAN",
+    "unexpected_response": "Réponse inattendue : ce n'est pas un adaptateur BSB-LAN",
+    "unauthorized": "Accès refusé (HTTP 401) : vérifiez l'utilisateur et le mot de passe (utilisateur:motdepasse@adresse)",
+    "unreachable": "BSB-LAN injoignable : __msg__",
+    "no_such_setting": "Cet appareil ne possède pas ce réglage",
+    "write_refused": "Écriture refusée (paramètre __param__, statut __status__)",
+    "control_only": "Choisissez l'appareil « Régulation » ou un appareil circuit de chauffage 2 ou 3",
+    "invalid_temperature": "Température invalide : __value__",
+    "send_refused": "Envoi refusé (paramètre __param__, statut __status__)",
+    "connection_failed": "Connexion impossible : __msg__",
+    "mode_unknown": "Ce mode (__value__) n'est pas accepté par le régulateur (accepté : __codes__)",
+    "slots_count": "Saisissez 1 à 3 plages séparées par un espace, par exemple 05:00-06:00 15:30-16:50",
+    "slot_format": "Plage illisible : __slot__ (format attendu hh:mm-hh:mm)",
+    "slot_order": "Plage __slot__ : le début doit être avant la fin",
+    "slot_overlap": "Les plages ne doivent pas se chevaucher",
+    "cooling_24h": "Le refroidissement est libéré 24h/24 (ligne 907 du régulateur) : il n'y a pas de programme horaire à régler",
+    "cooling_uses_heating": "Le refroidissement suit le programme horaire du chauffage (ligne 907 du régulateur) : réglez plutôt le programme chauffage",
+    "program_check": "Le régulateur n'a pas gardé les plages pour le(s) paramètre(s) __params__",
+    "custom_format": "Numéros de paramètres invalides : __list__ (chiffres uniquement, séparés par des virgules)",
+    "custom_count": "Au plus __max__ paramètres supplémentaires par appareil",
+    "custom_unknown": "Paramètre(s) inconnu(s) du régulateur : __list__"
+  },
+  "notifications": {
+    "rescan": "Analyse BSB-LAN : __added__ valeur(s) ajoutée(s), __lost__ ne répond(ent) plus (conservée(s))__list__",
+    "new_kinds": "Appareil(s) disponible(s), pas encore ajouté(s) sur ce BSB-LAN : __list__ (Ajouter un appareil › BSB-LAN)"
+  }
+}

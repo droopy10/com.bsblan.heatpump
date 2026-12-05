@@ -1,0 +1,16 @@
+{
+  "type": "number",
+  "title": {
+    "fr": "Consigne réduite eau chaude (1612)",
+    "en": "DHW reduced setpoint (1612)",
+    "de": "Warmwasser reduzierter Sollwert (1612)",
+    "nl": "Gereduceerd warmwatersetpoint (1612)"
+  },
+  "decimals": 1,
+  "units": "°C",
+  "insights": true,
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/icons/setpoint.svg"
+}

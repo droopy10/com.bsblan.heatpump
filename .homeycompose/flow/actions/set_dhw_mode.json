@@ -1,0 +1,61 @@
+{
+  "id": "set_dhw_mode",
+  "title": {
+    "fr": "Régler le mode eau chaude",
+    "en": "Set DHW mode",
+    "de": "Warmwasser-Betriebsart einstellen",
+    "nl": "Warmwatermodus instellen"
+  },
+  "titleFormatted": {
+    "fr": "Mode eau chaude : [[mode]]",
+    "en": "DHW mode: [[mode]]",
+    "de": "Warmwasser-Betriebsart: [[mode]]",
+    "nl": "Warmwatermodus: [[mode]]"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=bsblan&capabilities=bsb_dhw_mode"
+    },
+    {
+      "type": "dropdown",
+      "name": "mode",
+      "title": {
+        "fr": "Mode",
+        "en": "Mode",
+        "de": "Betriebsart",
+        "nl": "Modus"
+      },
+      "values": [
+        {
+          "id": "0",
+          "label": {
+            "fr": "Arrêt",
+            "en": "Off",
+            "de": "Aus",
+            "nl": "Uit"
+          }
+        },
+        {
+          "id": "1",
+          "label": {
+            "fr": "Marche",
+            "en": "On",
+            "de": "Ein",
+            "nl": "Aan"
+          }
+        },
+        {
+          "id": "2",
+          "label": {
+            "fr": "Éco",
+            "en": "Eco",
+            "de": "Eco",
+            "nl": "Eco"
+          }
+        }
+      ]
+    }
+  ]
+}
