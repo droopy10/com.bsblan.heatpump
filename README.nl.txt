@@ -7,3 +7,5 @@ Bij het toevoegen controleert de app welke waarden uw regelaar levert en biedt a
 Vereisten: een BSB-LAN-adapter die bereikbaar is in uw lokale netwerk (getest met BSB-LAN 5.1; versie 3.x of nieuwer aanbevolen). Voer bij het toevoegen het adres in (bijvoorbeeld 192.168.1.50 of 192.168.1.50:8080) en, indien ingesteld, de passkey. Is HTTP-authenticatie in BSB-LAN ingeschakeld, voer dan gebruiker:wachtwoord@192.168.1.50 in.
 
 Tijdens een warmwater-boost kan de app het warmwatersetpoint verhogen en aan het einde terugzetten (standaard uit, zie de instellingen van het apparaat „Regeling”).
+
+Een dashboardwidget toont verwarming, warm water en warmtepomp in één oogopslag, met een knop om een warmwater-boost te starten of te stoppen.

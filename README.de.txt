@@ -7,3 +7,5 @@ Beim Hinzufügen prüft die App, welche Werte Ihr Regler liefert, und bietet nur
 Voraussetzungen: ein BSB-LAN-Adapter, der im lokalen Netzwerk erreichbar ist (getestet mit BSB-LAN 5.1; Version 3.x oder neuer empfohlen). Beim Hinzufügen seine Adresse eingeben (z. B. 192.168.1.50 oder 192.168.1.50:8080) und gegebenenfalls den Passkey. Ist in BSB-LAN die HTTP-Authentifizierung aktiviert, benutzer:passwort@192.168.1.50 eingeben.
 
 Während eines Warmwasser-Push kann die App den Warmwassersollwert anheben und ihn am Ende wieder zurücksetzen (standardmäßig aus, siehe Einstellungen des Geräts „Regelung“).
+
+Ein Dashboard-Widget zeigt Heizung, Warmwasser und Wärmepumpe auf einen Blick, mit einer Taste zum Starten oder Stoppen des Warmwasser-Push.
