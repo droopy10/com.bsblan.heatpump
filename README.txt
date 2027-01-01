@@ -8,4 +8,4 @@ Requirements: a BSB-LAN adapter reachable on your local network (tested with BSB
 
 During a hot water boost, the app can raise the hot water setpoint and set it back when the boost ends (off by default, see the Control device settings).
 
-A dashboard widget shows heating, hot water and heat pump at a glance, with a button to start or stop a hot water boost.
+A dashboard widget shows heating, cooling, hot water and heat pump at a glance, with a button to start or stop a hot water boost.

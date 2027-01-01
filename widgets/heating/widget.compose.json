@@ -5,7 +5,7 @@
     "de": "Heizung und Warmwasser",
     "nl": "Verwarming en warm water"
   },
-  "height": 312,
+  "height": 357,
   "api": {
     "getStatus": {
       "method": "GET",

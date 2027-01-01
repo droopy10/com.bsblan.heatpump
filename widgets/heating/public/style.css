@@ -8,8 +8,13 @@ section:not([hidden]) ~ section { margin-top: 12px; padding-top: 12px; border-to
 .title { display: flex; align-items: center; gap: 6px; font-size: 14px; line-height: 20px; font-weight: 500; }
 .icon { width: 18px; height: 18px; flex-shrink: 0; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .heat { stroke: #e8690c; }
+.cold { stroke: #17a2b8; }
 .water { stroke: #2f8fd8; }
 .pump { stroke: #2e9e6b; }
+
+/* Bloc à l'arrêt : une seule ligne, titre et mode */
+.off > :not(.title) { display: none; }
+.off-mode { margin-left: auto; font-weight: 400; }
 
 .main { display: flex; align-items: center; gap: 10px; min-height: 38px; }
 .big { font-size: 28px; line-height: 34px; font-weight: 700; font-variant-numeric: tabular-nums; }

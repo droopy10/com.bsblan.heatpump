@@ -37,6 +37,8 @@
   },
   "widget": {
     "heating": "Heating",
+    "cooling": "Cooling",
+    "cooling_pump": "Pump on",
     "dhw": "Hot water",
     "heatpump": "Heat pump",
     "setpoint": "Setpoint __value__",
