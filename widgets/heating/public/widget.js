@@ -103,7 +103,7 @@ function onHomeyReady(Homey) {
       console.error(err);
       delay = RETRY;
       if (shown) el('content').classList.add('stale');
-      showMessage(t('no_answer'));
+      showMessage([t('no_answer'), err && err.message].filter(Boolean).join(' : '));
     }
     clearTimeout(timer);
     timer = setTimeout(refresh, delay);
@@ -112,7 +112,7 @@ function onHomeyReady(Homey) {
   // Appui sur « Forcer » ou « Arrêter »
   el('force').addEventListener('click', async () => {
     if (busy) return;
-    Homey.hapticFeedback();
+    try { Homey.hapticFeedback(); } catch (err) { /* pas d'écran tactile : pas de vibration */ }
     const on = !forcing;
     busy = true;
     error = null;
