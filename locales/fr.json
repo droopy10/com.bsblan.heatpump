@@ -34,5 +34,22 @@
   "notifications": {
     "rescan": "Analyse BSB-LAN : __added__ valeur(s) ajoutée(s), __lost__ ne répond(ent) plus (conservée(s))__list__",
     "new_kinds": "Appareil(s) disponible(s), pas encore ajouté(s) sur ce BSB-LAN : __list__ (Ajouter un appareil › BSB-LAN)"
+  },
+  "widget": {
+    "heating": "Chauffage",
+    "dhw": "Chauffe-eau",
+    "heatpump": "Pompe à chaleur",
+    "setpoint": "Consigne __value__",
+    "outside": "Extérieur",
+    "today": "Aujourd'hui : __value__",
+    "heater": "Appoint électrique en marche",
+    "force": "Forcer",
+    "stop": "Arrêter",
+    "flow": "Départ",
+    "return": "Retour",
+    "unreachable": "BSB-LAN ne répond pas : valeurs anciennes",
+    "no_device": "Ajoutez d'abord un appareil BSB-LAN",
+    "no_value": "Aucune valeur lue pour le moment",
+    "no_answer": "L'app BSB-LAN ne répond pas"
   }
 }

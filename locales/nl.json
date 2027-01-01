@@ -34,5 +34,22 @@
   "notifications": {
     "rescan": "BSB-LAN-analyse: __added__ waarde(n) toegevoegd, __lost__ antwoorden niet meer (behouden)__list__",
     "new_kinds": "Beschikbare, nog niet toegevoegde apparaten op deze BSB-LAN: __list__ (Apparaat toevoegen › BSB-LAN)"
+  },
+  "widget": {
+    "heating": "Verwarming",
+    "dhw": "Warm water",
+    "heatpump": "Warmtepomp",
+    "setpoint": "Setpoint __value__",
+    "outside": "Buiten",
+    "today": "Vandaag: __value__",
+    "heater": "Elektrische bijverwarming is aan",
+    "force": "Boost",
+    "stop": "Stoppen",
+    "flow": "Aanvoer",
+    "return": "Retour",
+    "unreachable": "BSB-LAN reageert niet: oude waarden",
+    "no_device": "Voeg eerst een BSB-LAN-apparaat toe",
+    "no_value": "Nog geen waarde gelezen",
+    "no_answer": "De BSB-LAN-app reageert niet"
   }
 }

@@ -7,3 +7,5 @@ L'app lit et écrit les paramètres du régulateur par l'API JSON de BSB-LAN : m
 Prérequis : un adaptateur BSB-LAN accessible sur votre réseau local (testé avec BSB-LAN 5.1 ; version 3.x ou plus récente recommandée). À l'ajout, saisissez son adresse (par exemple 192.168.1.50, ou 192.168.1.50:8080) et, le cas échéant, sa passkey. Si l'authentification HTTP est activée dans BSB-LAN, saisissez utilisateur:motdepasse@192.168.1.50.
 
 Pendant un forçage de l'eau chaude, l'app peut monter la consigne eau chaude puis la remettre à la fin du forçage (désactivé par défaut, voir les réglages de l'appareil Régulation).
+
+Un widget pour les tableaux de bord montre le chauffage, l'eau chaude et la pompe à chaleur en un coup d'œil, avec un bouton pour lancer ou arrêter le forçage de l'eau chaude.

@@ -34,5 +34,22 @@
   "notifications": {
     "rescan": "BSB-LAN-Analyse: __added__ Wert(e) hinzugefügt, __lost__ antworten nicht mehr (beibehalten)__list__",
     "new_kinds": "Verfügbare, noch nicht hinzugefügte Geräte auf diesem BSB-LAN: __list__ (Gerät hinzufügen › BSB-LAN)"
+  },
+  "widget": {
+    "heating": "Heizung",
+    "dhw": "Warmwasser",
+    "heatpump": "Wärmepumpe",
+    "setpoint": "Sollwert __value__",
+    "outside": "Außen",
+    "today": "Heute: __value__",
+    "heater": "Elektroheizstab ist an",
+    "force": "Push",
+    "stop": "Stoppen",
+    "flow": "Vorlauf",
+    "return": "Rücklauf",
+    "unreachable": "BSB-LAN antwortet nicht: alte Werte",
+    "no_device": "Fügen Sie zuerst ein BSB-LAN-Gerät hinzu",
+    "no_value": "Noch kein Wert gelesen",
+    "no_answer": "Die BSB-LAN-App antwortet nicht"
   }
 }

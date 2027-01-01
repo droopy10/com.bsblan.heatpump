@@ -7,3 +7,5 @@ When you add it, the app checks which values your controller provides and only o
 Requirements: a BSB-LAN adapter reachable on your local network (tested with BSB-LAN 5.1; version 3.x or later recommended). When adding the device, enter its address (for example 192.168.1.50, or 192.168.1.50:8080) and, if set, its passkey. If HTTP authentication is enabled in BSB-LAN, enter user:password@192.168.1.50.
 
 During a hot water boost, the app can raise the hot water setpoint and set it back when the boost ends (off by default, see the Control device settings).
+
+A dashboard widget shows heating, hot water and heat pump at a glance, with a button to start or stop a hot water boost.

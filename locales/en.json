@@ -34,5 +34,22 @@
   "notifications": {
     "rescan": "BSB-LAN analysis: __added__ value(s) added, __lost__ no longer responding (kept)__list__",
     "new_kinds": "Device(s) available but not yet added on this BSB-LAN: __list__ (Add device › BSB-LAN)"
+  },
+  "widget": {
+    "heating": "Heating",
+    "dhw": "Hot water",
+    "heatpump": "Heat pump",
+    "setpoint": "Setpoint __value__",
+    "outside": "Outside",
+    "today": "Today: __value__",
+    "heater": "Electric backup heater is on",
+    "force": "Boost",
+    "stop": "Stop",
+    "flow": "Flow",
+    "return": "Return",
+    "unreachable": "BSB-LAN is not responding: these values are old",
+    "no_device": "Add a BSB-LAN device first",
+    "no_value": "No value read yet",
+    "no_answer": "The BSB-LAN app is not responding"
   }
 }

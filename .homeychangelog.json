@@ -39,5 +39,11 @@
     "fr": "Prête pour d'autres installations : allemand et néerlandais, noms neutres (BSB-LAN), classe thermostat sauf si une pompe à chaleur est détectée, montée de consigne au forçage eau chaude désactivée pour les nouveaux appareils, température ambiante pour les circuits 2 et 3, lecture partagée entre les appareils d'un BSB-LAN, et liens vers le code source et le support.",
     "de": "Bereit für andere Anlagen: Deutsch und Niederländisch, neutrale Namen (BSB-LAN), Thermostat-Klasse außer bei erkannter Wärmepumpe, Sollwertanhebung beim Warmwasser-Push für neue Geräte aus, Raumtemperatur für Heizkreis 2 und 3, gemeinsames Auslesen für die Geräte eines BSB-LAN sowie Links zu Quellcode und Support.",
     "nl": "Klaar voor andere installaties: Duits en Nederlands, neutrale namen (BSB-LAN), thermostaatklasse tenzij een warmtepomp wordt herkend, verhoging van het setpoint bij warmwater-boost uit voor nieuwe apparaten, kamertemperatuur voor verwarmingscircuit 2 en 3, gedeeld uitlezen tussen de apparaten van een BSB-LAN, en links naar broncode en support."
+  },
+  "0.7.0": {
+    "en": "New dashboard widget: heating, hot water and heat pump at a glance, with a button to start or stop a hot water boost. Requires Homey 12.3 or later.",
+    "fr": "Nouveau widget pour les tableaux de bord : chauffage, chauffe-eau et pompe à chaleur en un coup d'œil, avec un bouton pour lancer ou arrêter le forçage de l'eau chaude. Nécessite Homey 12.3 ou plus récent.",
+    "de": "Neues Widget für Dashboards: Heizung, Warmwasser und Wärmepumpe auf einen Blick, mit einer Taste zum Starten oder Stoppen des Warmwasser-Push. Erfordert Homey 12.3 oder neuer.",
+    "nl": "Nieuwe widget voor dashboards: verwarming, warm water en warmtepomp in één oogopslag, met een knop om een warmwater-boost te starten of te stoppen. Vereist Homey 12.3 of nieuwer."
   }
 }

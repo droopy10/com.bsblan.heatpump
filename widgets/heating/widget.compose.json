@@ -1,0 +1,19 @@
+{
+  "name": {
+    "en": "Heating and hot water",
+    "fr": "Chauffage et eau chaude",
+    "de": "Heizung und Warmwasser",
+    "nl": "Verwarming en warm water"
+  },
+  "height": 312,
+  "api": {
+    "getStatus": {
+      "method": "GET",
+      "path": "/"
+    },
+    "setDhwForce": {
+      "method": "POST",
+      "path": "/dhw-force"
+    }
+  }
+}
