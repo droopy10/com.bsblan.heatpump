@@ -8,4 +8,4 @@ Voraussetzungen: ein BSB-LAN-Adapter, der im lokalen Netzwerk erreichbar ist (ge
 
 Während eines Warmwasser-Push kann die App den Warmwassersollwert anheben und ihn am Ende wieder zurücksetzen (standardmäßig aus, siehe Einstellungen des Geräts „Regelung“).
 
-Ein Dashboard-Widget zeigt Heizung, Warmwasser und Wärmepumpe auf einen Blick, mit einer Taste zum Starten oder Stoppen des Warmwasser-Push.
+Ein Dashboard-Widget zeigt Heizung, Kühlung, Warmwasser und Wärmepumpe auf einen Blick, mit einer Taste zum Starten oder Stoppen des Warmwasser-Push.

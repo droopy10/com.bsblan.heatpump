@@ -8,4 +8,4 @@ Vereisten: een BSB-LAN-adapter die bereikbaar is in uw lokale netwerk (getest me
 
 Tijdens een warmwater-boost kan de app het warmwatersetpoint verhogen en aan het einde terugzetten (standaard uit, zie de instellingen van het apparaat „Regeling”).
 
-Een dashboardwidget toont verwarming, warm water en warmtepomp in één oogopslag, met een knop om een warmwater-boost te starten of te stoppen.
+Een dashboardwidget toont verwarming, koeling, warm water en warmtepomp in één oogopslag, met een knop om een warmwater-boost te starten of te stoppen.

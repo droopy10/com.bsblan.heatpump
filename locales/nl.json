@@ -37,6 +37,8 @@
   },
   "widget": {
     "heating": "Verwarming",
+    "cooling": "Koeling",
+    "cooling_pump": "Pomp aan",
     "dhw": "Warm water",
     "heatpump": "Warmtepomp",
     "setpoint": "Setpoint __value__",

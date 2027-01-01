@@ -8,4 +8,4 @@ Prérequis : un adaptateur BSB-LAN accessible sur votre réseau local (testé av
 
 Pendant un forçage de l'eau chaude, l'app peut monter la consigne eau chaude puis la remettre à la fin du forçage (désactivé par défaut, voir les réglages de l'appareil Régulation).
 
-Un widget pour les tableaux de bord montre le chauffage, l'eau chaude et la pompe à chaleur en un coup d'œil, avec un bouton pour lancer ou arrêter le forçage de l'eau chaude.
+Un widget pour les tableaux de bord montre le chauffage, le refroidissement, l'eau chaude et la pompe à chaleur en un coup d'œil, avec un bouton pour lancer ou arrêter le forçage de l'eau chaude.

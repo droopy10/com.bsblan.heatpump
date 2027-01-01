@@ -51,5 +51,11 @@
     "fr": "Correction du widget, qui pouvait indiquer que l'app ne répond pas.",
     "de": "Dashboard-Widget korrigiert, das melden konnte, dass die App nicht antwortet.",
     "nl": "Dashboardwidget hersteld, die kon melden dat de app niet reageert."
+  },
+  "0.8.0": {
+    "en": "The dashboard widget now shows cooling: a full block when it is active, a single line when it is in protection mode.",
+    "fr": "Le widget affiche maintenant le refroidissement : un bloc complet quand il est actif, une seule ligne quand il est en mode protection.",
+    "de": "Das Dashboard-Widget zeigt jetzt die Kühlung: ein vollständiger Block, wenn sie aktiv ist, eine einzige Zeile im Schutzbetrieb.",
+    "nl": "De dashboardwidget toont nu ook koeling: een volledig blok wanneer die actief is, één regel in de beveiligingsmodus."
   }
 }

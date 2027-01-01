@@ -48,19 +48,39 @@ function onHomeyReady(Homey) {
 
   function render(data) {
     language = data.language;
-    const { heating, dhw, heatpump } = data;
+    const { heating, cooling, dhw, heatpump } = data;
     el('heating').hidden = !heating;
+    el('cooling').hidden = !cooling;
     el('dhw').hidden = !dhw;
     el('heatpump').hidden = !heatpump;
     el('content').classList.toggle('stale', data.found && !data.reachable);
 
+    // le chauffage ou le refroidissement à l'arrêt tient sur une ligne, sous celui qui est actif (0.8.0)
+    el('heating').classList.toggle('off', !!data.heatingOff);
+    el('cooling').classList.toggle('off', !!data.coolingOff);
+    if (data.heatingOff) el('cooling').after(el('heating'));
+    else el('heating').after(el('cooling'));
+
     if (heating) {
       text('heating-title', t('heating'));
+      text('heating-off', data.heatingOff ? heating.mode : '');
       text('room', degrees(heating.room));
       text('room-setpoint', setpoint(heating.setpoint));
       text('outside-label', heating.outside === null ? '' : t('outside'));
       text('outside', heating.outside === null ? '' : degrees(heating.outside));
       text('heating-info', [heating.mode, ...heating.phases].filter(Boolean).join(' · '));
+    }
+    if (cooling) {
+      text('cooling-title', t('cooling'));
+      text('cooling-off', data.coolingOff ? cooling.mode : '');
+      text('cooling-room', degrees(cooling.room));
+      text('cooling-setpoint', setpoint(cooling.setpoint));
+      // la température extérieure est déjà dans le bloc chauffage s'il est affiché en entier
+      const outside = cooling.outside !== null && (!heating || data.heatingOff);
+      text('cooling-outside-label', outside ? t('outside') : '');
+      text('cooling-outside', outside ? degrees(cooling.outside) : '');
+      text('cooling-info', [cooling.mode, ...cooling.phases].filter(Boolean).join(' · '));
+      text('cooling-state', [cooling.state, cooling.pump ? t('cooling_pump') : ''].filter(Boolean).join(' · '));
     }
     if (dhw) {
       text('dhw-title', t('dhw'));
@@ -88,7 +108,7 @@ function onHomeyReady(Homey) {
     if (!data.found) showMessage(t('no_device'));
     else if (error) showMessage(error.text);
     else if (!data.reachable) showMessage(t('unreachable'));
-    else showMessage(heating || dhw || heatpump ? '' : t('no_value'));
+    else showMessage(heating || cooling || dhw || heatpump ? '' : t('no_value'));
   }
 
   async function refresh() {

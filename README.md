@@ -12,7 +12,7 @@ Homey Pro app (`com.bsblan.heatpump`) that controls heating controllers locally 
 - **Heating circuits 2 and 3**: one device per circuit, with mode, setpoints, state, temperatures and today's program.
 - **Extra parameters**: in any device's settings, enter BSB parameter numbers (e.g. `8326, 8456`); each one becomes a read-only tile with the name and unit given by BSB-LAN.
 - **Flow cards**: triggers and conditions on any value, set modes and setpoints, set the time programs, check whether a program is in a comfort period, send the room temperature, analyse the controller again.
-- **Dashboard widget**: heating, hot water and heat pump at a glance, with a button to start or stop a hot water boost.
+- **Dashboard widget**: heating, cooling, hot water and heat pump at a glance, with a button to start or stop a hot water boost.
 - **Languages**: English, French, German, Dutch.
 
 ## Requirements

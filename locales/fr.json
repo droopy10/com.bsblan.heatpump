@@ -37,6 +37,8 @@
   },
   "widget": {
     "heating": "Chauffage",
+    "cooling": "Refroidissement",
+    "cooling_pump": "Pompe en marche",
     "dhw": "Chauffe-eau",
     "heatpump": "Pompe à chaleur",
     "setpoint": "Consigne __value__",

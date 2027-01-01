@@ -37,6 +37,8 @@
   },
   "widget": {
     "heating": "Heizung",
+    "cooling": "Kühlung",
+    "cooling_pump": "Pumpe an",
     "dhw": "Warmwasser",
     "heatpump": "Wärmepumpe",
     "setpoint": "Sollwert __value__",
