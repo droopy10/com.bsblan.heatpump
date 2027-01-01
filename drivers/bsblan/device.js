@@ -149,10 +149,10 @@ module.exports = class BsbLanDevice extends Homey.Device {
       const codes = list.map((v) => String(v.enumValue));
       this.enumCodes[cap] = codes;
       const mine = ((this.homey.manifest.capabilities[cap] || {}).values || []).map((v) => v.id);
-      const same = codes.length === mine.length && codes.every((c) => mine.includes(c));
-      if (!same) {
+      const identical = codes.length === mine.length && codes.every((c) => mine.includes(c));
+      if (!identical) {
         const values = list.map((v) => ({ id: String(v.enumValue), title: same(v.desc) }));
-        await this.setCapabilityOptions(cap, { ...this.getCapabilityOptions(cap), values, title: this.titleOf(cap) }).catch(this.error);
+        await this.setCapabilityOptions(cap, { values, title: this.titleOf(cap) }).catch(this.error);
         this.log(`Mode ${cap} : choix du régulateur (${codes.join(', ')}) au lieu de ceux de l'app (${mine.join(', ')})`);
       }
     }

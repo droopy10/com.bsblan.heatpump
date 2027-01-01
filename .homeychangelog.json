@@ -45,5 +45,11 @@
     "fr": "Nouveau widget pour les tableaux de bord : chauffage, chauffe-eau et pompe à chaleur en un coup d'œil, avec un bouton pour lancer ou arrêter le forçage de l'eau chaude. Nécessite Homey 12.3 ou plus récent.",
     "de": "Neues Widget für Dashboards: Heizung, Warmwasser und Wärmepumpe auf einen Blick, mit einer Taste zum Starten oder Stoppen des Warmwasser-Push. Erfordert Homey 12.3 oder neuer.",
     "nl": "Nieuwe widget voor dashboards: verwarming, warm water en warmtepomp in één oogopslag, met een knop om een warmwater-boost te starten of te stoppen. Vereist Homey 12.3 of nieuwer."
+  },
+  "0.7.1": {
+    "en": "Fixed the dashboard widget, which could report that the app was not responding.",
+    "fr": "Correction du widget, qui pouvait indiquer que l'app ne répond pas.",
+    "de": "Dashboard-Widget korrigiert, das melden konnte, dass die App nicht antwortet.",
+    "nl": "Dashboardwidget hersteld, die kon melden dat de app niet reageert."
   }
 }
