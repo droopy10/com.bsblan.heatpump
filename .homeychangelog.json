@@ -57,5 +57,17 @@
     "fr": "Le widget affiche maintenant le refroidissement : un bloc complet quand il est actif, une seule ligne quand il est en mode protection.",
     "de": "Das Dashboard-Widget zeigt jetzt die Kühlung: ein vollständiger Block, wenn sie aktiv ist, eine einzige Zeile im Schutzbetrieb.",
     "nl": "De dashboardwidget toont nu ook koeling: een volledig blok wanneer die actief is, één regel in de beveiligingsmodus."
+  },
+  "0.9.0": {
+    "en": "Tap heating, cooling or hot water in the dashboard widget to see the temperature and setpoint of the last 24 hours.",
+    "fr": "Touchez le chauffage, le refroidissement ou le chauffe-eau dans le widget pour voir la température et la consigne des dernières 24 heures.",
+    "de": "Tippen Sie im Dashboard-Widget auf Heizung, Kühlung oder Warmwasser, um Temperatur und Sollwert der letzten 24 Stunden zu sehen.",
+    "nl": "Tik in de dashboardwidget op verwarming, koeling of warm water om de temperatuur en het setpoint van de laatste 24 uur te zien."
+  },
+  "0.9.1": {
+    "en": "The last 24 hours shown in the widget are saved more often, so a restart of the app no longer erases them.",
+    "fr": "Les dernières 24 heures affichées dans le widget sont enregistrées plus souvent : un redémarrage de l'app ne les efface plus.",
+    "de": "Die im Widget gezeigten letzten 24 Stunden werden häufiger gespeichert: Ein Neustart der App löscht sie nicht mehr.",
+    "nl": "De laatste 24 uur in de widget worden vaker opgeslagen: een herstart van de app wist ze niet meer."
   }
 }

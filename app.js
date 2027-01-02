@@ -1,6 +1,6 @@
 'use strict';
 const Homey = require('homey');
-
+const History = require('./lib/history');
 module.exports = class BsbLanApp extends Homey.App {
   async onInit() {
     const f = this.homey.flow;
@@ -58,6 +58,11 @@ module.exports = class BsbLanApp extends Homey.App {
     a_('set_time_program').registerRunListener(async (a) => a.device.setTimeProgram(id(a.program), id(a.days), a.slots));
     a_('send_room_temperature').registerRunListener(async (a) => a.device.sendRoomTemperature(a.temperature));
 
+    this.history = new History(this.homey); // courbes du widget (0.9.0)
     this.log('BSB-LAN app démarrée');
+  }
+
+  async onUninit() {
+    if (this.history) this.history.save(); // arrêt ou mise à jour de l'app : on garde les dernières mesures
   }
 };

@@ -11,6 +11,10 @@
       "method": "GET",
       "path": "/"
     },
+    "getHistory": {
+      "method": "GET",
+      "path": "/history/:block"
+    },
     "setDhwForce": {
       "method": "POST",
       "path": "/dhw-force"

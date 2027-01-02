@@ -5,6 +5,7 @@ const REFRESH = 15 * 1000;      // l'app répond de mémoire : BSB-LAN n'est pas
 const RETRY = 5 * 1000;         // l'app ne répond pas (elle démarre peut-être)
 const HOLD = 60 * 1000;         // après un appui, temps laissé au régulateur pour confirmer
 const ERROR_TIME = 10 * 1000;   // durée d'affichage d'une erreur d'écriture
+const HISTORY = 5 * 60 * 1000;  // graphique ouvert : nouvelle mesure toutes les 5 minutes
 
 const el = (id) => document.getElementById(id);
 
@@ -20,6 +21,8 @@ function onHomeyReady(Homey) {
   let wanted = null;     // dernier appui pas encore confirmé : { on, until }
   let busy = false;      // écriture en cours
   let error = null;      // erreur d'écriture à afficher : { text, until }
+  let opened = null;     // bloc dont le graphique est ouvert
+  let drawn = 0;         // heure du dernier tracé
 
   const text = (id, value) => { el(id).textContent = value || ''; el(id).hidden = !value; };
   const degrees = (v) => (typeof v === 'number'
@@ -111,6 +114,105 @@ function onHomeyReady(Homey) {
     else showMessage(heating || cooling || dhw || heatpump ? '' : t('no_value'));
   }
 
+  // Graphique des dernières 24 h d'un bloc (0.9.0) : température en trait plein, consigne en pointillés
+  function draw(block, { now, points }) {
+    const box = el(`${block}-chart`);
+    const color = { heating: 'heat', cooling: 'cold', dhw: 'water' }[block];
+    const add = (parent, tag, className, value) => {
+      const node = document.createElement(tag);
+      node.className = className;
+      if (value) node.textContent = value;
+      return parent.appendChild(node);
+    };
+    box.replaceChildren();
+    const head = add(box, 'div', 'label row');
+    add(head, 'span', '', t('last_24h'));
+    const temps = points.map((p) => p[1]).filter((v) => v !== null);
+    if (temps.length < 2) { add(box, 'p', 'label', t('history_empty')); return; }
+    add(head, 'span', '', `min ${degrees(Math.min(...temps))} · max ${degrees(Math.max(...temps))}`);
+
+    // échelle : 5 graduations au plus, sur des valeurs rondes
+    const all = points.flatMap((p) => p.slice(1)).filter((v) => v !== null);
+    const low = Math.min(...all);
+    const high = Math.max(...all);
+    const step = [1, 2, 5, 10, 20].find((s) => Math.ceil(high / s) - Math.floor(low / s) <= 4) || 50;
+    const bottom = Math.floor(low / step) * step;
+    const top = Math.max(Math.ceil(high / step) * step, bottom + step);
+    const width = Math.max(box.clientWidth, 200);
+    const x = (m) => 26 + ((m - now + 1440) / 1440) * (width - 32);
+    const y = (v) => 8 + ((top - v) / (top - bottom)) * 102;
+
+    const NS = 'http://www.w3.org/2000/svg';
+    const svg = box.appendChild(document.createElementNS(NS, 'svg'));
+    svg.setAttribute('viewBox', `0 0 ${width} 128`);
+    const shape = (tag, attributes, value) => {
+      const node = svg.appendChild(document.createElementNS(NS, tag));
+      for (const [key, v] of Object.entries(attributes)) node.setAttribute(key, v);
+      if (value) node.textContent = value;
+    };
+    for (let v = bottom; v <= top; v += step) {
+      shape('path', { class: 'grid', d: `M26 ${y(v)}H${width - 6}` });
+      shape('text', { x: 20, y: y(v) + 4, 'text-anchor': 'end' }, String(v));
+    }
+    // heures rondes : 0 h, 6 h, 12 h et 18 h
+    for (let m = Math.ceil((now - 1440) / 60) * 60; m <= now; m += 60) {
+      const hour = new Date(m * 60000).getHours();
+      if (hour % 6 === 0 && x(m) > 36 && x(m) < width - 16) {
+        shape('text', { x: x(m), y: 125, 'text-anchor': 'middle' }, language === 'fr' ? `${hour}h` : `${hour}:00`);
+      }
+    }
+    // un trou de plus de 12 minutes coupe la ligne ; la consigne change en marches d'escalier
+    const line = (column, stairs) => {
+      let path = '';
+      let last = null;
+      for (const p of points) {
+        if (p[column] === null) { last = null; continue; }
+        const [px, py] = [x(p[0]).toFixed(1), y(p[column]).toFixed(1)];
+        if (last === null || p[0] - last > 12) path += `M${px} ${py}`;
+        else path += stairs ? `H${px}V${py}` : `L${px} ${py}`;
+        last = p[0];
+      }
+      return path;
+    };
+    shape('path', { class: 'set', d: line(2, true) });
+    shape('path', { class: `line ${color}`, d: line(1, false) });
+
+    const keys = add(box, 'div', 'label row');
+    add(add(keys, 'span', ''), 'span', `key ${color}`, t('temperature'));
+    if (points.some((p) => p[2] !== null)) add(keys.firstChild, 'span', 'key dash', t('setpoint_line')).style.marginLeft = '14px';
+  }
+
+  async function loadHistory() {
+    const block = opened;
+    if (!block) return;
+    drawn = Date.now();
+    try {
+      const data = await Homey.api('GET', `/history/${block}`);
+      if (opened === block) draw(block, data);
+    } catch (err) {
+      console.error(err);
+      if (opened === block) el(`${block}-chart`).textContent = err.message || t('no_answer');
+    }
+    fit();
+  }
+
+  // Un appui sur un bloc ouvre ou ferme son graphique, un seul à la fois
+  function toggle(block) {
+    opened = opened === block ? null : block;
+    for (const id of ['heating', 'cooling', 'dhw']) {
+      el(id).classList.toggle('open', id === opened);
+      el(`${id}-chart`).hidden = id !== opened;
+    }
+    fit();
+    loadHistory();
+  }
+  for (const id of ['heating', 'cooling', 'dhw']) {
+    el(id).addEventListener('click', (event) => {
+      if (event.target.closest('button') || el(id).classList.contains('off')) return;
+      toggle(id);
+    });
+  }
+
   async function refresh() {
     clearTimeout(timer);
     let delay = REFRESH;
@@ -118,6 +220,7 @@ function onHomeyReady(Homey) {
       const data = await Homey.api('GET', '/');
       render(data);
       shown = data.found;
+      if (opened && Date.now() - drawn >= HISTORY) loadHistory();
       if (!data.found) delay = RETRY;
     } catch (err) {
       console.error(err);
