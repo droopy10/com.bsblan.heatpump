@@ -16,6 +16,26 @@ section:not([hidden]) ~ section { margin-top: 12px; padding-top: 12px; border-to
 .off > :not(.title) { display: none; }
 .off-mode { margin-left: auto; font-weight: 400; }
 
+/* Historique (0.9.0) : flèche du titre, puis graphique sous le bloc ouvert */
+#heating, #cooling, #dhw { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.off { cursor: default !important; }
+.chevron { width: 7px; height: 7px; margin: -4px 4px 0 auto; border: solid var(--homey-text-color-light, #717171); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); }
+.open .chevron { margin-top: 4px; transform: rotate(-135deg); }
+.off .chevron { display: none; }
+.chart { margin-top: 10px; }
+.chart svg { display: block; width: 100%; margin: 4px 0; overflow: visible; }
+.chart text { font-size: 11px; fill: var(--homey-text-color-light, #717171); }
+.chart .row { display: flex; align-items: center; gap: 14px; }
+.chart .row > :last-child:not(:first-child) { margin-left: auto; }
+.chart .grid { stroke: var(--homey-line-color-light, rgba(128, 128, 128, .25)); }
+.chart .line { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.chart .set { fill: none; stroke: var(--homey-text-color-light, #717171); stroke-width: 1.5; stroke-dasharray: 4 3; }
+.key::before { content: ''; display: inline-block; width: 18px; margin-right: 5px; vertical-align: middle; border-top: 2px solid; }
+.key.heat::before { border-color: #e8690c; }
+.key.cold::before { border-color: #17a2b8; }
+.key.water::before { border-color: #2f8fd8; }
+.key.dash::before { border-top-style: dashed; }
+
 .main { display: flex; align-items: center; gap: 10px; min-height: 38px; }
 .big { font-size: 28px; line-height: 34px; font-weight: 700; font-variant-numeric: tabular-nums; }
 .value { font-size: 16px; line-height: 21px; font-weight: 500; font-variant-numeric: tabular-nums; }

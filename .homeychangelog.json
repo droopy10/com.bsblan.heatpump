@@ -57,5 +57,11 @@
     "fr": "Le widget affiche maintenant le refroidissement : un bloc complet quand il est actif, une seule ligne quand il est en mode protection.",
     "de": "Das Dashboard-Widget zeigt jetzt die Kühlung: ein vollständiger Block, wenn sie aktiv ist, eine einzige Zeile im Schutzbetrieb.",
     "nl": "De dashboardwidget toont nu ook koeling: een volledig blok wanneer die actief is, één regel in de beveiligingsmodus."
+  },
+  "0.9.0": {
+    "en": "Tap heating, cooling or hot water in the dashboard widget to see the temperature and setpoint of the last 24 hours.",
+    "fr": "Touchez le chauffage, le refroidissement ou le chauffe-eau dans le widget pour voir la température et la consigne des dernières 24 heures.",
+    "de": "Tippen Sie im Dashboard-Widget auf Heizung, Kühlung oder Warmwasser, um Temperatur und Sollwert der letzten 24 Stunden zu sehen.",
+    "nl": "Tik in de dashboardwidget op verwarming, koeling of warm water om de temperatuur en het setpoint van de laatste 24 uur te zien."
   }
 }

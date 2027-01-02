@@ -12,7 +12,7 @@ Homey Pro app (`com.bsblan.heatpump`) that controls heating controllers locally 
 - **Heating circuits 2 and 3**: one device per circuit, with mode, setpoints, state, temperatures and today's program.
 - **Extra parameters**: in any device's settings, enter BSB parameter numbers (e.g. `8326, 8456`); each one becomes a read-only tile with the name and unit given by BSB-LAN.
 - **Flow cards**: triggers and conditions on any value, set modes and setpoints, set the time programs, check whether a program is in a comfort period, send the room temperature, analyse the controller again.
-- **Dashboard widget**: heating, cooling, hot water and heat pump at a glance, with a button to start or stop a hot water boost.
+- **Dashboard widget**: heating, cooling, hot water and heat pump at a glance, with a button to start or stop a hot water boost. Tap a block to see its last 24 hours.
 - **Languages**: English, French, German, Dutch.
 
 ## Requirements
@@ -36,7 +36,7 @@ homey app publish      # publish a new version (then release it on tools.develop
 
 Never edit the root `app.json`: it is generated from `.homeycompose/`. The version in `.homeycompose/app.json` and `package.json` must match.
 
-Main files: `app.js` (flow cards), `drivers/bsblan/driver.js` (pairing, detection, shared reading), `drivers/bsblan/device.js` (polling, writing, time programs, extra parameters), `lib/params.js` (BSB parameter ↔ Homey capability tables), `lib/detect.js`, `lib/schedule.js`, `lib/bsblan.js`, `lib/widget.js` and `widgets/heating/` (dashboard widget).
+Main files: `app.js` (flow cards), `drivers/bsblan/driver.js` (pairing, detection, shared reading), `drivers/bsblan/device.js` (polling, writing, time programs, extra parameters), `lib/params.js` (BSB parameter ↔ Homey capability tables), `lib/detect.js`, `lib/schedule.js`, `lib/bsblan.js`, `lib/widget.js`, `lib/history.js` and `widgets/heating/` (dashboard widget).
 
 ## Support and contributions
 
